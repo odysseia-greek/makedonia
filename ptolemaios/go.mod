@@ -1,6 +1,6 @@
 module github.com/odysseia-greek/makedonia/ptolemaios
 
-go 1.25.5
+go 1.26.4
 
 require (
 	github.com/odysseia-greek/agora/archytas v0.1.2
@@ -27,8 +27,8 @@ require (
 	github.com/odysseia-greek/agora/eupalinos v0.2.7 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	go.opencensus.io v0.24.0 // indirect
-	golang.org/x/net v0.47.0 // indirect
-	golang.org/x/sys v0.38.0 // indirect
-	golang.org/x/text v0.32.0 // indirect
+	golang.org/x/net v0.52.0 // indirect
+	golang.org/x/sys v0.42.0 // indirect
+	golang.org/x/text v0.35.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20251029180050-ab9386a59fda // indirect
 )

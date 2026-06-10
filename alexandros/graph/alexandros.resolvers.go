@@ -10,6 +10,7 @@ import (
 	"fmt"
 
 	"github.com/odysseia-greek/agora/plato/logging"
+	"github.com/odysseia-greek/makedonia/alexandros/gateway"
 	"github.com/odysseia-greek/makedonia/alexandros/graph/model"
 	koinos "github.com/odysseia-greek/makedonia/filippos/gen/go/koinos/v1"
 	v1 "github.com/odysseia-greek/makedonia/ptolemaios/gen/go/v1"
@@ -75,13 +76,16 @@ func (r *queryResolver) Exact(ctx context.Context, input model.ExpandableSearchQ
 	var meros []*model.Hit
 	var textResponse *model.AnalyzeTextResponse
 	if input.Expand {
+		// Use WithNoCount so these internal expand sub-queries do not pollute
+		// the eukleides counters — the user made one search, not three.
+		expandCtx := gateway.WithNoCount(ctx)
 
 		antigonosRequest := &koinos.SearchQuery{
 			Word:            input.Word,
 			Language:        language,
 			NumberOfResults: 20,
 		}
-		fuzzyResponses, _ := r.Handler.Fuzzy(ctx, antigonosRequest)
+		fuzzyResponses, _ := r.Handler.Fuzzy(expandCtx, antigonosRequest)
 
 		for _, fuzzy := range fuzzyResponses.Results {
 			// Skip the exact match
@@ -114,7 +118,7 @@ func (r *queryResolver) Exact(ctx context.Context, input model.ExpandableSearchQ
 			logging.Warn(fmt.Sprintf("no meros found for word: %s", input.Word))
 		}
 
-		textResponse, _ = r.Handler.Extended(ctx, &v1.ExtendedSearch{Word: request.Word})
+		textResponse, _ = r.Handler.Extended(expandCtx, &v1.ExtendedSearch{Word: request.Word})
 	}
 
 	response := &model.ExtendedResponse{

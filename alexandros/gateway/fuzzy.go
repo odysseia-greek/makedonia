@@ -6,7 +6,7 @@ import (
 	"github.com/odysseia-greek/makedonia/alexandros/graph/model"
 	antigonosv1 "github.com/odysseia-greek/makedonia/antigonos/gen/go/v1"
 	"github.com/odysseia-greek/makedonia/antigonos/monophthalmus"
-	pbe "github.com/odysseia-greek/makedonia/eukleides/proto"
+	eukleidesv1 "github.com/odysseia-greek/makedonia/eukleides/gen/go/v1"
 	koinos "github.com/odysseia-greek/makedonia/filippos/gen/go/koinos/v1"
 )
 
@@ -14,14 +14,14 @@ func (a *AlexandrosHandler) Fuzzy(ctx context.Context, request *koinos.SearchQue
 	outCtx, cancel, sessionId := a.outgoingCtx(ctx)
 	defer cancel()
 
-	eukleidesUpdate := pbe.CountCreationRequest{
+	eukleidesUpdate := eukleidesv1.CountCreationRequest{
 		Word:        request.Word,
 		ServiceName: "fuzzy",
 		SearchType:  "fuzzy",
 		SessionId:   sessionId,
 	}
 
-	go a.pushToEukleides(&eukleidesUpdate)
+	go a.pushToEukleides(ctx, &eukleidesUpdate)
 
 	var grpcResponse *antigonosv1.SearchResponse
 

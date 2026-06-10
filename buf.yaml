@@ -3,6 +3,7 @@ version: v2
 modules:
   - path: filippos/proto
   - path: antigonos/proto
+  - path: eukleides/proto
   - path: hefaistion/proto
   - path: perdikkas/proto
   - path: parmenion/proto
