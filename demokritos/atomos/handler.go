@@ -2,6 +2,7 @@ package atomos
 
 import (
 	"bytes"
+	"context"
 	"encoding/json"
 	"fmt"
 	"strings"
@@ -30,8 +31,8 @@ type DemokritosHandler struct {
 	Ambassador *diplomat.ClientAmbassador
 }
 
-func (d *DemokritosHandler) DeleteIndexAtStartUp() error {
-	deleted, err := d.Elastic.Index().Delete(d.Index)
+func (d *DemokritosHandler) DeleteIndexAtStartUp(ctx context.Context) error {
+	deleted, err := d.Elastic.Index().DeleteWithContext(ctx, d.Index)
 	logging.Info(fmt.Sprintf("deleted index: %s success: %v", d.Index, deleted))
 	if err != nil {
 		if deleted {
@@ -48,9 +49,9 @@ func (d *DemokritosHandler) DeleteIndexAtStartUp() error {
 	return nil
 }
 
-func (d *DemokritosHandler) CreateIndexAtStartup() error {
+func (d *DemokritosHandler) CreateIndexAtStartup(ctx context.Context) error {
 	query := dictionaryIndex(d.MinNGram, d.MaxNGram, d.PolicyName)
-	created, err := d.Elastic.Index().Create(d.Index, query)
+	created, err := d.Elastic.Index().CreateWithContext(ctx, d.Index, query)
 	if err != nil {
 		return err
 	}
@@ -60,7 +61,7 @@ func (d *DemokritosHandler) CreateIndexAtStartup() error {
 	return nil
 }
 
-func (d *DemokritosHandler) AddDirectoryToElastic(lemmas []hetairoi.LemmaSource, wg *sync.WaitGroup) {
+func (d *DemokritosHandler) AddDirectoryToElastic(ctx context.Context, lemmas []hetairoi.LemmaSource, wg *sync.WaitGroup) {
 	defer wg.Done()
 	var buf bytes.Buffer
 
@@ -77,7 +78,7 @@ func (d *DemokritosHandler) AddDirectoryToElastic(lemmas []hetairoi.LemmaSource,
 		buf.Write(jsonifiedWord)
 
 		if currBatch == len(lemmas) {
-			res, err := d.Elastic.Document().Bulk(buf, d.Index)
+			res, err := d.Elastic.Document().BulkWithContext(ctx, buf, d.Index)
 			if err != nil {
 				logging.Error(err.Error())
 				return

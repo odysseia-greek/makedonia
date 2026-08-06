@@ -1,6 +1,6 @@
 module github.com/odysseia-greek/makedonia/dareios
 
-go 1.26.4
+go 1.26.5
 
 require (
 	github.com/odysseia-greek/agora/plato v0.2.16

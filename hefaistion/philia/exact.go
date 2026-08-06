@@ -123,7 +123,7 @@ func (e *ExactServiceImpl) queryElastic(ctx context.Context, word, language stri
 		}
 	}
 
-	elasticResponse, err := e.Elastic.Query().Match(e.Index, query)
+	elasticResponse, err := e.Elastic.Query().MatchWithContext(ctx, e.Index, query)
 	if err != nil {
 		return nil, 0, fmt.Errorf("error querying elastic: %w", err)
 	}

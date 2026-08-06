@@ -15,7 +15,7 @@ RUN go install github.com/onsi/ginkgo/v2/ginkgo
 # Build the test binary for the current directory
 RUN ginkgo build -o /app/${project_name}.test
 
-FROM alpine:3.24.0 as prod
+FROM alpine:3.24.1 AS prod
 
 ARG project_name
 ENV project_name=${project_name}

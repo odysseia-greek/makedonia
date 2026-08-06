@@ -91,7 +91,7 @@ func (f *FuzzyServiceImpl) Search(ctx context.Context, request *koinos.SearchQue
 		}
 	}
 
-	elasticResponse, err := f.Elastic.Query().Match(f.Index, query)
+	elasticResponse, err := f.Elastic.Query().MatchWithContext(ctx, f.Index, query)
 	if err != nil {
 		return nil, fmt.Errorf("error querying elastic: %w", err)
 	}
