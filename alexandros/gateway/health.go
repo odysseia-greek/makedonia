@@ -38,7 +38,7 @@ func (a *AlexandrosHandler) Health(ctx context.Context) (*model.AggregatedHealth
 					return false, nil, nil
 				}
 				databaseHealth := &model.DatabaseInfo{
-					Healthy:       resp.DatabaseHealth.Healthy,
+					Healthy:       ptr(resp.DatabaseHealth.Healthy),
 					ClusterName:   &resp.DatabaseHealth.ClusterName,
 					ServerName:    &resp.DatabaseHealth.ServerName,
 					ServerVersion: &resp.DatabaseHealth.ServerVersion,
@@ -59,7 +59,7 @@ func (a *AlexandrosHandler) Health(ctx context.Context) (*model.AggregatedHealth
 					return false, nil, nil
 				}
 				databaseHealth := &model.DatabaseInfo{
-					Healthy:       resp.DatabaseHealth.Healthy,
+					Healthy:       ptr(resp.DatabaseHealth.Healthy),
 					ClusterName:   &resp.DatabaseHealth.ClusterName,
 					ServerName:    &resp.DatabaseHealth.ServerName,
 					ServerVersion: &resp.DatabaseHealth.ServerVersion,
@@ -80,7 +80,7 @@ func (a *AlexandrosHandler) Health(ctx context.Context) (*model.AggregatedHealth
 					return false, nil, nil
 				}
 				databaseHealth := &model.DatabaseInfo{
-					Healthy:       resp.DatabaseHealth.Healthy,
+					Healthy:       ptr(resp.DatabaseHealth.Healthy),
 					ClusterName:   &resp.DatabaseHealth.ClusterName,
 					ServerName:    &resp.DatabaseHealth.ServerName,
 					ServerVersion: &resp.DatabaseHealth.ServerVersion,
@@ -101,7 +101,7 @@ func (a *AlexandrosHandler) Health(ctx context.Context) (*model.AggregatedHealth
 					return false, nil, nil
 				}
 				databaseHealth := &model.DatabaseInfo{
-					Healthy:       resp.DatabaseHealth.Healthy,
+					Healthy:       ptr(resp.DatabaseHealth.Healthy),
 					ClusterName:   &resp.DatabaseHealth.ClusterName,
 					ServerName:    &resp.DatabaseHealth.ServerName,
 					ServerVersion: &resp.DatabaseHealth.ServerVersion,
@@ -113,13 +113,12 @@ func (a *AlexandrosHandler) Health(ctx context.Context) (*model.AggregatedHealth
 
 	for _, check := range checks {
 		outCtx, cancel, _ := a.outgoingCtx(ctx)
-		defer cancel()
 		healthy, dbHealthy, version := check.client(outCtx)
 		cancel()
 
 		serviceHealth := &model.ServiceHealth{
-			Name:         check.name,
-			Healthy:      healthy,
+			Name:         ptr(check.name),
+			Healthy:      ptr(healthy),
 			DatabaseInfo: dbHealthy,
 			Version:      version,
 		}
@@ -132,7 +131,7 @@ func (a *AlexandrosHandler) Health(ctx context.Context) (*model.AggregatedHealth
 	}
 
 	return &model.AggregatedHealthResponse{
-		Healthy:  allHealthy,
+		Healthy:  ptr(allHealthy),
 		Time:     ptr(time.Now().Format(time.RFC3339)),
 		Version:  ptr(os.Getenv("VERSION")),
 		Services: services,
