@@ -1,6 +1,7 @@
 package atomos
 
 import (
+	"context"
 	"sync"
 	"testing"
 
@@ -33,7 +34,7 @@ func TestHandlerCreateDocuments(t *testing.T) {
 			Created: 0,
 		}
 
-		testHandler.AddDirectoryToElastic(body, &wg)
+		testHandler.AddDirectoryToElastic(context.Background(), body, &wg)
 	})
 
 	t.Run("NotCreated", func(t *testing.T) {
@@ -50,7 +51,7 @@ func TestHandlerCreateDocuments(t *testing.T) {
 			Created: 0,
 		}
 
-		testHandler.AddDirectoryToElastic(body, &wg)
+		testHandler.AddDirectoryToElastic(context.Background(), body, &wg)
 		assert.Equal(t, 0, testHandler.Created)
 	})
 }
@@ -110,7 +111,7 @@ func TestHandlerDeleteIndex(t *testing.T) {
 			Created: 0,
 		}
 
-		err = testHandler.DeleteIndexAtStartUp()
+		err = testHandler.DeleteIndexAtStartUp(context.Background())
 		assert.Nil(t, err)
 	})
 
@@ -126,7 +127,7 @@ func TestHandlerDeleteIndex(t *testing.T) {
 			Created: 0,
 		}
 
-		err = testHandler.DeleteIndexAtStartUp()
+		err = testHandler.DeleteIndexAtStartUp(context.Background())
 		assert.Nil(t, err)
 	})
 
@@ -142,7 +143,7 @@ func TestHandlerDeleteIndex(t *testing.T) {
 			Created: 0,
 		}
 
-		err = testHandler.DeleteIndexAtStartUp()
+		err = testHandler.DeleteIndexAtStartUp(context.Background())
 		assert.NotNil(t, err)
 	})
 }
@@ -162,7 +163,7 @@ func TestHandlerCreateIndex(t *testing.T) {
 			Created: 0,
 		}
 
-		err = testHandler.CreateIndexAtStartup()
+		err = testHandler.CreateIndexAtStartup(context.Background())
 		assert.Nil(t, err)
 	})
 
@@ -178,7 +179,7 @@ func TestHandlerCreateIndex(t *testing.T) {
 			Created: 0,
 		}
 
-		err = testHandler.CreateIndexAtStartup()
+		err = testHandler.CreateIndexAtStartup(context.Background())
 		assert.NotNil(t, err)
 	})
 }

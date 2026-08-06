@@ -1,5 +1,5 @@
 module github.com/odysseia-greek/makedonia/filippos
 
-go 1.26.4
+go 1.26.5
 
 require google.golang.org/protobuf v1.36.11

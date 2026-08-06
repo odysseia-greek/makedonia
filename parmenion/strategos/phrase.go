@@ -61,7 +61,7 @@ func (p *PhraseServiceImpl) Search(ctx context.Context, request *koinos.SearchQu
 		"size": request.NumberOfResults,
 	}
 
-	elasticResponse, err := p.Elastic.Query().Match(p.Index, query)
+	elasticResponse, err := p.Elastic.Query().MatchWithContext(ctx, p.Index, query)
 	if err != nil {
 		return nil, fmt.Errorf("error querying elastic: %w", err)
 	}

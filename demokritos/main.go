@@ -57,13 +57,14 @@ func main() {
 	if err != nil {
 		log.Fatal(err)
 	}
+	ctx := context.Background()
 
-	err = handler.DeleteIndexAtStartUp()
+	err = handler.DeleteIndexAtStartUp(ctx)
 	if err != nil {
 		log.Fatal(err)
 	}
 
-	err = handler.CreateIndexAtStartup()
+	err = handler.CreateIndexAtStartup(ctx)
 	if err != nil {
 		log.Fatal(err)
 	}
@@ -144,7 +145,7 @@ func main() {
 			// enqueue ONE ingestion per file (not per entry)
 			wg.Add(1)
 			go func(items []hetairoi.LemmaSource) {
-				handler.AddDirectoryToElastic(items, &wg) // or pass &wg if your handler expects it to call Done()
+				handler.AddDirectoryToElastic(ctx, items, &wg) // or pass &wg if your handler expects it to call Done()
 			}(lemma)
 		}
 	}
@@ -152,7 +153,6 @@ func main() {
 	wg.Wait()
 
 	logging.Debug("sending done signal over queue")
-	ctx := context.Background()
 	msg := &pbe.Epistello{
 		Id:      uuid.New().String(),
 		Data:    "completed",

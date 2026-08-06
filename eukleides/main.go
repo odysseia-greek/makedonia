@@ -10,8 +10,8 @@ import (
 	"github.com/odysseia-greek/agora/plato/config"
 	"github.com/odysseia-greek/agora/plato/logging"
 	"github.com/odysseia-greek/attike/aristophanes/comedy"
-	"github.com/odysseia-greek/makedonia/eukleides/geometrias"
 	v1 "github.com/odysseia-greek/makedonia/eukleides/gen/go/v1"
+	"github.com/odysseia-greek/makedonia/eukleides/geometrias"
 	"google.golang.org/grpc"
 )
 

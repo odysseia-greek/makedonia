@@ -20,12 +20,12 @@ func (m *mockCounterStream) Send(req *eukleidesv1.CountCreationRequestSet) error
 	return nil
 }
 func (m *mockCounterStream) CloseAndRecv() (*eukleidesv1.CountStreamResponse, error) { return nil, nil }
-func (m *mockCounterStream) Header() (metadata.MD, error)                    { return nil, nil }
-func (m *mockCounterStream) Trailer() metadata.MD                             { return nil }
-func (m *mockCounterStream) CloseSend() error                                 { return nil }
-func (m *mockCounterStream) Context() context.Context                         { return context.Background() }
-func (m *mockCounterStream) SendMsg(v interface{}) error                      { return nil }
-func (m *mockCounterStream) RecvMsg(v interface{}) error                      { return nil }
+func (m *mockCounterStream) Header() (metadata.MD, error)                            { return nil, nil }
+func (m *mockCounterStream) Trailer() metadata.MD                                    { return nil }
+func (m *mockCounterStream) CloseSend() error                                        { return nil }
+func (m *mockCounterStream) Context() context.Context                                { return context.Background() }
+func (m *mockCounterStream) SendMsg(v interface{}) error                             { return nil }
+func (m *mockCounterStream) RecvMsg(v interface{}) error                             { return nil }
 
 func TestPushToEukleides_NormalContext_SendsCounts(t *testing.T) {
 	mock := &mockCounterStream{}

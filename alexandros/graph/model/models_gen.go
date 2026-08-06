@@ -10,10 +10,10 @@ import (
 )
 
 type AggregatedHealthResponse struct {
-	Healthy  bool             `json:"healthy"`
+	Healthy  *bool            `json:"healthy,omitempty"`
 	Time     *string          `json:"time,omitempty"`
 	Version  *string          `json:"version,omitempty"`
-	Services []*ServiceHealth `json:"services"`
+	Services []*ServiceHealth `json:"services,omitempty"`
 }
 
 type AnalyzeResult struct {
@@ -36,7 +36,7 @@ type ConjugationResponse struct {
 }
 
 type DatabaseInfo struct {
-	Healthy       bool    `json:"healthy"`
+	Healthy       *bool   `json:"healthy,omitempty"`
 	ClusterName   *string `json:"clusterName,omitempty"`
 	ServerName    *string `json:"serverName,omitempty"`
 	ServerVersion *string `json:"serverVersion,omitempty"`
@@ -133,11 +133,6 @@ type PageInfo struct {
 type Query struct {
 }
 
-type Reference struct {
-	Work  string `json:"work"`
-	Locus string `json:"locus"`
-}
-
 type Rhema struct {
 	Greek        *string   `json:"greek,omitempty"`
 	Section      *string   `json:"section,omitempty"`
@@ -157,8 +152,8 @@ type SearchResponse struct {
 }
 
 type ServiceHealth struct {
-	Name         string        `json:"name"`
-	Healthy      bool          `json:"healthy"`
+	Name         *string       `json:"name,omitempty"`
+	Healthy      *bool         `json:"healthy,omitempty"`
 	Version      *string       `json:"version,omitempty"`
 	DatabaseInfo *DatabaseInfo `json:"databaseInfo,omitempty"`
 }
