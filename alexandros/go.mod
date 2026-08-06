@@ -9,7 +9,7 @@ require (
 	github.com/odysseia-greek/agora/plato v0.2.16
 	github.com/odysseia-greek/attike/aristophanes v0.8.0
 	github.com/odysseia-greek/makedonia/antigonos v0.0.3
-	github.com/odysseia-greek/makedonia/eukleides v0.0.5
+	github.com/odysseia-greek/makedonia/eukleides v0.0.6
 	github.com/odysseia-greek/makedonia/filippos v0.0.5
 	github.com/odysseia-greek/makedonia/hefaistion v0.0.3
 	github.com/odysseia-greek/makedonia/parmenion v0.0.3
@@ -75,5 +75,3 @@ require (
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260526163538-3dc84a4a5aaa // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
-
-replace github.com/odysseia-greek/makedonia/eukleides => ../eukleides

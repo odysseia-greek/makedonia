@@ -110,6 +110,7 @@ github.com/odysseia-greek/delphi/aristides v0.0.1/go.mod h1:sIQ3MwkvyWoTCtrS1cU8
 github.com/odysseia-greek/makedonia/antigonos v0.0.3 h1:WjuxoU1jAyRGdKjPlw0k/NDB5xQ/g9oZbC9T39uWKO0=
 github.com/odysseia-greek/makedonia/antigonos v0.0.3/go.mod h1:jHJE2/Hww1LUbzOjIkigJAzmLA+oYvOua7J6ulAwKkI=
 github.com/odysseia-greek/makedonia/eukleides v0.0.4/go.mod h1:CVy5OC4qSfCxLw5pJdTcRnxdEvr9qZl7/9gilPUaaUU=
+github.com/odysseia-greek/makedonia/eukleides v0.0.6/go.mod h1:2hMmjzIZ+PTCdmtwsXc+KxCThX83sUQaenmlEKD+BXM=
 github.com/odysseia-greek/makedonia/filippos v0.0.5 h1:TcWiinjC3UZIc3Ymem/CioYhAXXyogFh4N5ajMeigkA=
 github.com/odysseia-greek/makedonia/filippos v0.0.5/go.mod h1:FhmeKOM47f7CS/iBOktJGDrjgMh8vqRi5eLjdD24jcY=
 github.com/odysseia-greek/makedonia/hefaistion v0.0.3 h1:vgMA1Jtvi/5flphK1n0sxY6PpHsr69gLXwoL1E5eSFI=
