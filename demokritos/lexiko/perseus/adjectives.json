@@ -1,0 +1,1873 @@
+[
+  {
+    "greek": "ναυτικός",
+    "english": "naval",
+    "dutch": "maritiem; zee-",
+    "linkedWord": "ναῦς",
+    "partOfSpeech": "adjective",
+    "adjective": {
+      "type": "first_second",
+      "forms": {
+        "masc": "-ός",
+        "fem": "-ή",
+        "neut": "-όν"
+      }
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "naval; maritime"
+          },
+          {
+            "language": "nl",
+            "definition": "maritiem; zee-"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "naval",
+        "note": "via Latin navalis, from ναῦς ‘ship’"
+      },
+      {
+        "term": "nautical",
+        "note": "from ναυτικός ‘of ships’"
+      }
+    ]
+  },
+  {
+    "greek": "γλυκύς",
+    "english": "sweet; pleasant",
+    "dutch": "zoet; aangenaam",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "adjective": {
+      "declension": "third",
+      "feminine": "γλυκεῖα",
+      "neuter": "γλυκύ"
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sweet; pleasant"
+          },
+          {
+            "language": "nl",
+            "definition": "zoet; aangenaam"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sweet to the taste; figuratively pleasant, delightful, or dear"
+          },
+          {
+            "language": "nl",
+            "definition": "zoet van smaak; figuurlijk aangenaam, heerlijk of dierbaar"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "glucose",
+        "note": "coined from Greek γλυκύς ‘sweet’"
+      },
+      {
+        "term": "glycol / glycerine",
+        "note": "scientific formations belonging to the Greek word-family for sweetness"
+      }
+    ]
+  },
+  {
+    "greek": "γυμνός",
+    "english": "naked; unarmed",
+    "dutch": "naakt; ongewapend",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "γυμνή",
+      "neuter": "γυμνόν"
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "naked; unarmed"
+          },
+          {
+            "language": "nl",
+            "definition": "naakt; ongewapend"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "uncovered, lightly clad, or without armour and equipment"
+          },
+          {
+            "language": "nl",
+            "definition": "onbedekt, licht gekleed, of zonder wapenrusting en uitrusting"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "gymnasium / gymnastics",
+        "note": "from γυμνός because Greek athletes traditionally exercised unclothed"
+      }
+    ]
+  },
+  {
+    "greek": "φανερός",
+    "english": "visible; clear; manifest",
+    "dutch": "zichtbaar; duidelijk; openbaar",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "φανερά",
+      "neuter": "φανερόν"
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "visible; clear; manifest"
+          },
+          {
+            "language": "nl",
+            "definition": "zichtbaar; duidelijk; openbaar"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "openly known or evident, as opposed to hidden or obscure"
+          },
+          {
+            "language": "nl",
+            "definition": "openlijk bekend of evident, in tegenstelling tot verborgen of onduidelijk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "phanerozoic",
+        "note": "scientific formation meaning the age of visible life"
+      }
+    ]
+  },
+  {
+    "greek": "φαῦλος",
+    "english": "worthless; ordinary; trivial",
+    "dutch": "waardeloos; alledaags; onbeduidend",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "φαύλη",
+      "neuter": "φαῦλον"
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "worthless; ordinary; trivial"
+          },
+          {
+            "language": "nl",
+            "definition": "waardeloos; alledaags; onbeduidend"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "of little value, low quality, morally base, or commonplace"
+          },
+          {
+            "language": "nl",
+            "definition": "van geringe waarde of kwaliteit, moreel laagstaand of alledaags"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "φίλιος",
+    "english": "friendly; dear",
+    "dutch": "vriendelijk; dierbaar",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "φιλία",
+      "neuter": "φίλιον"
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "friendly; dear"
+          },
+          {
+            "language": "nl",
+            "definition": "vriendelijk; dierbaar"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "belonging to friendship; friendly, peaceful, or favourable"
+          },
+          {
+            "language": "nl",
+            "definition": "bij vriendschap horend; vriendelijk, vreedzaam of gunstig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "φίλος",
+    "english": "dear; beloved; friendly",
+    "dutch": "dierbaar; geliefd; bevriend",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "φίλη",
+      "neuter": "φίλον"
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "dear; beloved; friendly"
+          },
+          {
+            "language": "nl",
+            "definition": "dierbaar; geliefd; bevriend"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "loved or friendly; as a substantive, a friend or loved one"
+          },
+          {
+            "language": "nl",
+            "definition": "geliefd of vriendelijk; zelfstandig gebruikt: een vriend of geliefde"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "philo- / philosophy",
+        "note": "φίλος supplies the combining form meaning loving or fond of"
+      }
+    ]
+  },
+  {
+    "greek": "ψευδής",
+    "english": "false; lying",
+    "dutch": "vals; leugenachtig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "adjective": {
+      "declension": "third",
+      "feminine": "ψευδής",
+      "neuter": "ψευδές"
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "false; lying"
+          },
+          {
+            "language": "nl",
+            "definition": "vals; leugenachtig"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "untrue, deceitful, mistaken, or counterfeit"
+          },
+          {
+            "language": "nl",
+            "definition": "onwaar, bedrieglijk, onjuist of vervalst"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "pseudo-",
+        "note": "combining form meaning false or spurious, from the Greek word-family of ψευδής"
+      }
+    ]
+  },
+  {
+    "greek": "χαλεπός",
+    "english": "difficult; harsh",
+    "dutch": "moeilijk; hard",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "difficult; harsh"
+          },
+          {
+            "language": "nl",
+            "definition": "moeilijk; hard"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hard to do or bear; dangerous, severe, troublesome, or angry"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "χαλεπή",
+      "neuter": "χαλεπόν"
+    }
+  },
+  {
+    "greek": "χείρων",
+    "english": "worse; inferior",
+    "dutch": "slechter; minderwaardig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "worse; inferior"
+          },
+          {
+            "language": "nl",
+            "definition": "slechter; minderwaardig"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "comparative of κακός: worse, weaker, or inferior; also used as a substantive"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "third comparative",
+      "feminine": "χείρων",
+      "neuter": "χεῖρον"
+    }
+  },
+  {
+    "greek": "χίλιοι",
+    "english": "one thousand",
+    "dutch": "duizend",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "one thousand"
+          },
+          {
+            "language": "nl",
+            "definition": "duizend"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the cardinal number one thousand; conventionally declined only in the plural"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second plural numeral",
+      "feminine": "χίλιαι",
+      "neuter": "χίλια"
+    }
+  },
+  {
+    "greek": "χρήσιμος",
+    "english": "useful; serviceable",
+    "dutch": "nuttig; bruikbaar",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "useful; serviceable"
+          },
+          {
+            "language": "nl",
+            "definition": "nuttig; bruikbaar"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fit for use, advantageous, profitable, or serviceable"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "χρησίμη",
+      "neuter": "χρήσιμον"
+    }
+  },
+  {
+    "greek": "χρηστός",
+    "english": "useful; good; worthy",
+    "dutch": "nuttig; goed; deugdelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "useful; good; worthy"
+          },
+          {
+            "language": "nl",
+            "definition": "nuttig; goed; deugdelijk"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "serviceable, good of its kind, honest, kind, or worthy"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "χρηστή",
+      "neuter": "χρηστόν"
+    }
+  },
+  {
+    "greek": "χρυσοῦς",
+    "english": "golden; made of gold",
+    "dutch": "gouden; van goud",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "golden; made of gold"
+          },
+          {
+            "language": "nl",
+            "definition": "gouden; van goud"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "made of gold, golden in colour, or figuratively precious"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "contracted first/second",
+      "feminine": "χρυσῆ",
+      "neuter": "χρυσοῦν"
+    }
+  },
+  {
+    "greek": "ὑγιής",
+    "english": "healthy; sound",
+    "dutch": "gezond; deugdelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "healthy; sound"
+          },
+          {
+            "language": "nl",
+            "definition": "gezond; deugdelijk"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "physically healthy; figuratively sound, wholesome, or correct"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "hygiene",
+        "note": "from ὑγιεινή, the art of health, related to ὑγιής"
+      }
+    ],
+    "adjective": {
+      "declension": "third",
+      "feminine": "ὑγιής",
+      "neuter": "ὑγιές"
+    }
+  },
+  {
+    "greek": "ὑμέτερος",
+    "english": "your; yours",
+    "dutch": "jullie; van jullie",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "your; yours"
+          },
+          {
+            "language": "nl",
+            "definition": "jullie; van jullie"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "possessive adjective of the second-person plural: belonging to you (plural)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second possessive",
+      "feminine": "ὑμετέρα",
+      "neuter": "ὑμέτερον"
+    }
+  },
+  {
+    "greek": "ὕπατος",
+    "english": "highest; supreme",
+    "dutch": "hoogste; opperste",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "highest; supreme"
+          },
+          {
+            "language": "nl",
+            "definition": "hoogste; opperste"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "uppermost or supreme; as a substantive, a chief magistrate or Roman consul"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "ὑπάτη",
+      "neuter": "ὕπατον"
+    }
+  },
+  {
+    "greek": "ὕστερος",
+    "english": "later; following",
+    "dutch": "later; volgend",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "later; following"
+          },
+          {
+            "language": "nl",
+            "definition": "later; volgend"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "coming later in time or position; behind, subsequent, or inferior"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second comparative",
+      "feminine": "ὑστέρα",
+      "neuter": "ὕστερον"
+    }
+  },
+  {
+    "greek": "ὑψηλός",
+    "english": "high; lofty",
+    "dutch": "hoog; verheven",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "high; lofty"
+          },
+          {
+            "language": "nl",
+            "definition": "hoog; verheven"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "high in space, elevated, lofty, proud, or sublime"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "ὑψηλή",
+      "neuter": "ὑψηλόν"
+    }
+  },
+  {
+    "greek": "ῥᾴδιος",
+    "english": "easy; ready",
+    "dutch": "gemakkelijk; gereed",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "easy; ready"
+          },
+          {
+            "language": "nl",
+            "definition": "gemakkelijk; gereed"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "easy to do or bear; ready, careless, or good-natured"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "ῥᾳδία",
+      "neuter": "ῥᾴδιον"
+    }
+  },
+  {
+    "greek": "σαφής",
+    "english": "clear; distinct",
+    "dutch": "duidelijk; helder",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "clear; distinct"
+          },
+          {
+            "language": "nl",
+            "definition": "duidelijk; helder"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "clear to the senses or mind, certain, plain, or definite"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "third",
+      "feminine": "σαφής",
+      "neuter": "σαφές"
+    }
+  },
+  {
+    "greek": "σός",
+    "english": "your; yours",
+    "dutch": "jouw; van jou",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "your; yours"
+          },
+          {
+            "language": "nl",
+            "definition": "jouw; van jou"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "second-person singular possessive adjective"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second possessive",
+      "feminine": "σή",
+      "neuter": "σόν"
+    }
+  },
+  {
+    "greek": "σοφός",
+    "english": "wise; skilled",
+    "dutch": "wijs; bekwaam",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wise; skilled"
+          },
+          {
+            "language": "nl",
+            "definition": "wijs; bekwaam"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "skilled in an art, clever, learned, prudent, or wise"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "philosophy",
+        "note": "from φίλος + σοφία, love of wisdom"
+      }
+    ],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "σοφή",
+      "neuter": "σοφόν"
+    }
+  },
+  {
+    "greek": "συγγενής",
+    "english": "related; kindred",
+    "dutch": "verwant; familie",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "related; kindred"
+          },
+          {
+            "language": "nl",
+            "definition": "verwant; familie"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "born together or of the same stock; related by blood or similar in kind"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "third",
+      "feminine": "συγγενής",
+      "neuter": "συγγενές"
+    }
+  },
+  {
+    "greek": "σύγκλητος",
+    "english": "specially summoned",
+    "dutch": "speciaal bijeengeroepen",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "specially summoned"
+          },
+          {
+            "language": "nl",
+            "definition": "speciaal bijeengeroepen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "called together or specially summoned; ἡ σύγκλητος can denote a council or senate"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second two-termination",
+      "feminine": "σύγκλητος",
+      "neuter": "σύγκλητον"
+    }
+  },
+  {
+    "greek": "συνεχής",
+    "english": "continuous; connected",
+    "dutch": "ononderbroken; verbonden",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "continuous; connected"
+          },
+          {
+            "language": "nl",
+            "definition": "ononderbroken; verbonden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "holding together, uninterrupted, adjoining, or continuous"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "third",
+      "feminine": "συνεχής",
+      "neuter": "συνεχές"
+    }
+  },
+  {
+    "greek": "σύμμαχος",
+    "english": "allied; fighting together",
+    "dutch": "verbonden; meevechtend",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "allied; fighting together"
+          },
+          {
+            "language": "nl",
+            "definition": "verbonden; meevechtend"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fighting alongside; as a substantive, an ally"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second two-termination",
+      "feminine": "σύμμαχος",
+      "neuter": "σύμμαχον"
+    }
+  },
+  {
+    "greek": "σύμπας",
+    "english": "all together; the whole",
+    "dutch": "alles tezamen; geheel",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "all together; the whole"
+          },
+          {
+            "language": "nl",
+            "definition": "alles tezamen; geheel"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "emphatic form of πᾶς: all together, the whole collectively"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "irregular third",
+      "feminine": "σύμπασα",
+      "neuter": "σύμπαν"
+    }
+  },
+  {
+    "greek": "σφέτερος",
+    "english": "their own",
+    "dutch": "hun eigen",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "their own"
+          },
+          {
+            "language": "nl",
+            "definition": "hun eigen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "third-person plural possessive, often reflexive: belonging to them"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second possessive",
+      "feminine": "σφετέρα",
+      "neuter": "σφέτερον"
+    }
+  },
+  {
+    "greek": "ταχύς",
+    "english": "quick; swift",
+    "dutch": "snel; vlug",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "quick; swift"
+          },
+          {
+            "language": "nl",
+            "definition": "snel; vlug"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "swift in movement, speedy, sudden; adverb τάχα can mean quickly or perhaps"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "third",
+      "feminine": "ταχεῖα",
+      "neuter": "ταχύ"
+    }
+  },
+  {
+    "greek": "τελευταῖος",
+    "english": "last; final",
+    "dutch": "laatste; uiteindelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "last; final"
+          },
+          {
+            "language": "nl",
+            "definition": "laatste; uiteindelijk"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "at the end, last in a series, final, or relating to death"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "τελευταία",
+      "neuter": "τελευταῖον"
+    }
+  },
+  {
+    "greek": "τέταρτος",
+    "english": "fourth",
+    "dutch": "vierde",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fourth"
+          },
+          {
+            "language": "nl",
+            "definition": "vierde"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ordinal numeral corresponding to τέσσαρες"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second ordinal",
+      "feminine": "τετάρτη",
+      "neuter": "τέταρτον"
+    }
+  },
+  {
+    "greek": "τηλικοῦτος",
+    "english": "of such an age or size",
+    "dutch": "van zo’n leeftijd of grootte",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "of such an age or size"
+          },
+          {
+            "language": "nl",
+            "definition": "van zo’n leeftijd of grootte"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "so old, so large, or of such a degree"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "demonstrative adjective",
+      "feminine": "τηλικαύτη",
+      "neuter": "τηλικοῦτον"
+    }
+  },
+  {
+    "greek": "τοιόσδε",
+    "english": "such as this; of the following kind",
+    "dutch": "zodanig; van de volgende soort",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "such as this; of the following kind"
+          },
+          {
+            "language": "nl",
+            "definition": "zodanig; van de volgende soort"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "points to a quality or description, often one about to be stated"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "demonstrative adjective",
+      "feminine": "τοιᾱ́δε",
+      "neuter": "τοιόνδε"
+    }
+  },
+  {
+    "greek": "τοιοῦτος",
+    "english": "such; of this kind",
+    "dutch": "zo; van deze aard",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "such; of this kind"
+          },
+          {
+            "language": "nl",
+            "definition": "zo; van deze aard"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "of such a kind or quality; frequently refers back to something already described"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "demonstrative adjective",
+      "feminine": "τοιαύτη",
+      "neuter": "τοιοῦτο"
+    }
+  },
+  {
+    "greek": "τοσόσδε",
+    "english": "so much; so many",
+    "dutch": "zoveel; zo groot",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "so much; so many"
+          },
+          {
+            "language": "nl",
+            "definition": "zoveel; zo groot"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "this much or this many; often points forward"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "demonstrative adjective",
+      "feminine": "τοσήδε",
+      "neuter": "τοσόνδε"
+    }
+  },
+  {
+    "greek": "τοσοῦτος",
+    "english": "so great; so much; so many",
+    "dutch": "zo groot; zoveel",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "so great; so much; so many"
+          },
+          {
+            "language": "nl",
+            "definition": "zo groot; zoveel"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "denotes quantity, number, size, or degree"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "demonstrative adjective",
+      "feminine": "τοσαύτη",
+      "neuter": "τοσοῦτο"
+    }
+  },
+  {
+    "greek": "τρίτος",
+    "english": "third",
+    "dutch": "derde",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "third"
+          },
+          {
+            "language": "nl",
+            "definition": "derde"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ordinal numeral corresponding to τρεῖς"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second ordinal",
+      "feminine": "τρίτη",
+      "neuter": "τρίτον"
+    }
+  },
+  {
+    "greek": "λαμπρός",
+    "english": "bright; brilliant",
+    "dutch": "helder; schitterend",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "bright; brilliant"
+          },
+          {
+            "language": "nl",
+            "definition": "helder; schitterend"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "shining, radiant, splendid, distinguished, or conspicuous"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "lamp",
+        "note": "related through the Greek word-family of λάμπω “shine”"
+      }
+    ],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "λαμπρά",
+      "neuter": "λαμπρόν"
+    }
+  },
+  {
+    "greek": "λευκός",
+    "english": "white; bright",
+    "dutch": "wit; helder",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "white; bright"
+          },
+          {
+            "language": "nl",
+            "definition": "wit; helder"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "white, pale, clear, brilliant, or favourable"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "leukocyte",
+        "note": "from λευκός “white” + κύτος “cell”"
+      }
+    ],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "λευκή",
+      "neuter": "λευκόν"
+    }
+  },
+  {
+    "greek": "λοιπός",
+    "english": "remaining; rest",
+    "dutch": "overig; resterend",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "remaining; rest"
+          },
+          {
+            "language": "nl",
+            "definition": "overig; resterend"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "left over, remaining, future, or the rest; τὸ λοιπόν can mean henceforth"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "λοιπή",
+      "neuter": "λοιπόν"
+    }
+  },
+  {
+    "greek": "βαρύς",
+    "english": "heavy; weighty",
+    "dutch": "zwaar; gewichtig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "heavy; weighty"
+          },
+          {
+            "language": "nl",
+            "definition": "zwaar; gewichtig"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "heavy in weight, burdensome, grievous, deep-sounding, or important"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "baritone",
+        "note": "from βαρύς “deep/heavy” + τόνος “tone”"
+      }
+    ],
+    "adjective": {
+      "declension": "third",
+      "feminine": "βαρεῖα",
+      "neuter": "βαρύ"
+    }
+  },
+  {
+    "greek": "βασίλειος",
+    "english": "kingly; royal",
+    "dutch": "koninklijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "kingly; royal"
+          },
+          {
+            "language": "nl",
+            "definition": "koninklijk"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "belonging to a king or royal household"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "βασιλεία",
+      "neuter": "βασίλειον"
+    }
+  },
+  {
+    "greek": "βασιλικός",
+    "english": "royal; kingly",
+    "dutch": "koninklijk; vorstelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "royal; kingly"
+          },
+          {
+            "language": "nl",
+            "definition": "koninklijk; vorstelijk"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fit for, belonging to, or characteristic of a king"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "basilica",
+        "note": "from βασιλική, originally a royal or public hall"
+      }
+    ],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "βασιλική",
+      "neuter": "βασιλικόν"
+    }
+  },
+  {
+    "greek": "βέβαιος",
+    "english": "firm; secure",
+    "dutch": "stevig; betrouwbaar",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "firm; secure"
+          },
+          {
+            "language": "nl",
+            "definition": "stevig; betrouwbaar"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "standing firm, stable, dependable, valid, or certain"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "βεβαία",
+      "neuter": "βέβαιον"
+    }
+  },
+  {
+    "greek": "βέλτιστος",
+    "english": "best",
+    "dutch": "beste",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "best"
+          },
+          {
+            "language": "nl",
+            "definition": "beste"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "superlative associated with ἀγαθός: best, most excellent, or most advantageous"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second superlative",
+      "feminine": "βελτίστη",
+      "neuter": "βέλτιστον"
+    }
+  },
+  {
+    "greek": "βελτίων",
+    "english": "better",
+    "dutch": "beter",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "better"
+          },
+          {
+            "language": "nl",
+            "definition": "beter"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "comparative associated with ἀγαθός: better, more excellent, or more advantageous"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "third comparative",
+      "feminine": "βελτίων",
+      "neuter": "βέλτιον"
+    }
+  },
+  {
+    "greek": "βραχύς",
+    "english": "short; brief",
+    "dutch": "kort; beknopt",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "short; brief"
+          },
+          {
+            "language": "nl",
+            "definition": "kort; beknopt"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "short in space, time, quantity, or expression"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "brachy-",
+        "note": "scientific combining form meaning short"
+      }
+    ],
+    "adjective": {
+      "declension": "third",
+      "feminine": "βραχεῖα",
+      "neuter": "βραχύ"
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "greek": "τοι",
+    "english": "let me tell you; surely",
+    "dutch": "heus; weet wel",
+    "linkedWord": "",
+    "partOfSpeech": "enclitic discourse particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "let me tell you; surely"
+          },
+          {
+            "language": "nl",
+            "definition": "heus; weet wel"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "emphasizes that something is certain or worth the listener’s attention: surely, you know, let me tell you"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "τοίνυν",
+    "english": "therefore; well then",
+    "dutch": "dus; welnu",
+    "linkedWord": "",
+    "partOfSpeech": "postpositive particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "therefore; well then"
+          },
+          {
+            "language": "nl",
+            "definition": "dus; welnu"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "draws an inference or resumes an argument: accordingly, therefore, well then"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  }
+]

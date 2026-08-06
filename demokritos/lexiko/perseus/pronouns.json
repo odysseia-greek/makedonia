@@ -1,0 +1,244 @@
+[
+  {
+    "greek": "σαυτοῦ",
+    "english": "of yourself; yourself",
+    "dutch": "van jezelf; jezelf",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "of yourself; yourself"
+          },
+          {
+            "language": "nl",
+            "definition": "van jezelf; jezelf"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "contracted reflexive pronoun; declines for case and gender but has no nominative"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "pronoun": {
+      "kind": "reflexive",
+      "forms": {
+        "masculine": "σεαυτοῦ/σαυτοῦ",
+        "feminine": "σεαυτῆς/σαυτῆς",
+        "person": "2nd singular"
+      }
+    }
+  },
+  {
+    "greek": "σύ",
+    "english": "you",
+    "dutch": "jij; u",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "you"
+          },
+          {
+            "language": "nl",
+            "definition": "jij; u"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "second-person singular pronoun; enclitic forms σου, σοι, σε also occur"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "pronoun": {
+      "kind": "personal",
+      "forms": {
+        "nominative": "σύ",
+        "genitive": "σοῦ",
+        "dative": "σοί",
+        "accusative": "σέ",
+        "person": "2nd singular"
+      }
+    }
+  },
+  {
+    "greek": "σφεῖς",
+    "english": "they",
+    "dutch": "zij",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "they"
+          },
+          {
+            "language": "nl",
+            "definition": "zij"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "chiefly poetic or Ionic; Attic normally uses forms of αὐτός for the third person"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "pronoun": {
+      "kind": "personal",
+      "forms": {
+        "nominative": "σφεῖς",
+        "genitive": "σφῶν",
+        "dative": "σφίσι(ν)",
+        "accusative": "σφᾶς",
+        "person": "3rd plural"
+      }
+    }
+  },
+  {
+    "greek": "ταὐτό",
+    "english": "the same",
+    "dutch": "hetzelfde",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the same"
+          },
+          {
+            "language": "nl",
+            "definition": "hetzelfde"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "crasis of τὸ αὐτό; the masculine form is ταὐτός and feminine ταὐτή"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "pronoun": {
+      "kind": "crasis",
+      "forms": {
+        "uncontracted": "τὸ αὐτό",
+        "gender": "neuter"
+      }
+    }
+  },
+  {
+    "greek": "τις",
+    "english": "someone; something; a certain",
+    "dutch": "iemand; iets; een zekere",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "someone; something; a certain"
+          },
+          {
+            "language": "nl",
+            "definition": "iemand; iets; een zekere"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "enclitic indefinite pronoun"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "pronoun": {
+      "kind": "indefinite",
+      "forms": {
+        "masculine_feminine": "τις",
+        "neuter": "τι",
+        "accent": "enclitic"
+      }
+    }
+  },
+  {
+    "greek": "τίς",
+    "english": "who? what? which?",
+    "dutch": "wie? wat? welke?",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "who? what? which?"
+          },
+          {
+            "language": "nl",
+            "definition": "wie? wat? welke?"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "interrogative pronoun with an accent, unlike enclitic τις"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "pronoun": {
+      "kind": "interrogative",
+      "forms": {
+        "masculine_feminine": "τίς",
+        "neuter": "τί"
+      }
+    }
+  }
+]

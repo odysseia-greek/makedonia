@@ -1,0 +1,34 @@
+[
+  {
+    "greek": "ὦ",
+    "english": "O!; oh!",
+    "dutch": "o!; ach!",
+    "linkedWord": "",
+    "partOfSpeech": "interjection",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "O!; oh!"
+          },
+          {
+            "language": "nl",
+            "definition": "o!; ach!"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a particle of direct address, normally used with the vocative; it need not express strong emotion"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  }
+]

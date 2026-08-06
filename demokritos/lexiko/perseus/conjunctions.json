@@ -1,0 +1,524 @@
+[
+  {
+    "greek":"καί",
+    "english":"and",
+    "dutch":"en",
+    "linkedWord":"",
+    "partOfSpeech":"conjunction",
+    "definitions":[
+      {
+        "grade":3,
+        "meanings":[
+          {
+            "language":"en",
+            "definition":"and"
+          },
+          {
+            "language":"nl",
+            "definition":"en"
+          }
+        ]
+      },
+      {
+        "grade":2,
+        "meanings":[
+          {
+            "language":"en",
+            "definition":"also; even"
+          },
+          {
+            "language":"nl",
+            "definition":"ook; zelfs"
+          }
+        ]
+      }
+    ],
+    "modernConnections":[
+      {
+        "term":"kairos",
+        "note":"shares the root 'kai-' but different meaning ('right time')"
+      }
+    ]
+  },
+  {
+    "greek": "δέ",
+    "english": "but; and; however",
+    "dutch": "maar; en; echter",
+    "linkedWord": "μέν",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          { "language": "en", "definition": "but; however" },
+          { "language": "nl", "definition": "maar; echter" }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          { "language": "en", "definition": "and (mild contrast or continuation)" },
+          { "language": "nl", "definition": "en (lichte tegenstelling)" }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "μέν",
+    "english": "on the one hand",
+    "dutch": "enerzijds",
+    "linkedWord": "δέ",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          { "language": "en", "definition": "on the one hand (paired with δέ)" },
+          { "language": "nl", "definition": "enerzijds (vaak met δέ)" }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἀλλά",
+    "english": "but; rather",
+    "dutch": "maar; integendeel",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          { "language": "en", "definition": "but; on the contrary" },
+          { "language": "nl", "definition": "maar; integendeel" }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "γάρ",
+    "english": "for; because",
+    "dutch": "want; immers",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          { "language": "en", "definition": "for; because (explains previous statement)" },
+          { "language": "nl", "definition": "want; immers (verklarend)" }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "οὖν",
+    "english": "therefore; then",
+    "dutch": "dus; dan",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          { "language": "en", "definition": "therefore; accordingly" },
+          { "language": "nl", "definition": "dus; bijgevolg" }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ὅτι",
+    "english": "that; because",
+    "dutch": "dat; omdat",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          { "language": "en", "definition": "that (introducing indirect statement)" },
+          { "language": "nl", "definition": "dat (in indirecte rede)" }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          { "language": "en", "definition": "because" },
+          { "language": "nl", "definition": "omdat" }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐάν",
+    "english": "if (with subjunctive)",
+    "dutch": "als (met conjunctief)",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          { "language": "en", "definition": "if; whenever (future more vivid condition)" },
+          { "language": "nl", "definition": "als; wanneer (toekomstige voorwaarde)" }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἵνα",
+    "english": "in order that; so that",
+    "dutch": "opdat; zodat",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          { "language": "en", "definition": "in order that (purpose clause with subjunctive)" },
+          { "language": "nl", "definition": "opdat (doelzin met conjunctief)" }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "εἴτε",
+    "english": "whether",
+    "dutch": "of",
+    "linkedWord": "εἴτε",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          { "language": "en", "definition": "whether (often repeated: whether...or)" },
+          { "language": "nl", "definition": "of (vaak herhaald: of...of)" }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "οὔτε",
+    "english": "neither; nor",
+    "dutch": "noch",
+    "linkedWord": "οὔτε",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          { "language": "en", "definition": "neither; nor (correlative)" },
+          { "language": "nl", "definition": "noch (correlatief)" }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐπεί",
+    "english": "when; since",
+    "dutch": "toen; aangezien",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          { "language": "en", "definition": "when (past); since; after" },
+          { "language": "nl", "definition": "toen; nadat; aangezien" }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "διό",
+    "english": "therefore; for which reason",
+    "dutch": "daarom; om welke reden",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          { "language": "en", "definition": "therefore; for this reason" },
+          { "language": "nl", "definition": "daarom; om deze reden" }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "τε",
+    "english": "and",
+    "dutch": "en",
+    "linkedWord": "καί",
+    "partOfSpeech": "conjunction; enclitic particle; discourse particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "and; both (especially in the construction τε ... καί)"
+          },
+          {
+            "language": "nl",
+            "definition": "en; zowel (vooral in de constructie τε ... καί)"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "and also; as well as"
+          },
+          {
+            "language": "nl",
+            "definition": "en ook; evenals"
+          }
+        ]
+      },
+      {
+        "grade": 1,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "both ... and (in the paired construction τε ... τε)"
+          }
+        ]
+      },
+      {
+        "grade": 1,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "you see; right; well (Epic discourse particle confirming something as well known, especially when it justifies an earlier statement)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "τε",
+        "note": "survives chiefly in learned, archaic, or fixed expressions in Modern Greek; ordinary Modern Greek normally uses και"
+      }
+    ]
+  },
+  {
+    "greek": "γάρ",
+    "english": "for; because",
+    "dutch": "want; immers; namelijk",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction; postpositive particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "for; because"
+          },
+          {
+            "language": "nl",
+            "definition": "want; immers; namelijk"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "introduces an explanation, reason, clarification, or confirmation; it normally stands second in its clause"
+          },
+          {
+            "language": "nl",
+            "definition": "leidt een verklaring, reden, verduidelijking of bevestiging in; staat gewoonlijk als tweede element in de zin"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "γε",
+    "english": "at least; indeed",
+    "dutch": "althans; tenminste; in elk geval",
+    "linkedWord": "",
+    "partOfSpeech": "enclitic particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "at least; indeed"
+          },
+          {
+            "language": "nl",
+            "definition": "althans; tenminste; in elk geval"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "limits or emphasizes the preceding word: at any rate, certainly, even, or precisely"
+          },
+          {
+            "language": "nl",
+            "definition": "beperkt of benadrukt het voorafgaande woord: in ieder geval, zeker, zelfs of juist"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "γοῦν",
+    "english": "at any rate; certainly",
+    "dutch": "in elk geval; althans; zeker",
+    "linkedWord": "γε",
+    "partOfSpeech": "postpositive particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "at any rate; certainly"
+          },
+          {
+            "language": "nl",
+            "definition": "in elk geval; althans; zeker"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "marks a conclusion, confirmation, or restriction: therefore at least, anyhow, or certainly"
+          },
+          {
+            "language": "nl",
+            "definition": "markeert een gevolgtrekking, bevestiging of beperking: dus in elk geval, hoe dan ook of zeker"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ὡς",
+    "english": "as; since; that; so that",
+    "dutch": "zoals; aangezien; dat; opdat",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction; adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "as; since; that; so that"
+          },
+          {
+            "language": "nl",
+            "definition": "zoals; aangezien; dat; opdat"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "has many constructions: manner or comparison; causal “since”; indirect statement “that”; purpose with subjunctive/optative; or ὡς + accusative of a person meaning “to”"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ὥσπερ",
+    "english": "just as; exactly as",
+    "dutch": "net zoals; precies zoals",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction; adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "just as; exactly as"
+          },
+          {
+            "language": "nl",
+            "definition": "net zoals; precies zoals"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "strengthened comparative form of ὡς, introducing a close comparison; context may yield “as if”"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ὥστε",
+    "english": "so that; with the result that",
+    "dutch": "zodat; met als gevolg dat",
+    "linkedWord": "",
+    "partOfSpeech": "result conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "so that; with the result that"
+          },
+          {
+            "language": "nl",
+            "definition": "zodat; met als gevolg dat"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "introduces result: usually indicative for an actual result and infinitive for a natural or intended result"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  }
+]
