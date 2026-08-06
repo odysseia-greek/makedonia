@@ -11,7 +11,7 @@ import (
 	"github.com/odysseia-greek/agora/plato/logging"
 	"github.com/odysseia-greek/attike/aristophanes/comedy"
 	"github.com/odysseia-greek/makedonia/eukleides/geometrias"
-	pb "github.com/odysseia-greek/makedonia/eukleides/proto"
+	v1 "github.com/odysseia-greek/makedonia/eukleides/gen/go/v1"
 	"google.golang.org/grpc"
 )
 
@@ -65,7 +65,7 @@ func main() {
 		),
 	)
 
-	pb.RegisterEukleidesServer(server, cfg)
+	v1.RegisterEukleidesServer(server, cfg)
 
 	logging.Info(fmt.Sprintf("Server listening on %s", port))
 	if err := server.Serve(listener); err != nil {

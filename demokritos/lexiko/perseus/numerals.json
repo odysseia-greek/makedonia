@@ -1,0 +1,200 @@
+[
+  {
+    "greek": "τεσσαράκοντα",
+    "english": "forty",
+    "dutch": "veertig",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "forty"
+          },
+          {
+            "language": "nl",
+            "definition": "veertig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "numeral": {
+      "kind": "cardinal",
+      "forms": {
+        "indeclinable": true
+      }
+    }
+  },
+  {
+    "greek": "τέσσαρες",
+    "english": "four",
+    "dutch": "vier",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "four"
+          },
+          {
+            "language": "nl",
+            "definition": "vier"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "declines in the plural with irregular third-declension forms"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "numeral": {
+      "kind": "cardinal",
+      "forms": {
+        "masculine_feminine": "τέσσαρες",
+        "neuter": "τέσσαρα"
+      }
+    }
+  },
+  {
+    "greek": "τετρακόσιοι",
+    "english": "four hundred",
+    "dutch": "vierhonderd",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "four hundred"
+          },
+          {
+            "language": "nl",
+            "definition": "vierhonderd"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "numeral": {
+      "kind": "cardinal",
+      "forms": {
+        "masculine": "τετρακόσιοι",
+        "feminine": "τετρακόσιαι",
+        "neuter": "τετρακόσια"
+      }
+    }
+  },
+  {
+    "greek": "τρεῖς",
+    "english": "three",
+    "dutch": "drie",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "three"
+          },
+          {
+            "language": "nl",
+            "definition": "drie"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "declines in the plural with irregular third-declension forms"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "numeral": {
+      "kind": "cardinal",
+      "forms": {
+        "masculine_feminine": "τρεῖς",
+        "neuter": "τρία"
+      }
+    }
+  },
+  {
+    "greek": "τριάκοντα",
+    "english": "thirty",
+    "dutch": "dertig",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "thirty"
+          },
+          {
+            "language": "nl",
+            "definition": "dertig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "numeral": {
+      "kind": "cardinal",
+      "forms": {
+        "indeclinable": true
+      }
+    }
+  },
+  {
+    "greek": "τριακόσιοι",
+    "english": "three hundred",
+    "dutch": "driehonderd",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "three hundred"
+          },
+          {
+            "language": "nl",
+            "definition": "driehonderd"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "numeral": {
+      "kind": "cardinal",
+      "forms": {
+        "masculine": "τριακόσιοι",
+        "feminine": "τριακόσιαι",
+        "neuter": "τριακόσια"
+      }
+    }
+  }
+]

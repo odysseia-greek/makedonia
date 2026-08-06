@@ -10,7 +10,7 @@ import (
 	arv1 "github.com/odysseia-greek/attike/aristophanes/gen/go/v1"
 	"github.com/odysseia-greek/makedonia/antigonos/monophthalmus"
 	"github.com/odysseia-greek/makedonia/eukleides/geometrias"
-	pbe "github.com/odysseia-greek/makedonia/eukleides/proto"
+	eukleidesv1 "github.com/odysseia-greek/makedonia/eukleides/gen/go/v1"
 	"github.com/odysseia-greek/makedonia/hefaistion/philia"
 	"github.com/odysseia-greek/makedonia/parmenion/strategos"
 	"github.com/odysseia-greek/makedonia/perdikkas/epimeleia"
@@ -20,7 +20,7 @@ import (
 
 type AlexandrosHandler struct {
 	Streamer        arv1.TraceService_ChorusClient
-	CounterStreamer pbe.Eukleides_CreateNewEntryClient
+	CounterStreamer eukleidesv1.Eukleides_CreateNewEntryClient
 	Counter         *geometrias.CounterClient
 	Randomizer      randomizer.Random
 	FuzzyClient     *hesiodos.GenericGrpcClient[*monophthalmus.FuzzyClient]

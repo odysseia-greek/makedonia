@@ -6,17 +6,17 @@ import (
 	"time"
 
 	arv1 "github.com/odysseia-greek/attike/aristophanes/gen/go/v1"
-	pb "github.com/odysseia-greek/makedonia/eukleides/proto"
+	v1 "github.com/odysseia-greek/makedonia/eukleides/gen/go/v1"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 )
 
 type CounterService interface {
 	WaitForHealthyState() bool
-	CreateNewEntry(ctx context.Context) (pb.Eukleides_CreateNewEntryClient, error)
-	RetrieveTopFive(ctx context.Context, in *pb.TopFiveRequest) (*pb.TopFiveResponse, error)
-	RetrieveTopFiveService(ctx context.Context, in *pb.TopFiveServiceRequest) (*pb.TopFive, error)
-	RetrieveTopFiveForSession(ctx context.Context, in *pb.TopFiveSessionRequest) (*pb.TopFiveResponse, error)
+	CreateNewEntry(ctx context.Context) (v1.Eukleides_CreateNewEntryClient, error)
+	RetrieveTopFive(ctx context.Context, in *v1.TopFiveRequest) (*v1.TopFiveResponse, error)
+	RetrieveTopFiveService(ctx context.Context, in *v1.TopFiveServiceRequest) (*v1.TopFive, error)
+	RetrieveTopFiveForSession(ctx context.Context, in *v1.TopFiveSessionRequest) (*v1.TopFiveResponse, error)
 }
 
 const (
@@ -27,13 +27,13 @@ type CounterServiceImpl struct {
 	Version  string
 	store    *Store
 	Streamer arv1.TraceService_ChorusClient
-	pb.UnimplementedEukleidesServer
+	v1.UnimplementedEukleidesServer
 }
 type CounterServiceClient struct {
 	Impl CounterService
 }
 type CounterClient struct {
-	counter pb.EukleidesClient
+	counter v1.EukleidesClient
 }
 
 func NewEukleidesClient(address string) (*CounterClient, error) {
@@ -44,7 +44,7 @@ func NewEukleidesClient(address string) (*CounterClient, error) {
 	if err != nil {
 		return nil, fmt.Errorf("failed to connect to tracing service: %w", err)
 	}
-	client := pb.NewEukleidesClient(conn)
+	client := v1.NewEukleidesClient(conn)
 	return &CounterClient{counter: client}, nil
 }
 
@@ -54,7 +54,7 @@ func (m *CounterClient) WaitForHealthyState() bool {
 	endTime := time.Now().Add(timeout)
 
 	for time.Now().Before(endTime) {
-		response, err := m.Health(context.Background(), &pb.HealthRequest{})
+		response, err := m.Health(context.Background(), &v1.HealthRequest{})
 		if err == nil && response.Healthy {
 			return true
 		}
@@ -65,22 +65,22 @@ func (m *CounterClient) WaitForHealthyState() bool {
 	return false
 }
 
-func (m *CounterClient) Health(ctx context.Context, request *pb.HealthRequest) (*pb.HealthResponse, error) {
+func (m *CounterClient) Health(ctx context.Context, request *v1.HealthRequest) (*v1.HealthResponse, error) {
 	return m.counter.Health(ctx, request)
 }
 
-func (m *CounterClient) CreateNewEntry(ctx context.Context) (pb.Eukleides_CreateNewEntryClient, error) {
+func (m *CounterClient) CreateNewEntry(ctx context.Context) (v1.Eukleides_CreateNewEntryClient, error) {
 	return m.counter.CreateNewEntry(ctx)
 }
 
-func (m *CounterClient) RetrieveTopFive(ctx context.Context, in *pb.TopFiveRequest) (*pb.TopFiveResponse, error) {
+func (m *CounterClient) RetrieveTopFive(ctx context.Context, in *v1.TopFiveRequest) (*v1.TopFiveResponse, error) {
 	return m.counter.RetrieveTopFive(ctx, in)
 }
 
-func (m *CounterClient) RetrieveTopFiveService(ctx context.Context, in *pb.TopFiveServiceRequest) (*pb.TopFive, error) {
+func (m *CounterClient) RetrieveTopFiveService(ctx context.Context, in *v1.TopFiveServiceRequest) (*v1.TopFive, error) {
 	return m.counter.RetrieveTopFiveService(ctx, in)
 }
 
-func (m *CounterClient) RetrieveTopFiveForSession(ctx context.Context, in *pb.TopFiveSessionRequest) (*pb.TopFiveResponse, error) {
+func (m *CounterClient) RetrieveTopFiveForSession(ctx context.Context, in *v1.TopFiveSessionRequest) (*v1.TopFiveResponse, error) {
 	return m.counter.RetrieveTopFiveForSession(ctx, in)
 }

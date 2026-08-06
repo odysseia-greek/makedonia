@@ -430,5 +430,4473 @@
       { "term": "hectic", "note": "via ἕξις ‘habit; state; condition’ (from ἔχω ‘to have’)" },
       { "term": "hexis", "note": "philosophical term ἕξις: a stable ‘having’/disposition (Aristotle)" }
     ]
+  },
+  {
+    "greek": "γαμέω",
+    "english": "to marry",
+    "dutch": "trouwen; huwen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "γαμέω",
+        "γαμῶ",
+        "ἔγημα",
+        "γεγάμηκα",
+        "γεγάμημαι",
+        "ἐγαμήθην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to marry"
+          },
+          {
+            "language": "nl",
+            "definition": "trouwen; huwen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "of a man, to marry a woman; in the middle/passive, to be married or given in marriage"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "-gamy",
+        "note": "combining form meaning marriage or reproductive union"
+      }
+    ]
+  },
+  {
+    "greek": "γελάω",
+    "english": "to laugh",
+    "dutch": "lachen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "γελάω",
+        "γελάσομαι",
+        "ἐγέλασα",
+        "γεγέλακα",
+        "—",
+        "ἐγελάσθην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to laugh"
+          },
+          {
+            "language": "nl",
+            "definition": "lachen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to laugh at or mock someone; to smile or appear cheerful"
+          },
+          {
+            "language": "nl",
+            "definition": "iemand uitlachen of bespotten; glimlachen of vrolijk lijken"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "gelastic",
+        "note": "a learned term meaning related to laughter, from γελάω"
+      }
+    ]
+  },
+  {
+    "greek": "γεννάω",
+    "english": "to beget; give birth to",
+    "dutch": "verwekken; ter wereld brengen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "γεννάω",
+        "γεννήσω",
+        "ἐγέννησα",
+        "γεγέννηκα",
+        "γεγέννημαι",
+        "ἐγεννήθην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to beget; give birth to"
+          },
+          {
+            "language": "nl",
+            "definition": "verwekken; ter wereld brengen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to produce or bring forth; figuratively, to cause or create"
+          },
+          {
+            "language": "nl",
+            "definition": "voortbrengen; figuurlijk: veroorzaken of scheppen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "generate",
+        "note": "belongs to the wider Indo-European word-family of birth and production"
+      }
+    ]
+  },
+  {
+    "greek": "γιγνώσκω",
+    "english": "to come to know; recognize",
+    "dutch": "leren kennen; herkennen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "γιγνώσκω",
+        "γνώσομαι",
+        "ἔγνων",
+        "ἔγνωκα",
+        "ἔγνωσμαι",
+        "ἐγνώσθην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to come to know; recognize"
+          },
+          {
+            "language": "nl",
+            "definition": "leren kennen; herkennen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to learn, perceive, understand, judge, or decide"
+          }
+        ]
+      },
+      {
+        "grade": 1,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to know carnally, have sex with"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "diagnosis",
+        "note": "from διάγνωσις, related to γιγνώσκω: discerning or knowing apart"
+      },
+      {
+        "term": "prognosis",
+        "note": "from πρόγνωσις: foreknowledge"
+      },
+      {
+        "term": "gnostic",
+        "note": "from γνωστικός, relating to knowledge"
+      }
+    ]
+  },
+  {
+    "greek": "φαίνω",
+    "english": "to show; bring to light",
+    "dutch": "tonen; aan het licht brengen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φαίνω",
+        "φανῶ",
+        "ἔφηνα",
+        "πέφηνα",
+        "πέφασμαι",
+        "ἐφάνην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to show; bring to light"
+          },
+          {
+            "language": "nl",
+            "definition": "tonen; aan het licht brengen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "in the middle/passive, to appear, seem, or become visible"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "phenomenon",
+        "note": "from φαινόμενον, “that which appears”"
+      },
+      {
+        "term": "fantasy",
+        "note": "related through φαντασία and the same Greek word-family of appearance"
+      }
+    ]
+  },
+  {
+    "greek": "φάσκω",
+    "english": "to say; assert; claim",
+    "dutch": "zeggen; beweren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φάσκω",
+        "φήσω",
+        "ἔφησα"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to say; assert; claim"
+          },
+          {
+            "language": "nl",
+            "definition": "zeggen; beweren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "often used of repeated or emphatic assertion; frequently represented in the imperfect as ἔφασκον"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "φεύγω",
+    "english": "to flee; escape",
+    "dutch": "vluchten; ontsnappen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φεύγω",
+        "φεύξομαι",
+        "ἔφυγον",
+        "πέφευγα"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to flee; escape"
+          },
+          {
+            "language": "nl",
+            "definition": "vluchten; ontsnappen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to avoid or shun; legally, to be prosecuted, accused, or exiled"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "fugitive",
+        "note": "a cognate rather than a direct Greek borrowing; compare the shared word-family of flight"
+      }
+    ]
+  },
+  {
+    "greek": "φημί",
+    "english": "to say; affirm",
+    "dutch": "zeggen; beweren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φημί",
+        "φήσω",
+        "ἔφησα"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to say; affirm"
+          },
+          {
+            "language": "nl",
+            "definition": "zeggen; beweren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to declare, assert, or answer; its present and imperfect forms are athematic and highly irregular"
+          },
+          {
+            "language": "nl",
+            "definition": "verklaren, beweren of antwoorden; de vormen van praesens en imperfectum zijn athematisch en sterk onregelmatig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "φθάνω",
+    "english": "to anticipate; arrive first",
+    "dutch": "voor zijn; eerder aankomen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φθάνω",
+        "φθήσομαι",
+        "ἔφθην",
+        "ἔφθακα"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to anticipate; arrive first"
+          },
+          {
+            "language": "nl",
+            "definition": "voor zijn; eerder aankomen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to do something before another person or before an expected event; often followed by a supplementary participle"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "φθείρω",
+    "english": "to destroy; corrupt",
+    "dutch": "vernietigen; bederven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φθείρω",
+        "φθερῶ",
+        "ἔφθειρα",
+        "ἔφθαρκα",
+        "ἔφθαρμαι",
+        "ἐφθάρην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to destroy; corrupt"
+          },
+          {
+            "language": "nl",
+            "definition": "vernietigen; bederven"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to ruin, spoil, waste, seduce, or cause to perish"
+          },
+          {
+            "language": "nl",
+            "definition": "te gronde richten, bederven, verspillen, verleiden of doen omkomen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "φοβέω",
+    "english": "to frighten; terrify",
+    "dutch": "bang maken; verschrikken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φοβέω",
+        "φοβήσω",
+        "ἐφόβησα",
+        "πεφόβηκα",
+        "πεφόβημαι",
+        "ἐφοβήθην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to frighten; terrify"
+          },
+          {
+            "language": "nl",
+            "definition": "bang maken; verschrikken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "in the middle/passive, to fear or be afraid"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "phobia",
+        "note": "from the related noun φόβος ‘fear’"
+      }
+    ]
+  },
+  {
+    "greek": "φράζω",
+    "english": "to tell; explain; point out",
+    "dutch": "vertellen; uitleggen; aanwijzen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φράζω",
+        "φράσω",
+        "ἔφρασα",
+        "πέφρακα",
+        "πέφρασμαι",
+        "ἐφράσθην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to tell; explain; point out"
+          },
+          {
+            "language": "nl",
+            "definition": "vertellen; uitleggen; aanwijzen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to make known, indicate, advise, or express in words"
+          },
+          {
+            "language": "nl",
+            "definition": "bekendmaken, aanduiden, adviseren of in woorden uitdrukken"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "phrase",
+        "note": "ultimately from Greek φράσις, a derivative of φράζω"
+      }
+    ]
+  },
+  {
+    "greek": "φρονέω",
+    "english": "to think; understand",
+    "dutch": "denken; begrijpen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φρονέω",
+        "φρονήσω",
+        "ἐφρόνησα",
+        "πεφρόνηκα"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to think; understand"
+          },
+          {
+            "language": "nl",
+            "definition": "denken; begrijpen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to possess understanding, adopt an attitude, intend, or be minded in a particular way"
+          },
+          {
+            "language": "nl",
+            "definition": "verstand bezitten, een houding aannemen, iets van plan zijn of ergens op een bepaalde manier over denken"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "phronesis",
+        "note": "from φρόνησις, practical understanding or wisdom"
+      }
+    ]
+  },
+  {
+    "greek": "φροντίζω",
+    "english": "to think about; consider",
+    "dutch": "nadenken over; overwegen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φροντίζω",
+        "φροντιῶ",
+        "ἐφρόντισα",
+        "πεφρόντικα",
+        "πεφρόντισμαι",
+        "ἐφροντίσθην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to think about; consider"
+          },
+          {
+            "language": "nl",
+            "definition": "nadenken over; overwegen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to take thought or care for something; to ponder, investigate, or worry"
+          },
+          {
+            "language": "nl",
+            "definition": "aandacht of zorg aan iets besteden; overpeinzen, onderzoeken of zich zorgen maken"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "φυλάσσω",
+    "english": "to guard; watch",
+    "dutch": "bewaken; beschermen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φυλάσσω",
+        "φυλάξω",
+        "ἐφύλαξα",
+        "πεφύλαχα",
+        "πεφύλαγμαι",
+        "ἐφυλάχθην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to guard; watch"
+          },
+          {
+            "language": "nl",
+            "definition": "bewaken; beschermen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to keep safe, preserve, observe, or be on guard against"
+          },
+          {
+            "language": "nl",
+            "definition": "veilig bewaren, beschermen, naleven of op zijn hoede zijn voor"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "φύω",
+    "english": "to produce; bring forth",
+    "dutch": "voortbrengen; doen groeien",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φύω",
+        "φύσω",
+        "ἔφυσα",
+        "πέφυκα",
+        "πέφυμαι",
+        "ἐφύην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to produce; bring forth"
+          },
+          {
+            "language": "nl",
+            "definition": "voortbrengen; doen groeien"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "in intransitive and perfect forms, to grow, arise, or be naturally constituted"
+          },
+          {
+            "language": "nl",
+            "definition": "in intransitieve en perfectumvormen: groeien, ontstaan of van nature aangelegd zijn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "physics / physical",
+        "note": "through φύσις, the nature or growth of a thing"
+      }
+    ]
+  },
+  {
+    "greek": "φωνέω",
+    "english": "to make a sound; call; speak",
+    "dutch": "geluid maken; roepen; spreken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "φωνέω",
+        "φωνήσω",
+        "ἐφώνησα",
+        "πεφώνηκα",
+        "πεφώνημαι",
+        "ἐφωνήθην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to make a sound; call; speak"
+          },
+          {
+            "language": "nl",
+            "definition": "geluid maken; roepen; spreken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to produce a voice or sound, call out, address, or name someone"
+          },
+          {
+            "language": "nl",
+            "definition": "een stem of geluid voortbrengen, roepen, aanspreken of iemand benoemen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "telephone / phonetics",
+        "note": "formed from the word-family of φωνή ‘sound, voice’"
+      }
+    ]
+  },
+  {
+    "greek": "ζητέω",
+    "english": "to seek; look for",
+    "dutch": "zoeken; op zoek zijn naar",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "ζητέω",
+        "ζητήσω",
+        "ἐζήτησα",
+        "ἐζήτηκα",
+        "ἐζήτημαι",
+        "ἐζητήθην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to seek; look for"
+          },
+          {
+            "language": "nl",
+            "definition": "zoeken; op zoek zijn naar"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to inquire into, investigate, demand, or desire"
+          },
+          {
+            "language": "nl",
+            "definition": "onderzoeken, navraag doen, eisen of verlangen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "zetetic",
+        "note": "a learned word meaning proceeding by inquiry or investigation, from ζητητικός"
+      }
+    ]
+  },
+  {
+    "greek": "ψεύδω",
+    "english": "to deceive; cheat",
+    "dutch": "bedriegen; misleiden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "ψεύδω",
+        "ψεύσω",
+        "ἔψευσα",
+        "—",
+        "ἔψευσμαι",
+        "ἐψεύσθην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to deceive; cheat"
+          },
+          {
+            "language": "nl",
+            "definition": "bedriegen; misleiden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "in the middle, ψεύδομαι, to lie, speak falsely, or be mistaken"
+          },
+          {
+            "language": "nl",
+            "definition": "in het medium, ψεύδομαι: liegen, onwaarheid spreken of zich vergissen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "pseudo-",
+        "note": "from the same Greek word-family, denoting something false or spurious"
+      }
+    ]
+  },
+  {
+    "greek": "ψηφίζω",
+    "english": "to vote; put to a vote",
+    "dutch": "stemmen; in stemming brengen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "verb": {
+      "principalParts": [
+        "ψηφίζω",
+        "ψηφιῶ",
+        "ἐψήφισα",
+        "πεψήφικα",
+        "πεψήφισμαι",
+        "ἐψηφίσθην"
+      ]
+    },
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to vote; put to a vote"
+          },
+          {
+            "language": "nl",
+            "definition": "stemmen; in stemming brengen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to count with pebbles; to calculate, decide by vote, or pass a decree"
+          },
+          {
+            "language": "nl",
+            "definition": "met steentjes tellen; berekenen, door stemming besluiten of een decreet aannemen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "psephology",
+        "note": "the study of elections and voting, from ψῆφος ‘voting pebble, vote’"
+      }
+    ]
+  },
+  {
+    "greek": "ὠφελέω",
+    "english": "to help; benefit",
+    "dutch": "helpen; bevoordelen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to help; benefit"
+          },
+          {
+            "language": "nl",
+            "definition": "helpen; bevoordelen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to assist or be useful; in the passive, to receive help or benefit"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ὠφελέω",
+        "ὠφελήσω",
+        "ὠφέλησα",
+        "ὠφέληκα",
+        "ὠφέλημαι",
+        "ὠφελήθην"
+      ]
+    }
+  },
+  {
+    "greek": "χαίρω",
+    "english": "to rejoice; be glad",
+    "dutch": "blij zijn; zich verheugen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to rejoice; be glad"
+          },
+          {
+            "language": "nl",
+            "definition": "blij zijn; zich verheugen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to take pleasure; used imperatively as a greeting or farewell: χαῖρε"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "chairo",
+        "note": "recognized from the Greek greeting χαῖρε, literally “rejoice”"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "χαίρω",
+        "χαιρήσω",
+        "ἐχάρην",
+        "κεχάρηκα"
+      ]
+    }
+  },
+  {
+    "greek": "χειρόω",
+    "english": "to subdue; master",
+    "dutch": "onderwerpen; overmeesteren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to subdue; master"
+          },
+          {
+            "language": "nl",
+            "definition": "onderwerpen; overmeesteren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to get into one’s hands, conquer, manage, or overpower"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "χειρόω",
+        "χειρώσω",
+        "ἐχείρωσα",
+        "κεχείρωκα",
+        "κεχείρωμαι",
+        "ἐχειρώθην"
+      ]
+    }
+  },
+  {
+    "greek": "χέω",
+    "english": "to pour",
+    "dutch": "gieten; schenken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to pour"
+          },
+          {
+            "language": "nl",
+            "definition": "gieten; schenken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to pour out, shed, scatter, or cause to flow; often appears with contracted forms"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "χέω",
+        "χεῶ",
+        "ἔχεα",
+        "κέχυκα",
+        "κέχυμαι",
+        "ἐχύθην"
+      ]
+    }
+  },
+  {
+    "greek": "χόω",
+    "english": "to heap up; bury",
+    "dutch": "ophopen; begraven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to heap up; bury"
+          },
+          {
+            "language": "nl",
+            "definition": "ophopen; begraven"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to pile earth over something, build up a mound, dam, or burial heap"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "χόω",
+        "χώσω",
+        "ἔχωσα",
+        "κέχωκα",
+        "κέχωσμαι",
+        "ἐχώσθην"
+      ]
+    }
+  },
+  {
+    "greek": "χράομαι",
+    "english": "to use",
+    "dutch": "gebruiken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to use"
+          },
+          {
+            "language": "nl",
+            "definition": "gebruiken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to use, employ, experience, or deal with; normally governs the dative"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "χράομαι",
+        "χρήσομαι",
+        "ἐχρησάμην",
+        "κέχρημαι"
+      ]
+    }
+  },
+  {
+    "greek": "χράω",
+    "english": "to furnish; proclaim; desire",
+    "dutch": "verschaffen; verkondigen; verlangen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to furnish; proclaim; desire"
+          },
+          {
+            "language": "nl",
+            "definition": "verschaffen; verkondigen; verlangen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "several historically distinct verbs share this spelling: to furnish; to proclaim an oracle; to attack, desire, or be eager"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "χράω"
+      ]
+    }
+  },
+  {
+    "greek": "χρή",
+    "english": "it is necessary; one must",
+    "dutch": "het is nodig; men moet",
+    "linkedWord": "δεῖ",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "it is necessary; one must"
+          },
+          {
+            "language": "nl",
+            "definition": "het is nodig; men moet"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "an impersonal defective verb, commonly constructed with an accusative and infinitive"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "χρή",
+        "χρῆν"
+      ]
+    }
+  },
+  {
+    "greek": "χωρέω",
+    "english": "to go; move; make room",
+    "dutch": "gaan; bewegen; plaatsmaken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to go; move; make room"
+          },
+          {
+            "language": "nl",
+            "definition": "gaan; bewegen; plaatsmaken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to advance, withdraw, contain, hold, or have capacity for something"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "χωρέω",
+        "χωρήσω",
+        "ἐχώρησα",
+        "κεχώρηκα"
+      ]
+    }
+  },
+  {
+    "greek": "ὑβρίζω",
+    "english": "to outrage; insult",
+    "dutch": "beledigen; krenken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to outrage; insult"
+          },
+          {
+            "language": "nl",
+            "definition": "beledigen; krenken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to behave violently or insolently, mistreat someone, or commit an outrage"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "hubris",
+        "note": "from the related noun ὕβρις"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "ὑβρίζω",
+        "ὑβριῶ",
+        "ὕβρισα",
+        "ὕβρικα",
+        "ὕβρισμαι",
+        "ὑβρίσθην"
+      ]
+    }
+  },
+  {
+    "greek": "ὑπερβάλλω",
+    "english": "to surpass; exceed",
+    "dutch": "overtreffen; overschrijden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to surpass; exceed"
+          },
+          {
+            "language": "nl",
+            "definition": "overtreffen; overschrijden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to throw beyond, go past, excel, exaggerate, or cross over"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ὑπερβάλλω",
+        "ὑπερβαλῶ",
+        "ὑπερέβαλον",
+        "ὑπερβέβληκα",
+        "ὑπερβέβλημαι",
+        "ὑπερεβλήθην"
+      ]
+    }
+  },
+  {
+    "greek": "ὑπισχνέομαι",
+    "english": "to promise; undertake",
+    "dutch": "beloven; toezeggen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to promise; undertake"
+          },
+          {
+            "language": "nl",
+            "definition": "beloven; toezeggen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to undertake or promise that one will do something"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ὑπισχνέομαι",
+        "ὑποσχήσομαι",
+        "ὑπεσχόμην",
+        "ὑπέσχημαι"
+      ]
+    }
+  },
+  {
+    "greek": "ὑπακούω",
+    "english": "to listen to; obey",
+    "dutch": "luisteren naar; gehoorzamen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to listen to; obey"
+          },
+          {
+            "language": "nl",
+            "definition": "luisteren naar; gehoorzamen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to answer when called, give ear to, heed, or obey"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ὑπακούω",
+        "ὑπακούσομαι",
+        "ὑπήκουσα",
+        "ὑπακήκοα"
+      ]
+    }
+  },
+  {
+    "greek": "ὑπάρχω",
+    "english": "to begin; exist; belong",
+    "dutch": "beginnen; bestaan; toebehoren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to begin; exist; belong"
+          },
+          {
+            "language": "nl",
+            "definition": "beginnen; bestaan; toebehoren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to make a beginning; to be at hand, be available, exist, or belong to someone"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ὑπάρχω",
+        "ὑπάρξω",
+        "ὑπῆρξα",
+        "ὕπαρχα"
+      ]
+    }
+  },
+  {
+    "greek": "ὑπολαμβάνω",
+    "english": "to take up; suppose",
+    "dutch": "opnemen; veronderstellen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to take up; suppose"
+          },
+          {
+            "language": "nl",
+            "definition": "opnemen; veronderstellen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to take up from below, support, interrupt or reply, assume, understand, or suppose"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ὑπολαμβάνω",
+        "ὑπολήψομαι",
+        "ὑπέλαβον",
+        "ὑπείληφα",
+        "ὑπείλημμαι",
+        "ὑπελήφθην"
+      ]
+    }
+  },
+  {
+    "greek": "ὑπομένω",
+    "english": "to remain; endure",
+    "dutch": "blijven; verdragen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to remain; endure"
+          },
+          {
+            "language": "nl",
+            "definition": "blijven; verdragen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to stay behind, await, stand one’s ground, withstand, survive, or endure"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ὑπομένω",
+        "ὑπομενῶ",
+        "ὑπέμεινα",
+        "ὑπομεμένηκα"
+      ]
+    }
+  },
+  {
+    "greek": "ῥέω",
+    "english": "to flow",
+    "dutch": "stromen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to flow"
+          },
+          {
+            "language": "nl",
+            "definition": "stromen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to flow, stream, run, fall off, or be in a state of flux"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "rheology",
+        "note": "the science of flow and deformation, from ῥέω"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "ῥέω",
+        "ῥυήσομαι",
+        "ἐρρύην",
+        "ἐρρύηκα"
+      ]
+    }
+  },
+  {
+    "greek": "σημαίνω",
+    "english": "to show; signify",
+    "dutch": "tonen; betekenen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to show; signify"
+          },
+          {
+            "language": "nl",
+            "definition": "tonen; betekenen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to give a sign, indicate, command, or communicate"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "semantics",
+        "note": "from σημαντικός and the word-family of σημεῖον"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "σημαίνω",
+        "σημανῶ",
+        "ἐσήμηνα",
+        "σεσήμαγκα",
+        "σεσήμασμαι",
+        "ἐσημάνθην"
+      ]
+    }
+  },
+  {
+    "greek": "σκέπτομαι",
+    "english": "to examine; consider",
+    "dutch": "onderzoeken; overwegen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to examine; consider"
+          },
+          {
+            "language": "nl",
+            "definition": "onderzoeken; overwegen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to look carefully, inspect, consider, or reflect"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "sceptic",
+        "note": "from σκεπτικός, one who inquires or examines"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "σκέπτομαι",
+        "σκέψομαι",
+        "ἐσκεψάμην",
+        "ἔσκεμμαι"
+      ]
+    }
+  },
+  {
+    "greek": "σκευάζω",
+    "english": "to prepare; equip",
+    "dutch": "voorbereiden; uitrusten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to prepare; equip"
+          },
+          {
+            "language": "nl",
+            "definition": "voorbereiden; uitrusten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to furnish, equip, construct, prepare, or arrange"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "σκευάζω",
+        "σκευάσω",
+        "ἐσκεύασα",
+        "ἐσκεύακα",
+        "ἐσκεύασμαι",
+        "ἐσκευάσθην"
+      ]
+    }
+  },
+  {
+    "greek": "σκοπέω",
+    "english": "to look at; examine",
+    "dutch": "bekijken; onderzoeken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to look at; examine"
+          },
+          {
+            "language": "nl",
+            "definition": "bekijken; onderzoeken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to observe, watch, consider, or investigate"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "scope",
+        "note": "from σκοπός and the same word-family of looking"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "σκοπέω",
+        "σκοπήσω",
+        "ἐσκόπησα",
+        "ἐσκόπηκα",
+        "ἐσκόπημαι",
+        "ἐσκοπήθην"
+      ]
+    }
+  },
+  {
+    "greek": "σπεύδω",
+    "english": "to hurry; be eager",
+    "dutch": "zich haasten; ijverig zijn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to hurry; be eager"
+          },
+          {
+            "language": "nl",
+            "definition": "zich haasten; ijverig zijn"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to hasten, urge onward, strive, or be zealous"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "σπεύδω",
+        "σπεύσω",
+        "ἔσπευσα",
+        "ἔσπευκα"
+      ]
+    }
+  },
+  {
+    "greek": "σπουδάζω",
+    "english": "to hurry; be serious",
+    "dutch": "zich haasten; zich ernstig inspannen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to hurry; be serious"
+          },
+          {
+            "language": "nl",
+            "definition": "zich haasten; zich ernstig inspannen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to make haste, work earnestly, be serious, or study diligently"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "σπουδάζω",
+        "σπουδάσω",
+        "ἐσπούδασα",
+        "ἐσπούδακα"
+      ]
+    }
+  },
+  {
+    "greek": "στέλλω",
+    "english": "to send; dispatch",
+    "dutch": "zenden; sturen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to send; dispatch"
+          },
+          {
+            "language": "nl",
+            "definition": "zenden; sturen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to set in order, equip, send, restrain, or withdraw"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "στέλλω",
+        "στελῶ",
+        "ἔστειλα",
+        "ἔσταλκα",
+        "ἔσταλμαι",
+        "ἐστάλην"
+      ]
+    }
+  },
+  {
+    "greek": "στερέω",
+    "english": "to deprive; separate",
+    "dutch": "beroven; scheiden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to deprive; separate"
+          },
+          {
+            "language": "nl",
+            "definition": "beroven; scheiden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to deprive someone of something, usually with a genitive or double accusative"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "στερέω",
+        "στερήσω",
+        "ἐστέρησα",
+        "ἐστέρηκα",
+        "ἐστέρημαι",
+        "ἐστερήθην"
+      ]
+    }
+  },
+  {
+    "greek": "στεφανόω",
+    "english": "to crown; surround",
+    "dutch": "kronen; omringen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to crown; surround"
+          },
+          {
+            "language": "nl",
+            "definition": "kronen; omringen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to put a wreath or crown on, encircle, or honour"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "στεφανόω",
+        "στεφανώσω",
+        "ἐστεφάνωσα",
+        "ἐστεφάνωκα",
+        "ἐστεφάνωμαι",
+        "ἐστεφανώθην"
+      ]
+    }
+  },
+  {
+    "greek": "στρατεύω",
+    "english": "to serve as a soldier; campaign",
+    "dutch": "krijgsdienst verrichten; veldtocht voeren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to serve as a soldier; campaign"
+          },
+          {
+            "language": "nl",
+            "definition": "krijgsdienst verrichten; veldtocht voeren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "often middle στρατεύομαι: to take the field or conduct a campaign"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "στρατεύω",
+        "στρατεύσω",
+        "ἐστράτευσα",
+        "ἐστράτευκα",
+        "ἐστράτευμαι",
+        "ἐστρατεύθην"
+      ]
+    }
+  },
+  {
+    "greek": "στρατοπεδεύω",
+    "english": "to encamp",
+    "dutch": "een kamp opslaan",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to encamp"
+          },
+          {
+            "language": "nl",
+            "definition": "een kamp opslaan"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to pitch camp or be stationed in camp"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "στρατοπεδεύω",
+        "στρατοπεδεύσω",
+        "ἐστρατοπέδευσα"
+      ]
+    }
+  },
+  {
+    "greek": "στρέφω",
+    "english": "to turn; twist",
+    "dutch": "draaien; wenden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to turn; twist"
+          },
+          {
+            "language": "nl",
+            "definition": "draaien; wenden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to turn, twist, change direction; passive or middle: turn oneself"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "strophe",
+        "note": "from στροφή, a turn, derived from στρέφω"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "στρέφω",
+        "στρέψω",
+        "ἔστρεψα",
+        "ἔστροφα",
+        "ἔστραμμαι",
+        "ἐστράφην"
+      ]
+    }
+  },
+  {
+    "greek": "συνάγω",
+    "english": "to bring together; collect",
+    "dutch": "samenbrengen; verzamelen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to bring together; collect"
+          },
+          {
+            "language": "nl",
+            "definition": "samenbrengen; verzamelen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to gather, assemble, contract, or infer"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "synagogue",
+        "note": "from συναγωγή, an assembly or gathering"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "συνάγω",
+        "συνάξω",
+        "συνήγαγον",
+        "συνῆχα",
+        "συνῆγμαι",
+        "συνήχθην"
+      ]
+    }
+  },
+  {
+    "greek": "συνάπτω",
+    "english": "to join; bind together",
+    "dutch": "verbinden; samenbinden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to join; bind together"
+          },
+          {
+            "language": "nl",
+            "definition": "verbinden; samenbinden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to fasten together, connect, engage, or conclude an agreement"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "synapse",
+        "note": "from σύναψις, a joining together"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "συνάπτω",
+        "συνάψω",
+        "συνῆψα",
+        "συνῆφα",
+        "συνῆμμαι",
+        "συνήφθην"
+      ]
+    }
+  },
+  {
+    "greek": "συλλαμβάνω",
+    "english": "to seize; collect; comprehend",
+    "dutch": "grijpen; verzamelen; begrijpen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to seize; collect; comprehend"
+          },
+          {
+            "language": "nl",
+            "definition": "grijpen; verzamelen; begrijpen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to take together, arrest, assist, conceive, or comprehend"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "συλλαμβάνω",
+        "συλλήψομαι",
+        "συνέλαβον",
+        "συνείληφα",
+        "συνείλημμαι",
+        "συνελήφθην"
+      ]
+    }
+  },
+  {
+    "greek": "συμβαίνω",
+    "english": "to happen; come together",
+    "dutch": "gebeuren; samenkomen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to happen; come together"
+          },
+          {
+            "language": "nl",
+            "definition": "gebeuren; samenkomen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to come together, agree, result, happen, or befall; often impersonal with a participle"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "συμβαίνω",
+        "συμβήσομαι",
+        "συνέβην",
+        "συμβέβηκα"
+      ]
+    }
+  },
+  {
+    "greek": "συμβάλλω",
+    "english": "to throw together; contribute",
+    "dutch": "samenwerpen; bijdragen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to throw together; contribute"
+          },
+          {
+            "language": "nl",
+            "definition": "samenwerpen; bijdragen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to bring together, compare, interpret, contribute, or encounter"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "symbol",
+        "note": "from σύμβολον, a token formed from things put together"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "συμβάλλω",
+        "συμβαλῶ",
+        "συνέβαλον",
+        "συμβέβληκα",
+        "συμβέβλημαι",
+        "συνεβλήθην"
+      ]
+    }
+  },
+  {
+    "greek": "συμβουλεύω",
+    "english": "to advise; deliberate",
+    "dutch": "adviseren; overleggen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to advise; deliberate"
+          },
+          {
+            "language": "nl",
+            "definition": "adviseren; overleggen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "active: advise someone; middle: deliberate or take counsel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "συμβουλεύω",
+        "συμβουλεύσω",
+        "συνεβούλευσα",
+        "συμβεβούλευκα",
+        "συμβεβούλευμαι",
+        "συνεβουλεύθην"
+      ]
+    }
+  },
+  {
+    "greek": "σύνειμι",
+    "english": "to be with; associate",
+    "dutch": "samenzijn; omgaan met",
+    "linkedWord": "εἰμί",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to be with; associate"
+          },
+          {
+            "language": "nl",
+            "definition": "samenzijn; omgaan met"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "compound of σύν + εἰμί; context distinguishes it from σύνειμι “go together” formed from εἶμι"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "σύνειμι"
+      ]
+    }
+  },
+  {
+    "greek": "συνέρχομαι",
+    "english": "to come together; assemble",
+    "dutch": "samenkomen; bijeenkomen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to come together; assemble"
+          },
+          {
+            "language": "nl",
+            "definition": "samenkomen; bijeenkomen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to meet, assemble, unite, or engage in conversation"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "συνέρχομαι",
+        "συνελεύσομαι",
+        "συνῆλθον",
+        "συνελήλυθα"
+      ]
+    }
+  },
+  {
+    "greek": "συνίστημι",
+    "english": "to bring together; establish",
+    "dutch": "samenbrengen; oprichten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to bring together; establish"
+          },
+          {
+            "language": "nl",
+            "definition": "samenbrengen; oprichten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "transitive: combine or establish; intransitive: come together, stand together, or arise"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "συνίστημι",
+        "συστήσω",
+        "συνέστησα",
+        "συνέστηκα",
+        "συνέσταμαι",
+        "συνεστάθην"
+      ]
+    }
+  },
+  {
+    "greek": "συμμαχέω",
+    "english": "to be an ally; fight alongside",
+    "dutch": "bondgenoot zijn; meevechten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to be an ally; fight alongside"
+          },
+          {
+            "language": "nl",
+            "definition": "bondgenoot zijn; meevechten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to make common cause or fight as an ally"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "συμμαχέω",
+        "συμμαχήσω",
+        "συνεμάχησα"
+      ]
+    }
+  },
+  {
+    "greek": "συμφέρω",
+    "english": "to bring together; benefit",
+    "dutch": "samenbrengen; baten",
+    "linkedWord": "φέρω",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to bring together; benefit"
+          },
+          {
+            "language": "nl",
+            "definition": "samenbrengen; baten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to contribute, be useful or advantageous; impersonal συμφέρει commonly takes the dative"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "συμφέρω",
+        "συνοίσω",
+        "συνήνεγκον",
+        "συνενήνοχα",
+        "συνενήνεγμαι",
+        "συνηνέχθην"
+      ]
+    }
+  },
+  {
+    "greek": "συντάσσω",
+    "english": "to arrange; marshal",
+    "dutch": "ordenen; opstellen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to arrange; marshal"
+          },
+          {
+            "language": "nl",
+            "definition": "ordenen; opstellen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to arrange together, draw up, assign, or place in formation"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "syntax",
+        "note": "from σύνταξις, arrangement, especially of words"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "συντάσσω",
+        "συντάξω",
+        "συνέταξα",
+        "συντέταχα",
+        "συντέταγμαι",
+        "συνετάχθην"
+      ]
+    }
+  },
+  {
+    "greek": "συντίθημι",
+    "english": "to put together; compose",
+    "dutch": "samenstellen; overeenkomen",
+    "linkedWord": "τίθημι",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to put together; compose"
+          },
+          {
+            "language": "nl",
+            "definition": "samenstellen; overeenkomen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to compose, combine, agree, or make a compact"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "συντίθημι",
+        "συνθήσω",
+        "συνέθηκα",
+        "συντέθεικα",
+        "συντέθειμαι",
+        "συνετέθην"
+      ]
+    }
+  },
+  {
+    "greek": "συγχωρέω",
+    "english": "to come together; agree; concede",
+    "dutch": "samenkomen; instemmen; toegeven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to come together; agree; concede"
+          },
+          {
+            "language": "nl",
+            "definition": "samenkomen; instemmen; toegeven"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to make room, give way, permit, concede, or agree"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "συγχωρέω",
+        "συγχωρήσω",
+        "συνεχώρησα",
+        "συγκεχώρηκα"
+      ]
+    }
+  },
+  {
+    "greek": "σφάζω",
+    "english": "to slaughter; kill",
+    "dutch": "slachten; doden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to slaughter; kill"
+          },
+          {
+            "language": "nl",
+            "definition": "slachten; doden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to slaughter an animal, cut the throat, or kill violently"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "σφάζω",
+        "σφάξω",
+        "ἔσφαξα",
+        "ἔσφαγμαι",
+        "ἐσφάγην"
+      ]
+    }
+  },
+  {
+    "greek": "σώζω",
+    "english": "to save; preserve",
+    "dutch": "redden; bewaren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to save; preserve"
+          },
+          {
+            "language": "nl",
+            "definition": "redden; bewaren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to keep safe, rescue, preserve, or return safely"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "σώζω",
+        "σώσω",
+        "ἔσωσα",
+        "σέσωκα",
+        "σέσωσμαι",
+        "ἐσώθην"
+      ]
+    }
+  },
+  {
+    "greek": "τάσσω",
+    "english": "to arrange; assign",
+    "dutch": "ordenen; toewijzen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to arrange; assign"
+          },
+          {
+            "language": "nl",
+            "definition": "ordenen; toewijzen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to put in order, station troops, appoint, prescribe, or assess"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τάσσω",
+        "τάξω",
+        "ἔταξα",
+        "τέταχα",
+        "τέταγμαι",
+        "ἐτάχθην"
+      ]
+    }
+  },
+  {
+    "greek": "τείνω",
+    "english": "to stretch; extend",
+    "dutch": "strekken; uitstrekken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to stretch; extend"
+          },
+          {
+            "language": "nl",
+            "definition": "strekken; uitstrekken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to stretch, strain, extend, direct, or aim"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "tension",
+        "note": "a cognate through the Indo-European root of stretching, not a direct Greek borrowing"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "τείνω",
+        "τενῶ",
+        "ἔτεινα",
+        "τέτακα",
+        "τέταμαι",
+        "ἐτάθην"
+      ]
+    }
+  },
+  {
+    "greek": "τειχέω",
+    "english": "to build or fortify with walls",
+    "dutch": "muren bouwen; versterken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to build or fortify with walls"
+          },
+          {
+            "language": "nl",
+            "definition": "muren bouwen; versterken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to surround with a defensive wall or fortify"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τειχέω",
+        "τειχιῶ",
+        "ἐτείχισα",
+        "τετείχικα",
+        "τετείχισμαι",
+        "ἐτειχίσθην"
+      ]
+    }
+  },
+  {
+    "greek": "τελευτάω",
+    "english": "to finish; die",
+    "dutch": "eindigen; sterven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to finish; die"
+          },
+          {
+            "language": "nl",
+            "definition": "eindigen; sterven"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to bring to an end or, intransitively, come to one’s end and die"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τελευτάω",
+        "τελευτήσω",
+        "ἐτελεύτησα",
+        "τετελεύτηκα"
+      ]
+    }
+  },
+  {
+    "greek": "τελέω",
+    "english": "to complete; fulfil",
+    "dutch": "voltooien; vervullen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to complete; fulfil"
+          },
+          {
+            "language": "nl",
+            "definition": "voltooien; vervullen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to accomplish, initiate, perform a rite, pay, or bring to completion"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τελέω",
+        "τελῶ",
+        "ἐτέλεσα",
+        "τετέλεκα",
+        "τετέλεσμαι",
+        "ἐτελέσθην"
+      ]
+    }
+  },
+  {
+    "greek": "τέμνω",
+    "english": "to cut",
+    "dutch": "snijden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to cut"
+          },
+          {
+            "language": "nl",
+            "definition": "snijden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to cut, divide, wound, sacrifice, or traverse by a shortcut"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "anatomy",
+        "note": "from ἀνατομή, cutting up, derived from τέμνω"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "τέμνω",
+        "τεμῶ",
+        "ἔτεμον",
+        "τέτμηκα",
+        "τέτμημαι",
+        "ἐτμήθην"
+      ]
+    }
+  },
+  {
+    "greek": "τεύχω",
+    "english": "to make; build; equip",
+    "dutch": "maken; bouwen; uitrusten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to make; build; equip"
+          },
+          {
+            "language": "nl",
+            "definition": "maken; bouwen; uitrusten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to make, prepare, equip, or cause; especially common in poetry"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τεύχω",
+        "τεύξω",
+        "ἔτευξα",
+        "τέτυχα",
+        "τέτυγμαι",
+        "ἐτύχθην"
+      ]
+    }
+  },
+  {
+    "greek": "τηρέω",
+    "english": "to watch; guard",
+    "dutch": "bewaken; in het oog houden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to watch; guard"
+          },
+          {
+            "language": "nl",
+            "definition": "bewaken; in het oog houden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to keep watch, preserve, observe, or reserve"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τηρέω",
+        "τηρήσω",
+        "ἐτήρησα",
+        "τετήρηκα",
+        "τετήρημαι",
+        "ἐτηρήθην"
+      ]
+    }
+  },
+  {
+    "greek": "τίθημι",
+    "english": "to put; place",
+    "dutch": "zetten; leggen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to put; place"
+          },
+          {
+            "language": "nl",
+            "definition": "zetten; leggen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to put, place, set, establish, make, or appoint"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τίθημι",
+        "θήσω",
+        "ἔθηκα",
+        "τέθεικα",
+        "τέθειμαι",
+        "ἐτέθην"
+      ]
+    }
+  },
+  {
+    "greek": "τίκτω",
+    "english": "to give birth; beget",
+    "dutch": "baren; verwekken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to give birth; beget"
+          },
+          {
+            "language": "nl",
+            "definition": "baren; verwekken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to bear or beget children; figuratively produce or bring forth"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τίκτω",
+        "τέξομαι",
+        "ἔτεκον",
+        "τέτοκα"
+      ]
+    }
+  },
+  {
+    "greek": "τιμάω",
+    "english": "to honour; value",
+    "dutch": "eren; waarderen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to honour; value"
+          },
+          {
+            "language": "nl",
+            "definition": "eren; waarderen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to honour, value, assess a price, reward, or punish"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τιμάω",
+        "τιμήσω",
+        "ἐτίμησα",
+        "τετίμηκα",
+        "τετίμημαι",
+        "ἐτιμήθην"
+      ]
+    }
+  },
+  {
+    "greek": "τιμωρέω",
+    "english": "to help; avenge; punish",
+    "dutch": "helpen; wreken; straffen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to help; avenge; punish"
+          },
+          {
+            "language": "nl",
+            "definition": "helpen; wreken; straffen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "active originally helps or avenges another; middle commonly exacts vengeance or punishes"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τιμωρέω",
+        "τιμωρήσω",
+        "ἐτιμώρησα",
+        "τετιμώρηκα",
+        "τετιμώρημαι",
+        "ἐτιμωρήθην"
+      ]
+    }
+  },
+  {
+    "greek": "τολμάω",
+    "english": "to dare; endure",
+    "dutch": "durven; verdragen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to dare; endure"
+          },
+          {
+            "language": "nl",
+            "definition": "durven; verdragen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to have courage to do something, venture, or endure"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τολμάω",
+        "τολμήσω",
+        "ἐτόλμησα",
+        "τετόλμηκα"
+      ]
+    }
+  },
+  {
+    "greek": "τρέπω",
+    "english": "to turn; rout",
+    "dutch": "wenden; op de vlucht jagen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to turn; rout"
+          },
+          {
+            "language": "nl",
+            "definition": "wenden; op de vlucht jagen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to turn or direct; in battle, put to flight; middle/passive, turn oneself"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τρέπω",
+        "τρέψω",
+        "ἔτρεψα",
+        "τέτροφα",
+        "τέτραμμαι",
+        "ἐτράπην"
+      ]
+    }
+  },
+  {
+    "greek": "τρέφω",
+    "english": "to nourish; rear",
+    "dutch": "voeden; grootbrengen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to nourish; rear"
+          },
+          {
+            "language": "nl",
+            "definition": "voeden; grootbrengen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to nourish, raise, maintain, cause to grow, or congeal"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τρέφω",
+        "θρέψω",
+        "ἔθρεψα",
+        "τέτροφα",
+        "τέθραμμαι",
+        "ἐτράφην"
+      ]
+    }
+  },
+  {
+    "greek": "τρέχω",
+    "english": "to run",
+    "dutch": "rennen; lopen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to run"
+          },
+          {
+            "language": "nl",
+            "definition": "rennen; lopen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to run, hurry, race, or extend in a direction"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τρέχω",
+        "δραμοῦμαι",
+        "ἔδραμον",
+        "δεδράμηκα"
+      ]
+    }
+  },
+  {
+    "greek": "τρέω",
+    "english": "to flee in fear",
+    "dutch": "uit angst vluchten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to flee in fear"
+          },
+          {
+            "language": "nl",
+            "definition": "uit angst vluchten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to tremble and flee from fear; especially poetic"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τρέω",
+        "τρήσω",
+        "ἔτρεσα"
+      ]
+    }
+  },
+  {
+    "greek": "τρίβω",
+    "english": "to rub; wear down",
+    "dutch": "wrijven; afslijten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to rub; wear down"
+          },
+          {
+            "language": "nl",
+            "definition": "wrijven; afslijten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to rub, wear away, spend time, or practise thoroughly"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τρίβω",
+        "τρίψω",
+        "ἔτριψα",
+        "τέτριφα",
+        "τέτριμμαι",
+        "ἐτρίβην"
+      ]
+    }
+  },
+  {
+    "greek": "τυγχάνω",
+    "english": "to happen; hit; obtain",
+    "dutch": "gebeuren; treffen; verkrijgen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to happen; hit; obtain"
+          },
+          {
+            "language": "nl",
+            "definition": "gebeuren; treffen; verkrijgen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "with a participle: happen to do; with the genitive: attain, meet, or obtain"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "τυγχάνω",
+        "τεύξομαι",
+        "ἔτυχον",
+        "τετύχηκα"
+      ]
+    }
+  },
+  {
+    "greek": "λαγχάνω",
+    "english": "to obtain by lot",
+    "dutch": "door het lot verkrijgen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to obtain by lot"
+          },
+          {
+            "language": "nl",
+            "definition": "door het lot verkrijgen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to receive an allotted share, obtain an office by lot, or happen upon something"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "λαγχάνω",
+        "λήξομαι",
+        "ἔλαχον",
+        "εἴληχα",
+        "εἴλημμαι",
+        "ἐλήχθην"
+      ]
+    }
+  },
+  {
+    "greek": "λαλέω",
+    "english": "to talk; chatter",
+    "dutch": "praten; babbelen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to talk; chatter"
+          },
+          {
+            "language": "nl",
+            "definition": "praten; babbelen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to speak, talk freely, chatter, or make articulate sounds"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "glossolalia",
+        "note": "uses -λαλία from the word-family of λαλέω, meaning speech"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "λαλέω",
+        "λαλήσω",
+        "ἐλάλησα",
+        "λελάληκα",
+        "λελάλημαι",
+        "ἐλαλήθην"
+      ]
+    }
+  },
+  {
+    "greek": "λαμβάνω",
+    "english": "to take; receive",
+    "dutch": "nemen; ontvangen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to take; receive"
+          },
+          {
+            "language": "nl",
+            "definition": "nemen; ontvangen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to take, seize, receive, understand, catch, or experience something"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "λαμβάνω",
+        "λήψομαι",
+        "ἔλαβον",
+        "εἴληφα",
+        "εἴλημμαι",
+        "ἐλήφθην"
+      ]
+    }
+  },
+  {
+    "greek": "λανθάνω",
+    "english": "to escape notice; be unnoticed",
+    "dutch": "onopgemerkt blijven; aan de aandacht ontsnappen",
+    "linkedWord": "λήθω",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to escape notice; be unnoticed"
+          },
+          {
+            "language": "nl",
+            "definition": "onopgemerkt blijven; aan de aandacht ontsnappen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "with a supplementary participle: do something without being noticed; middle λανθάνομαι can mean forget"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "Lethe",
+        "note": "Λήθη is forgetfulness and the mythological river of oblivion, from the same word-family"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "λανθάνω",
+        "λήσω",
+        "ἔλαθον",
+        "λέληθα"
+      ]
+    }
+  },
+  {
+    "greek": "λήθω",
+    "english": "to escape notice",
+    "dutch": "onopgemerkt blijven",
+    "linkedWord": "λανθάνω",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to escape notice"
+          },
+          {
+            "language": "nl",
+            "definition": "onopgemerkt blijven"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "poetic or alternative form belonging to the same paradigm and word-family as λανθάνω"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "λήθω"
+      ]
+    }
+  },
+  {
+    "greek": "λείπω",
+    "english": "to leave; abandon",
+    "dutch": "verlaten; achterlaten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to leave; abandon"
+          },
+          {
+            "language": "nl",
+            "definition": "verlaten; achterlaten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to leave behind, omit, lack, fail, or be inferior"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "ellipsis",
+        "note": "from ἔλλειψις, an omission or falling short, related to λείπω"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "λείπω",
+        "λείψω",
+        "ἔλιπον",
+        "λέλοιπα",
+        "λέλειμμαι",
+        "ἐλείφθην"
+      ]
+    }
+  },
+  {
+    "greek": "λογίζομαι",
+    "english": "to calculate; reckon",
+    "dutch": "berekenen; overwegen",
+    "linkedWord": "λόγος",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to calculate; reckon"
+          },
+          {
+            "language": "nl",
+            "definition": "berekenen; overwegen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to count, calculate, consider, infer, or credit to an account"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "λογίζομαι",
+        "λογιοῦμαι",
+        "ἐλογισάμην",
+        "λελόγισμαι",
+        "ἐλογίσθην"
+      ]
+    }
+  },
+  {
+    "greek": "λυπέω",
+    "english": "to pain; distress",
+    "dutch": "pijn doen; bedroeven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to pain; distress"
+          },
+          {
+            "language": "nl",
+            "definition": "pijn doen; bedroeven"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to cause bodily or mental pain; passive or middle, to grieve or be distressed"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "λυπέω",
+        "λυπήσω",
+        "ἐλύπησα",
+        "λελύπηκα",
+        "λελύπημαι",
+        "ἐλυπήθην"
+      ]
+    }
+  },
+  {
+    "greek": "βαίνω",
+    "english": "to walk; go",
+    "dutch": "lopen; gaan",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to walk; go"
+          },
+          {
+            "language": "nl",
+            "definition": "lopen; gaan"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to step, go, come, stand, or advance; compounds supply many common directional verbs"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "basis",
+        "note": "from βάσις, a stepping or base, derived from βαίνω"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "βαίνω",
+        "βήσομαι",
+        "ἔβην",
+        "βέβηκα"
+      ]
+    }
+  },
+  {
+    "greek": "βάλλω",
+    "english": "to throw; strike",
+    "dutch": "werpen; treffen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to throw; strike"
+          },
+          {
+            "language": "nl",
+            "definition": "werpen; treffen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to throw, cast, hit, put, place, or attack"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "ballistics",
+        "note": "ultimately related through Greek βάλλω and βάλλειν"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "βάλλω",
+        "βαλῶ",
+        "ἔβαλον",
+        "βέβληκα",
+        "βέβλημαι",
+        "ἐβλήθην"
+      ]
+    }
+  },
+  {
+    "greek": "βασιλεύω",
+    "english": "to be king; rule",
+    "dutch": "koning zijn; regeren",
+    "linkedWord": "βασιλεύς",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to be king; rule"
+          },
+          {
+            "language": "nl",
+            "definition": "koning zijn; regeren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to reign as king or exercise royal power"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "βασιλεύω",
+        "βασιλεύσω",
+        "ἐβασίλευσα",
+        "βεβασίλευκα"
+      ]
+    }
+  },
+  {
+    "greek": "βιάζω",
+    "english": "to force; compel",
+    "dutch": "dwingen; geweld aandoen",
+    "linkedWord": "βιάω",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to force; compel"
+          },
+          {
+            "language": "nl",
+            "definition": "dwingen; geweld aandoen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to use force, constrain, overpower, or treat violently"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "βιάζω",
+        "βιάσω",
+        "ἐβίασα",
+        "βεβίακα",
+        "βεβίασμαι",
+        "ἐβιάσθην"
+      ]
+    }
+  },
+  {
+    "greek": "βιάω",
+    "english": "to force; compel",
+    "dutch": "dwingen; forceren",
+    "linkedWord": "βιάζω",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to force; compel"
+          },
+          {
+            "language": "nl",
+            "definition": "dwingen; forceren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "alternative formation alongside βιάζω; to constrain or treat with force"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "βιάω",
+        "βιάσω",
+        "ἐβίασα"
+      ]
+    }
+  },
+  {
+    "greek": "βιόω",
+    "english": "to live; spend one’s life",
+    "dutch": "leven; zijn leven doorbrengen",
+    "linkedWord": "βίος",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to live; spend one’s life"
+          },
+          {
+            "language": "nl",
+            "definition": "leven; zijn leven doorbrengen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to live, survive, or pass one’s life in a particular manner"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "βιόω",
+        "βιώσομαι",
+        "ἐβίωσα",
+        "βεβίωκα",
+        "βεβίωμαι",
+        "ἐβιώθην"
+      ]
+    }
+  },
+  {
+    "greek": "βλάπτω",
+    "english": "to harm; damage",
+    "dutch": "schaden; beschadigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to harm; damage"
+          },
+          {
+            "language": "nl",
+            "definition": "schaden; beschadigen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to hinder, injure, damage, or cause to fail"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "βλάπτω",
+        "βλάψω",
+        "ἔβλαψα",
+        "βέβλαφα",
+        "βέβλαμμαι",
+        "ἐβλάβην"
+      ]
+    }
+  },
+  {
+    "greek": "βλέπω",
+    "english": "to see; look",
+    "dutch": "zien; kijken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to see; look"
+          },
+          {
+            "language": "nl",
+            "definition": "zien; kijken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to have sight, look at, face in a direction, or be on one’s guard"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "βλέπω",
+        "βλέψομαι",
+        "ἔβλεψα",
+        "βέβλεφα",
+        "βέβλεμμαι",
+        "ἐβλέφθην"
+      ]
+    }
+  },
+  {
+    "greek": "βοηθέω",
+    "english": "to help; come to aid",
+    "dutch": "helpen; te hulp komen",
+    "linkedWord": "βοήθεια",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to help; come to aid"
+          },
+          {
+            "language": "nl",
+            "definition": "helpen; te hulp komen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to come in response to a cry and give assistance"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "βοηθέω",
+        "βοηθήσω",
+        "ἐβοήθησα",
+        "βεβοήθηκα",
+        "βεβοήθημαι",
+        "ἐβοηθήθην"
+      ]
+    }
+  },
+  {
+    "greek": "βουλεύω",
+    "english": "to deliberate; advise",
+    "dutch": "overleggen; adviseren",
+    "linkedWord": "βουλή",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to deliberate; advise"
+          },
+          {
+            "language": "nl",
+            "definition": "overleggen; adviseren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "active often advises or plans; middle βουλεύομαι deliberates or takes counsel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "βουλεύω",
+        "βουλεύσω",
+        "ἐβούλευσα",
+        "βεβούλευκα",
+        "βεβούλευμαι",
+        "ἐβουλεύθην"
+      ]
+    }
+  },
+  {
+    "greek": "βούλομαι",
+    "english": "to wish; want",
+    "dutch": "willen; wensen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to wish; want"
+          },
+          {
+            "language": "nl",
+            "definition": "willen; wensen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to wish, prefer, intend, or be willing; a deponent verb"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "βούλομαι",
+        "βουλήσομαι",
+        "ἐβουλήθην",
+        "βεβούλημαι"
+      ]
+    }
   }
 ]

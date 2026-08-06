@@ -1,0 +1,130 @@
+[
+  {
+    "greek": "χωρίς",
+    "english": "apart; separately; without",
+    "dutch": "apart; afzonderlijk; zonder",
+    "linkedWord": "",
+    "partOfSpeech": "adverb; preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "apart; separately; without"
+          },
+          {
+            "language": "nl",
+            "definition": "apart; afzonderlijk; zonder"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "as a preposition it normally governs the genitive and means apart from or without"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ὑπέρ",
+    "english": "for; on behalf of; beyond",
+    "dutch": "voor; namens; voorbij",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "for; on behalf of; beyond"
+          },
+          {
+            "language": "nl",
+            "definition": "voor; namens; voorbij"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "with the genitive: for, on behalf of, concerning; with the accusative: over, beyond, in excess of"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ὑπό",
+    "english": "by; under",
+    "dutch": "door; onder",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "by; under"
+          },
+          {
+            "language": "nl",
+            "definition": "door; onder"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "with the genitive: by an agent or from under; with the dative: under or subject to; with the accusative: to a position under"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "σύν",
+    "english": "with; together with",
+    "dutch": "met; samen met",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "with; together with"
+          },
+          {
+            "language": "nl",
+            "definition": "met; samen met"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "governs the dative; expresses accompaniment, association, or addition"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  }
+]

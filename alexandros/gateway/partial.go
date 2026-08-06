@@ -4,7 +4,7 @@ import (
 	"context"
 
 	"github.com/odysseia-greek/makedonia/alexandros/graph/model"
-	pbe "github.com/odysseia-greek/makedonia/eukleides/proto"
+	eukleidesv1 "github.com/odysseia-greek/makedonia/eukleides/gen/go/v1"
 	koinos "github.com/odysseia-greek/makedonia/filippos/gen/go/koinos/v1"
 	"github.com/odysseia-greek/makedonia/perdikkas/epimeleia"
 	perdikkasv1 "github.com/odysseia-greek/makedonia/perdikkas/gen/go/v1"
@@ -14,14 +14,14 @@ func (a *AlexandrosHandler) Partial(ctx context.Context, request *koinos.SearchQ
 	outCtx, cancel, sessionId := a.outgoingCtx(ctx)
 	defer cancel()
 
-	eukleidesUpdate := pbe.CountCreationRequest{
+	eukleidesUpdate := eukleidesv1.CountCreationRequest{
 		Word:        request.Word,
 		ServiceName: "partial",
 		SearchType:  "partial",
 		SessionId:   sessionId,
 	}
 
-	go a.pushToEukleides(&eukleidesUpdate)
+	go a.pushToEukleides(ctx, &eukleidesUpdate)
 
 	var grpcResponse *perdikkasv1.SearchResponse
 

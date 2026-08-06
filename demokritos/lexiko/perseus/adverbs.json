@@ -1,0 +1,226 @@
+[
+  {
+    "greek": "σφόδρα",
+    "english": "exceedingly; very",
+    "dutch": "zeer; buitengewoon",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "exceedingly; very"
+          },
+          {
+            "language": "nl",
+            "definition": "zeer; buitengewoon"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "strongly, violently, earnestly, or to a very high degree"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "σχεδόν",
+    "english": "nearly; almost",
+    "dutch": "bijna; nagenoeg",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "nearly; almost"
+          },
+          {
+            "language": "nl",
+            "definition": "bijna; nagenoeg"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "near in place or degree; almost, approximately, or generally"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ταύτῃ",
+    "english": "in this way; here",
+    "dutch": "op deze manier; hier",
+    "linkedWord": "οὗτος",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "in this way; here"
+          },
+          {
+            "language": "nl",
+            "definition": "op deze manier; hier"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "adverbial dative feminine singular of οὗτος: by this way or in this respect"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "τῇ",
+    "english": "here; there; in this respect",
+    "dutch": "hier; daar; in dit opzicht",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "here; there; in this respect"
+          },
+          {
+            "language": "nl",
+            "definition": "hier; daar; in dit opzicht"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "adverbial dative feminine singular of the article/demonstrative; often in paired expressions"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "τί",
+    "english": "why?",
+    "dutch": "waarom?",
+    "linkedWord": "τίς",
+    "partOfSpeech": "interrogative adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "why?"
+          },
+          {
+            "language": "nl",
+            "definition": "waarom?"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "neuter accusative of τίς used adverbially: “in respect of what?” hence “why?”"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "τότε",
+    "english": "then; at that time",
+    "dutch": "toen; op dat moment",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "then; at that time"
+          },
+          {
+            "language": "nl",
+            "definition": "toen; op dat moment"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "at that time; then in a narrative or argument"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ὧδε",
+    "english": "in this way; here",
+    "dutch": "op deze manier; hier",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "in this way; here"
+          },
+          {
+            "language": "nl",
+            "definition": "op deze manier; hier"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "thus, as follows, or here at this place; often points forward to what follows"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  }
+]

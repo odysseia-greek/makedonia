@@ -5,11 +5,24 @@ import (
 
 	"github.com/odysseia-greek/agora/plato/logging"
 	"github.com/odysseia-greek/makedonia/alexandros/graph/model"
-	pbe "github.com/odysseia-greek/makedonia/eukleides/proto"
+	eukleidesv1 "github.com/odysseia-greek/makedonia/eukleides/gen/go/v1"
 )
 
-func (a *AlexandrosHandler) pushToEukleides(update *pbe.CountCreationRequest) {
-	var collector pbe.CountCreationRequestSet
+// noCountKey is a context key that suppresses eukleides counter increments.
+// Use WithNoCount to set it; used for expand sub-queries inside the Exact resolver.
+type noCountKey struct{}
+
+// WithNoCount returns a context that signals pushToEukleides to skip counting.
+func WithNoCount(ctx context.Context) context.Context {
+	return context.WithValue(ctx, noCountKey{}, true)
+}
+
+func (a *AlexandrosHandler) pushToEukleides(ctx context.Context, update *eukleidesv1.CountCreationRequest) {
+	if ctx.Value(noCountKey{}) != nil {
+		return
+	}
+
+	var collector eukleidesv1.CountCreationRequestSet
 	collector.Request = append(collector.Request, update)
 
 	err := a.CounterStreamer.Send(&collector)
@@ -20,7 +33,7 @@ func (a *AlexandrosHandler) pushToEukleides(update *pbe.CountCreationRequest) {
 
 func (a *AlexandrosHandler) TopFive(ctx context.Context) (*model.EukleidesTopFiveResponse, error) {
 
-	in := &pbe.TopFiveRequest{}
+	in := &eukleidesv1.TopFiveRequest{}
 	response, err := a.Counter.RetrieveTopFive(ctx, in)
 
 	if err != nil {
@@ -44,7 +57,7 @@ func (a *AlexandrosHandler) TopFive(ctx context.Context) (*model.EukleidesTopFiv
 
 func (a *AlexandrosHandler) TopFiveForSession(ctx context.Context, sessionId string) (*model.EukleidesTopFiveResponse, error) {
 
-	in := &pbe.TopFiveSessionRequest{
+	in := &eukleidesv1.TopFiveSessionRequest{
 		SessionId: sessionId,
 	}
 	response, err := a.Counter.RetrieveTopFiveForSession(ctx, in)
@@ -70,7 +83,7 @@ func (a *AlexandrosHandler) TopFiveForSession(ctx context.Context, sessionId str
 
 func (a *AlexandrosHandler) TopFiveForService(ctx context.Context, name string) (*model.EukleidesTopFive, error) {
 
-	in := &pbe.TopFiveServiceRequest{
+	in := &eukleidesv1.TopFiveServiceRequest{
 		Name: name,
 	}
 	response, err := a.Counter.RetrieveTopFiveService(ctx, in)

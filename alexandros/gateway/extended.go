@@ -4,7 +4,7 @@ import (
 	"context"
 
 	"github.com/odysseia-greek/makedonia/alexandros/graph/model"
-	pbe "github.com/odysseia-greek/makedonia/eukleides/proto"
+	eukleidesv1 "github.com/odysseia-greek/makedonia/eukleides/gen/go/v1"
 	"github.com/odysseia-greek/makedonia/ptolemaios/aigyptos"
 	v1 "github.com/odysseia-greek/makedonia/ptolemaios/gen/go/v1"
 )
@@ -13,14 +13,14 @@ func (a *AlexandrosHandler) Extended(ctx context.Context, request *v1.ExtendedSe
 	outCtx, cancel, sessionId := a.outgoingCtx(ctx)
 	defer cancel()
 
-	eukleidesUpdate := pbe.CountCreationRequest{
+	eukleidesUpdate := eukleidesv1.CountCreationRequest{
 		Word:        request.Word,
 		ServiceName: "extended",
 		SearchType:  "textSearch",
 		SessionId:   sessionId,
 	}
 
-	go a.pushToEukleides(&eukleidesUpdate)
+	go a.pushToEukleides(ctx, &eukleidesUpdate)
 
 	var grpcResponse *v1.ExtendedSearchResponse
 
