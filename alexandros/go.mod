@@ -11,7 +11,7 @@ require (
 	github.com/odysseia-greek/makedonia/antigonos v0.0.3
 	github.com/odysseia-greek/makedonia/eukleides v0.1.0
 	github.com/odysseia-greek/makedonia/filippos v0.0.5
-	github.com/odysseia-greek/makedonia/hefaistion v0.0.3
+	github.com/odysseia-greek/makedonia/hefaistion v0.1.0
 	github.com/odysseia-greek/makedonia/parmenion v0.0.3
 	github.com/odysseia-greek/makedonia/perdikkas v0.0.4
 	github.com/odysseia-greek/makedonia/ptolemaios v0.0.3
