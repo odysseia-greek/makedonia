@@ -74,6 +74,12 @@ type ComplexityRoot struct {
 		Meanings func(childComplexity int) int
 	}
 
+	DictionaryMeta struct {
+		LegacyRecords  func(childComplexity int) int
+		TotalRecords   func(childComplexity int) int
+		UpdatedRecords func(childComplexity int) int
+	}
+
 	EukleidesTopFive struct {
 		Count       func(childComplexity int) int
 		LastUsed    func(childComplexity int) int
@@ -150,15 +156,21 @@ type ComplexityRoot struct {
 	}
 
 	Query struct {
-		CounterService func(childComplexity int, name string) int
-		CounterSession func(childComplexity int, sessionID string) int
-		CounterTopFive func(childComplexity int) int
-		Exact          func(childComplexity int, input model.ExpandableSearchQueryInput) int
-		Fuzzy          func(childComplexity int, input model.SearchQueryInput) int
-		Health         func(childComplexity int) int
-		Partial        func(childComplexity int, input model.SearchQueryInput) int
-		Phrase         func(childComplexity int, input model.SearchQueryInput) int
-		Text           func(childComplexity int, input model.ExpandableSearchQueryInput) int
+		CounterService      func(childComplexity int, name string) int
+		CounterSession      func(childComplexity int, sessionID string) int
+		CounterTopFive      func(childComplexity int) int
+		DictionaryMeta      func(childComplexity int) int
+		Exact               func(childComplexity int, input model.ExpandableSearchQueryInput) int
+		Fuzzy               func(childComplexity int, input model.SearchQueryInput) int
+		Health              func(childComplexity int) int
+		Partial             func(childComplexity int, input model.SearchQueryInput) int
+		Phrase              func(childComplexity int, input model.SearchQueryInput) int
+		RandomExtendedWords func(childComplexity int, amount *int32) int
+		Text                func(childComplexity int, input model.ExpandableSearchQueryInput) int
+	}
+
+	RandomExtendedWords struct {
+		Greek func(childComplexity int) int
 	}
 
 	Rhema struct {
@@ -190,6 +202,8 @@ type ComplexityRoot struct {
 
 type QueryResolver interface {
 	Health(ctx context.Context) (*model.AggregatedHealthResponse, error)
+	DictionaryMeta(ctx context.Context) (*model.DictionaryMeta, error)
+	RandomExtendedWords(ctx context.Context, amount *int32) (*model.RandomExtendedWords, error)
 	CounterTopFive(ctx context.Context) (*model.EukleidesTopFiveResponse, error)
 	CounterService(ctx context.Context, name string) (*model.EukleidesTopFive, error)
 	CounterSession(ctx context.Context, sessionID string) (*model.EukleidesTopFiveResponse, error)
@@ -343,6 +357,25 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.Definition.Meanings(childComplexity), true
+
+	case "DictionaryMeta.legacyRecords":
+		if e.ComplexityRoot.DictionaryMeta.LegacyRecords == nil {
+			break
+		}
+
+		return e.ComplexityRoot.DictionaryMeta.LegacyRecords(childComplexity), true
+	case "DictionaryMeta.totalRecords":
+		if e.ComplexityRoot.DictionaryMeta.TotalRecords == nil {
+			break
+		}
+
+		return e.ComplexityRoot.DictionaryMeta.TotalRecords(childComplexity), true
+	case "DictionaryMeta.updatedRecords":
+		if e.ComplexityRoot.DictionaryMeta.UpdatedRecords == nil {
+			break
+		}
+
+		return e.ComplexityRoot.DictionaryMeta.UpdatedRecords(childComplexity), true
 
 	case "EukleidesTopFive.count":
 		if e.ComplexityRoot.EukleidesTopFive.Count == nil {
@@ -635,6 +668,12 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.Query.CounterTopFive(childComplexity), true
+	case "Query.dictionaryMeta":
+		if e.ComplexityRoot.Query.DictionaryMeta == nil {
+			break
+		}
+
+		return e.ComplexityRoot.Query.DictionaryMeta(childComplexity), true
 	case "Query.exact":
 		if e.ComplexityRoot.Query.Exact == nil {
 			break
@@ -686,6 +725,17 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.Query.Phrase(childComplexity, args["input"].(model.SearchQueryInput)), true
+	case "Query.randomExtendedWords":
+		if e.ComplexityRoot.Query.RandomExtendedWords == nil {
+			break
+		}
+
+		args, err := ec.field_Query_randomExtendedWords_args(ctx, rawArgs)
+		if err != nil {
+			return 0, false
+		}
+
+		return e.ComplexityRoot.Query.RandomExtendedWords(childComplexity, args["amount"].(*int32)), true
 	case "Query.text":
 		if e.ComplexityRoot.Query.Text == nil {
 			break
@@ -697,6 +747,13 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.Query.Text(childComplexity, args["input"].(model.ExpandableSearchQueryInput)), true
+
+	case "RandomExtendedWords.greek":
+		if e.ComplexityRoot.RandomExtendedWords.Greek == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RandomExtendedWords.Greek(childComplexity), true
 
 	case "Rhema.greek":
 		if e.ComplexityRoot.Rhema.Greek == nil {
@@ -928,6 +985,18 @@ func (ec *executionContext) childFields_Definition(ctx context.Context, field gr
 	return nil, fmt.Errorf("no field named %q was found under type Definition", field.Name)
 }
 
+func (ec *executionContext) childFields_DictionaryMeta(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "totalRecords":
+		return ec.fieldContext_DictionaryMeta_totalRecords(ctx, field)
+	case "updatedRecords":
+		return ec.fieldContext_DictionaryMeta_updatedRecords(ctx, field)
+	case "legacyRecords":
+		return ec.fieldContext_DictionaryMeta_legacyRecords(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type DictionaryMeta", field.Name)
+}
+
 func (ec *executionContext) childFields_EukleidesTopFive(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
 	switch field.Name {
 	case "serviceName":
@@ -1064,6 +1133,14 @@ func (ec *executionContext) childFields_PageInfo(ctx context.Context, field grap
 		return ec.fieldContext_PageInfo_total(ctx, field)
 	}
 	return nil, fmt.Errorf("no field named %q was found under type PageInfo", field.Name)
+}
+
+func (ec *executionContext) childFields_RandomExtendedWords(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "greek":
+		return ec.fieldContext_RandomExtendedWords_greek(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type RandomExtendedWords", field.Name)
 }
 
 func (ec *executionContext) childFields_Rhema(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
@@ -1321,6 +1398,20 @@ func (ec *executionContext) field_Query_phrase_args(ctx context.Context, rawArgs
 		return nil, err
 	}
 	args["input"] = arg0
+	return args, nil
+}
+
+func (ec *executionContext) field_Query_randomExtendedWords_args(ctx context.Context, rawArgs map[string]any) (map[string]any, error) {
+	var err error
+	args := map[string]any{}
+	arg0, err := graphql.ProcessArgField(ctx, rawArgs, "amount",
+		func(ctx context.Context, v any) (*int32, error) {
+			return ec.unmarshalOInt2ᚖint32(ctx, v)
+		})
+	if err != nil {
+		return nil, err
+	}
+	args["amount"] = arg0
 	return args, nil
 }
 
@@ -1901,6 +1992,75 @@ func (ec *executionContext) fieldContext_Definition_meanings(_ context.Context, 
 		},
 	}
 	return fc, nil
+}
+
+func (ec *executionContext) _DictionaryMeta_totalRecords(ctx context.Context, field graphql.CollectedField, obj *model.DictionaryMeta) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_DictionaryMeta_totalRecords(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.TotalRecords, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v int32) graphql.Marshaler {
+			return ec.marshalNInt2int32(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_DictionaryMeta_totalRecords(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("DictionaryMeta", field, false, false, errors.New("field of type Int does not have child fields"))
+}
+
+func (ec *executionContext) _DictionaryMeta_updatedRecords(ctx context.Context, field graphql.CollectedField, obj *model.DictionaryMeta) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_DictionaryMeta_updatedRecords(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.UpdatedRecords, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v int32) graphql.Marshaler {
+			return ec.marshalNInt2int32(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_DictionaryMeta_updatedRecords(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("DictionaryMeta", field, false, false, errors.New("field of type Int does not have child fields"))
+}
+
+func (ec *executionContext) _DictionaryMeta_legacyRecords(ctx context.Context, field graphql.CollectedField, obj *model.DictionaryMeta) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_DictionaryMeta_legacyRecords(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.LegacyRecords, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v int32) graphql.Marshaler {
+			return ec.marshalNInt2int32(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_DictionaryMeta_legacyRecords(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("DictionaryMeta", field, false, false, errors.New("field of type Int does not have child fields"))
 }
 
 func (ec *executionContext) _EukleidesTopFive_serviceName(ctx context.Context, field graphql.CollectedField, obj *model.EukleidesTopFive) (ret graphql.Marshaler) {
@@ -2991,6 +3151,82 @@ func (ec *executionContext) fieldContext_Query_health(_ context.Context, field g
 	return fc, nil
 }
 
+func (ec *executionContext) _Query_dictionaryMeta(ctx context.Context, field graphql.CollectedField) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_Query_dictionaryMeta(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return ec.Resolvers.Query().DictionaryMeta(ctx)
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *model.DictionaryMeta) graphql.Marshaler {
+			return ec.marshalNDictionaryMeta2ᚖgithubᚗcomᚋodysseiaᚑgreekᚋmakedoniaᚋalexandrosᚋgraphᚋmodelᚐDictionaryMeta(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_Query_dictionaryMeta(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "Query",
+		Field:      field,
+		IsMethod:   true,
+		IsResolver: true,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_DictionaryMeta(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
+func (ec *executionContext) _Query_randomExtendedWords(ctx context.Context, field graphql.CollectedField) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_Query_randomExtendedWords(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			fc := graphql.GetFieldContext(ctx)
+			return ec.Resolvers.Query().RandomExtendedWords(ctx, fc.Args["amount"].(*int32))
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *model.RandomExtendedWords) graphql.Marshaler {
+			return ec.marshalNRandomExtendedWords2ᚖgithubᚗcomᚋodysseiaᚑgreekᚋmakedoniaᚋalexandrosᚋgraphᚋmodelᚐRandomExtendedWords(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_Query_randomExtendedWords(ctx context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "Query",
+		Field:      field,
+		IsMethod:   true,
+		IsResolver: true,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_RandomExtendedWords(ctx, field)
+		},
+	}
+	defer func() {
+		if r := recover(); r != nil {
+			err = ec.Recover(ctx, r)
+			ec.Error(ctx, err)
+		}
+	}()
+	ctx = graphql.WithFieldContext(ctx, fc)
+	if fc.Args, err = ec.field_Query_randomExtendedWords_args(ctx, field.ArgumentMap(ec.Variables)); err != nil {
+		ec.Error(ctx, err)
+		return fc, err
+	}
+	return fc, nil
+}
+
 func (ec *executionContext) _Query_counterTopFive(ctx context.Context, field graphql.CollectedField) (ret graphql.Marshaler) {
 	return graphql.ResolveField(
 		ctx,
@@ -3405,6 +3641,29 @@ func (ec *executionContext) fieldContext_Query___schema(_ context.Context, field
 		},
 	}
 	return fc, nil
+}
+
+func (ec *executionContext) _RandomExtendedWords_greek(ctx context.Context, field graphql.CollectedField, obj *model.RandomExtendedWords) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RandomExtendedWords_greek(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Greek, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []string) graphql.Marshaler {
+			return ec.marshalNString2ᚕstringᚄ(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_RandomExtendedWords_greek(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RandomExtendedWords", field, false, false, errors.New("field of type String does not have child fields"))
 }
 
 func (ec *executionContext) _Rhema_greek(ctx context.Context, field graphql.CollectedField, obj *model.Rhema) (ret graphql.Marshaler) {
@@ -5158,6 +5417,54 @@ func (ec *executionContext) _Definition(ctx context.Context, sel ast.SelectionSe
 	return out
 }
 
+var dictionaryMetaImplementors = []string{"DictionaryMeta"}
+
+func (ec *executionContext) _DictionaryMeta(ctx context.Context, sel ast.SelectionSet, obj *model.DictionaryMeta) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, dictionaryMetaImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferredFieldSet := graphql.NewFieldSet(nil)
+	deferLabelToView := make(map[string]*graphql.FieldSetView)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("DictionaryMeta")
+		case "totalRecords":
+			out.Values[i] = ec._DictionaryMeta_totalRecords(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "updatedRecords":
+			out.Values[i] = ec._DictionaryMeta_updatedRecords(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "legacyRecords":
+			out.Values[i] = ec._DictionaryMeta_legacyRecords(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	atomic.AddInt32(&ec.Deferred, int32(min(len(deferLabelToView), math.MaxInt32)))
+
+	ec.ProcessDeferredGroup(graphql.DeferredGroup{
+		Defers:   deferLabelToView,
+		Path:     graphql.GetPath(ctx),
+		FieldSet: deferredFieldSet,
+		Context:  ctx,
+	})
+
+	return out
+}
+
 var eukleidesTopFiveImplementors = []string{"EukleidesTopFive"}
 
 func (ec *executionContext) _EukleidesTopFive(ctx context.Context, sel ast.SelectionSet, obj *model.EukleidesTopFive) graphql.Marshaler {
@@ -5773,6 +6080,50 @@ func (ec *executionContext) _Query(ctx context.Context, sel ast.SelectionSet) gr
 			}
 
 			out.Concurrently(i, func(ctx context.Context) graphql.Marshaler { return rrm(innerCtx) })
+		case "dictionaryMeta":
+			field := field
+
+			innerFunc := func(ctx context.Context, fs *graphql.FieldSet) (res graphql.Marshaler) {
+				defer func() {
+					if r := recover(); r != nil {
+						ec.Error(ctx, ec.Recover(ctx, r))
+					}
+				}()
+				res = ec._Query_dictionaryMeta(ctx, field)
+				if res == graphql.Null {
+					atomic.AddUint32(&fs.Invalids, 1)
+				}
+				return res
+			}
+
+			rrm := func(ctx context.Context) graphql.Marshaler {
+				return ec.OperationContext.RootResolverMiddleware(ctx,
+					func(ctx context.Context) graphql.Marshaler { return innerFunc(ctx, out) })
+			}
+
+			out.Concurrently(i, func(ctx context.Context) graphql.Marshaler { return rrm(innerCtx) })
+		case "randomExtendedWords":
+			field := field
+
+			innerFunc := func(ctx context.Context, fs *graphql.FieldSet) (res graphql.Marshaler) {
+				defer func() {
+					if r := recover(); r != nil {
+						ec.Error(ctx, ec.Recover(ctx, r))
+					}
+				}()
+				res = ec._Query_randomExtendedWords(ctx, field)
+				if res == graphql.Null {
+					atomic.AddUint32(&fs.Invalids, 1)
+				}
+				return res
+			}
+
+			rrm := func(ctx context.Context) graphql.Marshaler {
+				return ec.OperationContext.RootResolverMiddleware(ctx,
+					func(ctx context.Context) graphql.Marshaler { return innerFunc(ctx, out) })
+			}
+
+			out.Concurrently(i, func(ctx context.Context) graphql.Marshaler { return rrm(innerCtx) })
 		case "counterTopFive":
 			field := field
 
@@ -5962,6 +6313,44 @@ func (ec *executionContext) _Query(ctx context.Context, sel ast.SelectionSet) gr
 			})
 			if out.Values[i] == graphql.RequiredNull {
 				atomic.AddUint32(&out.Invalids, 1)
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	atomic.AddInt32(&ec.Deferred, int32(min(len(deferLabelToView), math.MaxInt32)))
+
+	ec.ProcessDeferredGroup(graphql.DeferredGroup{
+		Defers:   deferLabelToView,
+		Path:     graphql.GetPath(ctx),
+		FieldSet: deferredFieldSet,
+		Context:  ctx,
+	})
+
+	return out
+}
+
+var randomExtendedWordsImplementors = []string{"RandomExtendedWords"}
+
+func (ec *executionContext) _RandomExtendedWords(ctx context.Context, sel ast.SelectionSet, obj *model.RandomExtendedWords) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, randomExtendedWordsImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferredFieldSet := graphql.NewFieldSet(nil)
+	deferLabelToView := make(map[string]*graphql.FieldSetView)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("RandomExtendedWords")
+		case "greek":
+			out.Values[i] = ec._RandomExtendedWords_greek(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
 			}
 		default:
 			panic("unknown field " + strconv.Quote(field.Name))
@@ -6600,6 +6989,20 @@ func (ec *executionContext) marshalNDefinition2ᚖgithubᚗcomᚋodysseiaᚑgree
 	return ec._Definition(ctx, sel, v)
 }
 
+func (ec *executionContext) marshalNDictionaryMeta2githubᚗcomᚋodysseiaᚑgreekᚋmakedoniaᚋalexandrosᚋgraphᚋmodelᚐDictionaryMeta(ctx context.Context, sel ast.SelectionSet, v model.DictionaryMeta) graphql.Marshaler {
+	return ec._DictionaryMeta(ctx, sel, &v)
+}
+
+func (ec *executionContext) marshalNDictionaryMeta2ᚖgithubᚗcomᚋodysseiaᚑgreekᚋmakedoniaᚋalexandrosᚋgraphᚋmodelᚐDictionaryMeta(ctx context.Context, sel ast.SelectionSet, v *model.DictionaryMeta) graphql.Marshaler {
+	if v == nil {
+		if !graphql.HasFieldError(ctx, graphql.GetFieldContext(ctx)) {
+			graphql.AddErrorf(ctx, "the requested element is null which the schema does not allow")
+		}
+		return graphql.Null
+	}
+	return ec._DictionaryMeta(ctx, sel, v)
+}
+
 func (ec *executionContext) marshalNEukleidesTopFive2githubᚗcomᚋodysseiaᚑgreekᚋmakedoniaᚋalexandrosᚋgraphᚋmodelᚐEukleidesTopFive(ctx context.Context, sel ast.SelectionSet, v model.EukleidesTopFive) graphql.Marshaler {
 	return ec._EukleidesTopFive(ctx, sel, &v)
 }
@@ -6791,6 +7194,20 @@ func (ec *executionContext) marshalNPageInfo2ᚖgithubᚗcomᚋodysseiaᚑgreek�
 		return graphql.Null
 	}
 	return ec._PageInfo(ctx, sel, v)
+}
+
+func (ec *executionContext) marshalNRandomExtendedWords2githubᚗcomᚋodysseiaᚑgreekᚋmakedoniaᚋalexandrosᚋgraphᚋmodelᚐRandomExtendedWords(ctx context.Context, sel ast.SelectionSet, v model.RandomExtendedWords) graphql.Marshaler {
+	return ec._RandomExtendedWords(ctx, sel, &v)
+}
+
+func (ec *executionContext) marshalNRandomExtendedWords2ᚖgithubᚗcomᚋodysseiaᚑgreekᚋmakedoniaᚋalexandrosᚋgraphᚋmodelᚐRandomExtendedWords(ctx context.Context, sel ast.SelectionSet, v *model.RandomExtendedWords) graphql.Marshaler {
+	if v == nil {
+		if !graphql.HasFieldError(ctx, graphql.GetFieldContext(ctx)) {
+			graphql.AddErrorf(ctx, "the requested element is null which the schema does not allow")
+		}
+		return graphql.Null
+	}
+	return ec._RandomExtendedWords(ctx, sel, v)
 }
 
 func (ec *executionContext) unmarshalNSearchQueryInput2githubᚗcomᚋodysseiaᚑgreekᚋmakedoniaᚋalexandrosᚋgraphᚋmodelᚐSearchQueryInput(ctx context.Context, v any) (model.SearchQueryInput, error) {

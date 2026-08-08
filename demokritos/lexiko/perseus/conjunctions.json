@@ -520,5 +520,552 @@
       }
     ],
     "modernConnections": []
+  },
+  {
+    "greek": "ἵνα",
+    "english": "so that; in order that",
+    "dutch": "opdat; zodat",
+    "linkedWord": "",
+    "partOfSpeech": "purpose conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "so that; in order that"
+          },
+          {
+            "language": "nl",
+            "definition": "opdat; zodat"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "introduces purpose with the subjunctive or optative; an older local adverbial sense is “where”"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἤ",
+    "english": "or; than",
+    "dutch": "of; dan",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "or; than"
+          },
+          {
+            "language": "nl",
+            "definition": "of; dan"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "coordinates alternatives; after a comparative it means “than”"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "εἰ",
+    "english": "if",
+    "dutch": "als; indien",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "if"
+          },
+          {
+            "language": "nl",
+            "definition": "als; indien"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "εἴτε",
+    "english": "either…or",
+    "dutch": "of ... of",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "either…or"
+          },
+          {
+            "language": "nl",
+            "definition": "of ... of"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐπεί",
+    "english": "after, since, when",
+    "dutch": "nadat; sinds; wanneer",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "after, since, when"
+          },
+          {
+            "language": "nl",
+            "definition": "nadat; sinds; wanneer"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐπειδάν",
+    "english": "whenever",
+    "dutch": "wanneer ook",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "whenever"
+          },
+          {
+            "language": "nl",
+            "definition": "wanneer ook"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἕως",
+    "english": "until",
+    "dutch": "totdat; zolang als",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "until"
+          },
+          {
+            "language": "nl",
+            "definition": "totdat; zolang als"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "εἴπερ",
+    "english": "if indeed; if really",
+    "dutch": "als inderdaad",
+    "linkedWord": "εἰ",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "if indeed; if really"
+          },
+          {
+            "language": "nl",
+            "definition": "als inderdaad"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "strengthened form of εἰ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "πρίν",
+    "english": "before",
+    "dutch": "before",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "before"
+          },
+          {
+            "language": "nl",
+            "definition": "before"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ὅταν",
+    "english": "whenever",
+    "dutch": "whenever",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "whenever"
+          },
+          {
+            "language": "nl",
+            "definition": "whenever"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ὅτε",
+    "english": "when",
+    "dutch": "when",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "when"
+          },
+          {
+            "language": "nl",
+            "definition": "when"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ὅτι",
+    "english": "because, that",
+    "dutch": "beoorzaak, that",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "because, that"
+          },
+          {
+            "language": "nl",
+            "definition": "beoorzaak, that"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ὄφρα",
+    "english": "so that, until",
+    "dutch": "so that, until",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "so that, until"
+          },
+          {
+            "language": "nl",
+            "definition": "so that, until"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "διότι",
+    "english": "since",
+    "dutch": "since",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "since"
+          },
+          {
+            "language": "nl",
+            "definition": "since"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἀλλά",
+    "english": "but",
+    "dutch": "but",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "but"
+          },
+          {
+            "language": "nl",
+            "definition": "but"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἀτάρ",
+    "english": "but",
+    "dutch": "but",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "but"
+          },
+          {
+            "language": "nl",
+            "definition": "but"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἅτε",
+    "english": "just as, because",
+    "dutch": "rechtvaardig as, beoorzaak",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "just as, because"
+          },
+          {
+            "language": "nl",
+            "definition": "rechtvaardig as, beoorzaak"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "καθά",
+    "english": "just as",
+    "dutch": "rechtvaardig as",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "just as"
+          },
+          {
+            "language": "nl",
+            "definition": "rechtvaardig as"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "καθό",
+    "english": "in so far as",
+    "dutch": "in so far as",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "in so far as"
+          },
+          {
+            "language": "nl",
+            "definition": "in so far as"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "καίπερ",
+    "english": "although",
+    "dutch": "although",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "although"
+          },
+          {
+            "language": "nl",
+            "definition": "although"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μηδέ",
+    "english": "and not, nor",
+    "dutch": "and not, nor",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "and not, nor"
+          },
+          {
+            "language": "nl",
+            "definition": "and not, nor"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μήτε",
+    "english": "and not, neither",
+    "dutch": "and not, neither",
+    "linkedWord": "",
+    "partOfSpeech": "conjunction",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "and not, neither"
+          },
+          {
+            "language": "nl",
+            "definition": "and not, neither"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
   }
 ]

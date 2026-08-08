@@ -1869,5 +1869,3382 @@
       "feminine": "βραχεῖα",
       "neuter": "βραχύ"
     }
+  },
+  {
+    "greek": "νέος",
+    "english": "young; new",
+    "dutch": "jong; nieuw",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "young; new"
+          },
+          {
+            "language": "nl",
+            "definition": "jong; nieuw"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "young in age, fresh, recent, new, or youthful"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "νέα",
+      "neuter": "νέον"
+    }
+  },
+  {
+    "greek": "νόμιμος",
+    "english": "customary; lawful",
+    "dutch": "gebruikelijk; wettig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "customary; lawful"
+          },
+          {
+            "language": "nl",
+            "definition": "gebruikelijk; wettig"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sanctioned by custom or law, established, legitimate, or conventional"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "νομίμη",
+      "neuter": "νόμιμον"
+    }
+  },
+  {
+    "greek": "ἴδιος",
+    "english": "one’s own; private",
+    "dutch": "eigen; privé",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "one’s own; private"
+          },
+          {
+            "language": "nl",
+            "definition": "eigen; privé"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "belonging particularly to oneself; private, personal, distinct, or peculiar"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "idiom",
+        "note": "from ἰδίωμα, a peculiarity or distinctive expression"
+      },
+      {
+        "term": "idiosyncrasy",
+        "note": "a person’s own distinctive constitution"
+      }
+    ],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "ἰδία",
+      "neuter": "ἴδιον"
+    }
+  },
+  {
+    "greek": "ἱερός",
+    "english": "sacred; holy",
+    "dutch": "heilig; gewijd",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sacred; holy"
+          },
+          {
+            "language": "nl",
+            "definition": "heilig; gewijd"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "connected with a god, consecrated, holy, or under divine protection"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "hieroglyph",
+        "note": "from ἱερός “sacred” + γλυφή “carving”"
+      }
+    ],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "ἱερά",
+      "neuter": "ἱερόν"
+    }
+  },
+  {
+    "greek": "ἱκανός",
+    "english": "sufficient; capable",
+    "dutch": "voldoende; bekwaam",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sufficient; capable"
+          },
+          {
+            "language": "nl",
+            "definition": "voldoende; bekwaam"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sufficient in amount, competent, able, considerable, or satisfactory"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "ἱκανή",
+      "neuter": "ἱκανόν"
+    }
+  },
+  {
+    "greek": "ἴσος",
+    "english": "equal; the same",
+    "dutch": "gelijk; even groot",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "equal; the same"
+          },
+          {
+            "language": "nl",
+            "definition": "gelijk; even groot"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "equal in number, size, status, or proportion"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "iso-",
+        "note": "scientific combining form meaning equal or identical"
+      }
+    ],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "ἴση",
+      "neuter": "ἴσον"
+    }
+  },
+  {
+    "greek": "ἰσχυρός",
+    "english": "strong; powerful",
+    "dutch": "sterk; krachtig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "strong; powerful"
+          },
+          {
+            "language": "nl",
+            "definition": "sterk; krachtig"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "physically strong, mighty, forceful, valid, or intense"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "ἰσχυρά",
+      "neuter": "ἰσχυρόν"
+    }
+  },
+  {
+    "greek": "θαυμαστός",
+    "english": "wonderful; remarkable",
+    "dutch": "wonderbaarlijk; opmerkelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wonderful; remarkable"
+          },
+          {
+            "language": "nl",
+            "definition": "wonderbaarlijk; opmerkelijk"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "causing wonder or admiration"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "θαυμαστή",
+      "neuter": "θαυμαστόν"
+    }
+  },
+  {
+    "greek": "θεῖος",
+    "english": "divine",
+    "dutch": "goddelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "divine"
+          },
+          {
+            "language": "nl",
+            "definition": "goddelijk"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "belonging to a god, inspired, excellent, or supernatural"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second",
+      "feminine": "θεία",
+      "neuter": "θεῖον"
+    }
+  },
+  {
+    "greek": "ἡδύς",
+    "english": "sweet; pleasant",
+    "dutch": "zoet; aangenaam",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sweet; pleasant"
+          },
+          {
+            "language": "nl",
+            "definition": "zoet; aangenaam"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sweet to taste or otherwise pleasant and delightful"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "third",
+      "feminine": "ἡδεῖα",
+      "neuter": "ἡδύ"
+    }
+  },
+  {
+    "greek": "ἥκιστος",
+    "english": "least; smallest",
+    "dutch": "minst; kleinst",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "least; smallest"
+          },
+          {
+            "language": "nl",
+            "definition": "minst; kleinst"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "superlative associated with ὀλίγος or ἥσσων; adverb ἥκιστα means least of all"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second superlative",
+      "feminine": "ἡκίστη",
+      "neuter": "ἥκιστον"
+    }
+  },
+  {
+    "greek": "ἡμέτερος",
+    "english": "our; ours",
+    "dutch": "ons; van ons",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "our; ours"
+          },
+          {
+            "language": "nl",
+            "definition": "ons; van ons"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "first-person plural possessive adjective"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "first/second possessive",
+      "feminine": "ἡμετέρα",
+      "neuter": "ἡμέτερον"
+    }
+  },
+  {
+    "greek": "ἥμισυς",
+    "english": "half",
+    "dutch": "half",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "half"
+          },
+          {
+            "language": "nl",
+            "definition": "half"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "one half or half of a whole"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "third",
+      "feminine": "ἡμίσεια",
+      "neuter": "ἥμισυ"
+    }
+  },
+  {
+    "greek": "ἥσσων",
+    "english": "less; weaker; inferior",
+    "dutch": "minder; zwakker; inferieur",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "less; weaker; inferior"
+          },
+          {
+            "language": "nl",
+            "definition": "minder; zwakker; inferieur"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "comparative meaning less, worse, or weaker"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "third comparative",
+      "feminine": "ἥσσων",
+      "neuter": "ἧσσον"
+    }
+  },
+  {
+    "greek": "εἰκός",
+    "english": "proper, probable",
+    "dutch": "waarschijnlijk; passend",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "proper, probable"
+          },
+          {
+            "language": "nl",
+            "definition": "waarschijnlijk; passend"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: εἰκός, εἰκότος, τό"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἕκαστος",
+    "english": "each",
+    "dutch": "ieder",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "each"
+          },
+          {
+            "language": "nl",
+            "definition": "ieder"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἕκαστος –η –ον"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἑκάτερος",
+    "english": "each of two",
+    "dutch": "ieder van twee",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "each of two"
+          },
+          {
+            "language": "nl",
+            "definition": "ieder van twee"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἑκάτερος –α –ον"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἐκεῖνος",
+    "english": "that",
+    "dutch": "die; dat",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "that"
+          },
+          {
+            "language": "nl",
+            "definition": "die; dat"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐκεῖνος –η –ον"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἑκών",
+    "english": "willing",
+    "dutch": "vrijwillig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "willing"
+          },
+          {
+            "language": "nl",
+            "definition": "vrijwillig"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἑκών –οῦσα –όν,"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἐλάσσων",
+    "english": "smaller, less",
+    "dutch": "kleiner; minder",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "smaller, less"
+          },
+          {
+            "language": "nl",
+            "definition": "kleiner; minder"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐλάσσων –ον"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἐλεύθερος",
+    "english": "free",
+    "dutch": "vrij",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "free"
+          },
+          {
+            "language": "nl",
+            "definition": "vrij"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐλεύθερος –α –ον"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἐμός",
+    "english": "my, mine",
+    "dutch": "mijn; van mij",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "my, mine"
+          },
+          {
+            "language": "nl",
+            "definition": "mijn; van mij"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐμός -ή -όν"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἐναντίος",
+    "english": "opposite",
+    "dutch": "tegenovergesteld",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "opposite"
+          },
+          {
+            "language": "nl",
+            "definition": "tegenovergesteld"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐναντίος –α –ον"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἔνιοι",
+    "english": "some",
+    "dutch": "sommigen",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "some"
+          },
+          {
+            "language": "nl",
+            "definition": "sommigen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἔνιοι –αι –α"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἐπιφανής",
+    "english": "evident",
+    "dutch": "opvallend; duidelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "evident"
+          },
+          {
+            "language": "nl",
+            "definition": "opvallend; duidelijk"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐπιφανής –ές"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἐπιτήδειος",
+    "english": "convenient",
+    "dutch": "geschikt; nuttig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "convenient"
+          },
+          {
+            "language": "nl",
+            "definition": "geschikt; nuttig"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐπιτήδειος –α –ον"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἐρῆμος",
+    "english": "deserted",
+    "dutch": "verlaten; eenzaam",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "deserted"
+          },
+          {
+            "language": "nl",
+            "definition": "verlaten; eenzaam"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐρῆμος –η –ον"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἔσχατος",
+    "english": "last",
+    "dutch": "laatste; uiterste",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "last"
+          },
+          {
+            "language": "nl",
+            "definition": "laatste; uiterste"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἔσχατος –η –ον"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἕτερος",
+    "english": "other",
+    "dutch": "ander",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "other"
+          },
+          {
+            "language": "nl",
+            "definition": "ander"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἕτερος –α –ον"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἕτοιμος",
+    "english": "or ἑτοῖμος –η –ον ready",
+    "dutch": "gereed; bereid",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "or ἑτοῖμος –η –ον ready"
+          },
+          {
+            "language": "nl",
+            "definition": "gereed; bereid"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἕτοιμος"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "εὐδαίμων",
+    "english": "happy, lucky, blessed",
+    "dutch": "gelukkig; voorspoedig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "happy, lucky, blessed"
+          },
+          {
+            "language": "nl",
+            "definition": "gelukkig; voorspoedig"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: εὐδαίμων –ον"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "εὐθύς",
+    "english": "straight",
+    "dutch": "recht; onmiddellijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "straight"
+          },
+          {
+            "language": "nl",
+            "definition": "recht; onmiddellijk"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: εὐθύς –εῖα –ύ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "εὐρύς",
+    "english": "broad",
+    "dutch": "breed; ruim",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "broad"
+          },
+          {
+            "language": "nl",
+            "definition": "breed; ruim"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: εὐρύς –εῖα –ύ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "ἐχθρός",
+    "english": "hated",
+    "dutch": "vijandig; gehaat",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hated"
+          },
+          {
+            "language": "nl",
+            "definition": "vijandig; gehaat"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐχθρός –ά -όν"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": ""
+    }
+  },
+  {
+    "greek": "παλαιός",
+    "english": "old",
+    "dutch": "oud",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "old"
+          },
+          {
+            "language": "nl",
+            "definition": "oud"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "παλαιός –ά –όν"
+    }
+  },
+  {
+    "greek": "παράδοξος",
+    "english": "contrary to expectation, paradoxical",
+    "dutch": "contrary to expectation, paradoenxical",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "contrary to expectation, paradoxical"
+          },
+          {
+            "language": "nl",
+            "definition": "contrary to expectation, paradoenxical"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "παράδοξος –ον"
+    }
+  },
+  {
+    "greek": "παραπλήσιος",
+    "english": "resembling",
+    "dutch": "resembling",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "resembling"
+          },
+          {
+            "language": "nl",
+            "definition": "resembling"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "παραπλήσιος –α –ον"
+    }
+  },
+  {
+    "greek": "πᾶς",
+    "english": "all",
+    "dutch": "all",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "all"
+          },
+          {
+            "language": "nl",
+            "definition": "all"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πᾶς πᾶσα πᾶν"
+    }
+  },
+  {
+    "greek": "πάτριος",
+    "english": "of or belonging to one's father",
+    "dutch": "of of belonging to one's father",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "of or belonging to one's father"
+          },
+          {
+            "language": "nl",
+            "definition": "of of belonging to one's father"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πάτριος –α –ον"
+    }
+  },
+  {
+    "greek": "πεζός",
+    "english": "on foot",
+    "dutch": "on foot",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "on foot"
+          },
+          {
+            "language": "nl",
+            "definition": "on foot"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πεζός -ή -όν"
+    }
+  },
+  {
+    "greek": "πηρός",
+    "english": "disabled",
+    "dutch": "disbekwaamd",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "disabled"
+          },
+          {
+            "language": "nl",
+            "definition": "disbekwaamd"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πηρός -ά -όν"
+    }
+  },
+  {
+    "greek": "πιστός",
+    "english": "faithful",
+    "dutch": "trouw",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "faithful"
+          },
+          {
+            "language": "nl",
+            "definition": "trouw"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πιστός -ή -όν"
+    }
+  },
+  {
+    "greek": "πλεῖστος",
+    "english": "most",
+    "dutch": "most",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "most"
+          },
+          {
+            "language": "nl",
+            "definition": "most"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πλεῖστος –η –ον"
+    }
+  },
+  {
+    "greek": "πλείων",
+    "english": "more",
+    "dutch": "more",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "more"
+          },
+          {
+            "language": "nl",
+            "definition": "more"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πλείων, πλέων"
+    }
+  },
+  {
+    "greek": "πλησίος",
+    "english": "near",
+    "dutch": "dichtbij",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "near"
+          },
+          {
+            "language": "nl",
+            "definition": "dichtbij"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πλησίος –α –ον"
+    }
+  },
+  {
+    "greek": "πλούσιος",
+    "english": "rich",
+    "dutch": "rijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "rich"
+          },
+          {
+            "language": "nl",
+            "definition": "rijk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πλούσιος –α –ον"
+    }
+  },
+  {
+    "greek": "πολέμιος",
+    "english": "hostile (m.pl.: the enemy)",
+    "dutch": "vijandig (m.pl.: the enemy)",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hostile (m.pl.: the enemy)"
+          },
+          {
+            "language": "nl",
+            "definition": "vijandig (m.pl.: the enemy)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πολέμιος –α –ον"
+    }
+  },
+  {
+    "greek": "πολιτικός",
+    "english": "political",
+    "dutch": "politiek",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "political"
+          },
+          {
+            "language": "nl",
+            "definition": "politiek"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πολιτικός -ή -όν"
+    }
+  },
+  {
+    "greek": "πολύς",
+    "english": "many",
+    "dutch": "many",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "many"
+          },
+          {
+            "language": "nl",
+            "definition": "many"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πολύς πολλή πολύ"
+    }
+  },
+  {
+    "greek": "πονηρός",
+    "english": "evil, painful",
+    "dutch": "slecht, painful",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "evil, painful"
+          },
+          {
+            "language": "nl",
+            "definition": "slecht, painful"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πονηρός –α –ον"
+    }
+  },
+  {
+    "greek": "ποτός",
+    "english": "drinkable",
+    "dutch": "drinkenbekwaam",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "drinkable"
+          },
+          {
+            "language": "nl",
+            "definition": "drinkenbekwaam"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ποτός –η –ον"
+    }
+  },
+  {
+    "greek": "πρόθυμος",
+    "english": "eager",
+    "dutch": "gretig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "eager"
+          },
+          {
+            "language": "nl",
+            "definition": "gretig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πρόθυμος –ον"
+    }
+  },
+  {
+    "greek": "πρότερος",
+    "english": "before",
+    "dutch": "before",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "before"
+          },
+          {
+            "language": "nl",
+            "definition": "before"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πρότερος –α –ον"
+    }
+  },
+  {
+    "greek": "πρῶτος",
+    "english": "first",
+    "dutch": "eerste",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "first"
+          },
+          {
+            "language": "nl",
+            "definition": "eerste"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "πρῶτος –η –ον"
+    }
+  },
+  {
+    "greek": "οἰκεῖος",
+    "english": "domestic",
+    "dutch": "doenmestic",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "domestic"
+          },
+          {
+            "language": "nl",
+            "definition": "doenmestic"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "οἰκεῖος –α –ον"
+    }
+  },
+  {
+    "greek": "οἷος",
+    "english": "such a kind",
+    "dutch": "such a kind",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "such a kind"
+          },
+          {
+            "language": "nl",
+            "definition": "such a kind"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "οἷος –α –ον"
+    }
+  },
+  {
+    "greek": "οἷος",
+    "english": "be able",
+    "dutch": "kunnen",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be able"
+          },
+          {
+            "language": "nl",
+            "definition": "kunnen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "οἷος –α –ον τ' εἰμί"
+    }
+  },
+  {
+    "greek": "ὀλίγος",
+    "english": "few",
+    "dutch": "few",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "few"
+          },
+          {
+            "language": "nl",
+            "definition": "few"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ὀλίγος –η –ον"
+    }
+  },
+  {
+    "greek": "ὅλος",
+    "english": "whole",
+    "dutch": "whole",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "whole"
+          },
+          {
+            "language": "nl",
+            "definition": "whole"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ὅλος –η –ον"
+    }
+  },
+  {
+    "greek": "ὅμοιος",
+    "english": "or ὁμοῖος –α –ον like",
+    "dutch": "or ὁμοῖος –α –ον like",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "or ὁμοῖος –α –ον like"
+          },
+          {
+            "language": "nl",
+            "definition": "or ὁμοῖος –α –ον like"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ὅμοιος –α –ον"
+    }
+  },
+  {
+    "greek": "ὀξύς",
+    "english": "sharp",
+    "dutch": "sharp",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sharp"
+          },
+          {
+            "language": "nl",
+            "definition": "sharp"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ὀξύς –εῖα -ύ"
+    }
+  },
+  {
+    "greek": "ὀρθός",
+    "english": "straight",
+    "dutch": "recht",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "straight"
+          },
+          {
+            "language": "nl",
+            "definition": "recht"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ὀρθός –η –ον"
+    }
+  },
+  {
+    "greek": "ὅσος",
+    "english": "however much",
+    "dutch": "hverschuldigd zijnver much",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "however much"
+          },
+          {
+            "language": "nl",
+            "definition": "hverschuldigd zijnver much"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ὅσος –η –ον"
+    }
+  },
+  {
+    "greek": "δειλός",
+    "english": "cowardly",
+    "dutch": "laf",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "cowardly"
+          },
+          {
+            "language": "nl",
+            "definition": "laf"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "δειλός -ή -όν"
+    }
+  },
+  {
+    "greek": "δεινός",
+    "english": "awesome",
+    "dutch": "ontzagwekkend",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "awesome"
+          },
+          {
+            "language": "nl",
+            "definition": "ontzagwekkend"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "δεινός –ή --όν"
+    }
+  },
+  {
+    "greek": "δεξιός",
+    "english": "right",
+    "dutch": "rechts",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "right"
+          },
+          {
+            "language": "nl",
+            "definition": "rechts"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "δεξιός -ά -όν"
+    }
+  },
+  {
+    "greek": "δεύτερος",
+    "english": "second",
+    "dutch": "second",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "second"
+          },
+          {
+            "language": "nl",
+            "definition": "second"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "δεύτερος –α –ον"
+    }
+  },
+  {
+    "greek": "δῆλος",
+    "english": "clear",
+    "dutch": "duidelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "clear"
+          },
+          {
+            "language": "nl",
+            "definition": "duidelijk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "δῆλος -η -ον"
+    }
+  },
+  {
+    "greek": "δίκαιος",
+    "english": "just",
+    "dutch": "rechtvaardig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "just"
+          },
+          {
+            "language": "nl",
+            "definition": "rechtvaardig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "δίκαιος –α –ον"
+    }
+  },
+  {
+    "greek": "δῖος",
+    "english": "divine",
+    "dutch": "goddelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "divine"
+          },
+          {
+            "language": "nl",
+            "definition": "goddelijk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "δῖος –α –ον"
+    }
+  },
+  {
+    "greek": "δυνατός",
+    "english": "able",
+    "dutch": "bekwaam",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "able"
+          },
+          {
+            "language": "nl",
+            "definition": "bekwaam"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "δυνατός -ή -όν"
+    }
+  },
+  {
+    "greek": "ἀγαθός",
+    "english": "good",
+    "dutch": "goed",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "good"
+          },
+          {
+            "language": "nl",
+            "definition": "goed"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἀγαθός -ή -όν"
+    }
+  },
+  {
+    "greek": "ἄδικος",
+    "english": "unjust",
+    "dutch": "onrechtvaardig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "unjust"
+          },
+          {
+            "language": "nl",
+            "definition": "onrechtvaardig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἄδικος –ον"
+    }
+  },
+  {
+    "greek": "ἀδύνατος",
+    "english": "impossible",
+    "dutch": "onmogelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "impossible"
+          },
+          {
+            "language": "nl",
+            "definition": "onmogelijk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἀδύνατος –ον"
+    }
+  },
+  {
+    "greek": "ἀέκων",
+    "english": "(Attic ἄκων) unwilling",
+    "dutch": "(attic ἄκων) ungewillig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "(Attic ἄκων) unwilling"
+          },
+          {
+            "language": "nl",
+            "definition": "(attic ἄκων) ungewillig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἀέκων –ουσα –ον"
+    }
+  },
+  {
+    "greek": "ἀθάνατος",
+    "english": "immortal",
+    "dutch": "onsterfelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "immortal"
+          },
+          {
+            "language": "nl",
+            "definition": "onsterfelijk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἀθάνατος -ον"
+    }
+  },
+  {
+    "greek": "ἄθλιος",
+    "english": "wretched",
+    "dutch": "ellendig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wretched"
+          },
+          {
+            "language": "nl",
+            "definition": "ellendig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἄθλιος –α –ον"
+    }
+  },
+  {
+    "greek": "ἀθρόος",
+    "english": "crowded",
+    "dutch": "kraaided",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "crowded"
+          },
+          {
+            "language": "nl",
+            "definition": "kraaided"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἀθρόος –α –ον"
+    }
+  },
+  {
+    "greek": "αἰσχρός",
+    "english": "disgraceful",
+    "dutch": "schandelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "disgraceful"
+          },
+          {
+            "language": "nl",
+            "definition": "schandelijk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "αἰσχρός -ή -όν"
+    }
+  },
+  {
+    "greek": "αἴτιος",
+    "english": "responsible, guilty",
+    "dutch": "verantwoordelijk, guilty",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "responsible, guilty"
+          },
+          {
+            "language": "nl",
+            "definition": "verantwoordelijk, guilty"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "αἴτιος –α –ον"
+    }
+  },
+  {
+    "greek": "ἄκρος",
+    "english": "top",
+    "dutch": "top",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "top"
+          },
+          {
+            "language": "nl",
+            "definition": "top"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἄκρος –α –ον"
+    }
+  },
+  {
+    "greek": "ἄλλος",
+    "english": "other",
+    "dutch": "ander",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "other"
+          },
+          {
+            "language": "nl",
+            "definition": "ander"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἄλλος –η –ον"
+    }
+  },
+  {
+    "greek": "ἀλλότριος",
+    "english": "someone else's",
+    "dutch": "someone else's",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "someone else's"
+          },
+          {
+            "language": "nl",
+            "definition": "someone else's"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἀλλότριος –α –ον"
+    }
+  },
+  {
+    "greek": "ἀμείνων",
+    "english": "better",
+    "dutch": "better",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "better"
+          },
+          {
+            "language": "nl",
+            "definition": "better"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἀμείνων -ον"
+    }
+  },
+  {
+    "greek": "ἀμφότερος",
+    "english": "both",
+    "dutch": "both",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "both"
+          },
+          {
+            "language": "nl",
+            "definition": "both"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἀμφότερος –α –ον"
+    }
+  },
+  {
+    "greek": "ἀναγκαῖος",
+    "english": "necessary",
+    "dutch": "noodzakelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "necessary"
+          },
+          {
+            "language": "nl",
+            "definition": "noodzakelijk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἀναγκαῖος –α –ον"
+    }
+  },
+  {
+    "greek": "ἀνδρεῖος",
+    "english": "manly, brave",
+    "dutch": "mannelijk, brave",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "manly, brave"
+          },
+          {
+            "language": "nl",
+            "definition": "mannelijk, brave"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἀνδρεῖος –α –ον"
+    }
+  },
+  {
+    "greek": "ἄξιος",
+    "english": "worthy",
+    "dutch": "waardig",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "worthy"
+          },
+          {
+            "language": "nl",
+            "definition": "waardig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἄξιος –α –ον"
+    }
+  },
+  {
+    "greek": "ἅπας",
+    "english": "all together",
+    "dutch": "all together",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "all together"
+          },
+          {
+            "language": "nl",
+            "definition": "all together"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἅπας –ασα -αν"
+    }
+  },
+  {
+    "greek": "ἄπειρος",
+    "english": "inexperienced, ignorant",
+    "dutch": "inexperienced, ignorant",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "inexperienced, ignorant"
+          },
+          {
+            "language": "nl",
+            "definition": "inexperienced, ignorant"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἄπειρος –α –ον"
+    }
+  },
+  {
+    "greek": "ἄριστος",
+    "english": "best",
+    "dutch": "best",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "best"
+          },
+          {
+            "language": "nl",
+            "definition": "best"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἄριστος –η –ον"
+    }
+  },
+  {
+    "greek": "ἀρχαῖος",
+    "english": "ancient",
+    "dutch": "ancient",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ancient"
+          },
+          {
+            "language": "nl",
+            "definition": "ancient"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "ἀρχαῖος –α –ον"
+    }
+  },
+  {
+    "greek": "καθαρός",
+    "english": "pure",
+    "dutch": "zuiver",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "pure"
+          },
+          {
+            "language": "nl",
+            "definition": "zuiver"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "καθαρός -ά -όν"
+    }
+  },
+  {
+    "greek": "κακός",
+    "english": "bad",
+    "dutch": "slecht",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "bad"
+          },
+          {
+            "language": "nl",
+            "definition": "slecht"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "κακός -ή -όν"
+    }
+  },
+  {
+    "greek": "καλός",
+    "english": "beautiful",
+    "dutch": "mooi",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "beautiful"
+          },
+          {
+            "language": "nl",
+            "definition": "mooi"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "καλός -ή -όν"
+    }
+  },
+  {
+    "greek": "κενός",
+    "english": "empty",
+    "dutch": "leeg",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "empty"
+          },
+          {
+            "language": "nl",
+            "definition": "leeg"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "κενός -ή -όν"
+    }
+  },
+  {
+    "greek": "κοινός",
+    "english": "common",
+    "dutch": "gemeenschappelijk",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "common"
+          },
+          {
+            "language": "nl",
+            "definition": "gemeenschappelijk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "κοινός -ή -όν"
+    }
+  },
+  {
+    "greek": "κράτιστος",
+    "english": "strongest, best",
+    "dutch": "strongest, best",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "strongest, best"
+          },
+          {
+            "language": "nl",
+            "definition": "strongest, best"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "κράτιστος –η -ον"
+    }
+  },
+  {
+    "greek": "κρείσσων",
+    "english": "stronger, better",
+    "dutch": "stronger, better",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "stronger, better"
+          },
+          {
+            "language": "nl",
+            "definition": "stronger, better"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "κρείσσων -ον"
+    }
+  },
+  {
+    "greek": "μακρός",
+    "english": "long",
+    "dutch": "lang",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "long"
+          },
+          {
+            "language": "nl",
+            "definition": "lang"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "μακρός -ά -όν"
+    }
+  },
+  {
+    "greek": "μέσος",
+    "english": "middle",
+    "dutch": "middelste",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "middle"
+          },
+          {
+            "language": "nl",
+            "definition": "middelste"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "μέσος –η -ον"
+    }
+  },
+  {
+    "greek": "μικρός",
+    "english": "small",
+    "dutch": "klein",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "small"
+          },
+          {
+            "language": "nl",
+            "definition": "klein"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "μικρός -ά -όν"
+    }
+  },
+  {
+    "greek": "μόνος",
+    "english": "alone, single",
+    "dutch": "alleen, single",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "alone, single"
+          },
+          {
+            "language": "nl",
+            "definition": "alleen, single"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "μόνος –η –ον"
+    }
+  },
+  {
+    "greek": "μυρίος",
+    "english": "countless, ten thousand",
+    "dutch": "ontelbaar, ten thousand",
+    "linkedWord": "",
+    "partOfSpeech": "adjective",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "countless, ten thousand"
+          },
+          {
+            "language": "nl",
+            "definition": "ontelbaar, ten thousand"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "adjective": {
+      "declension": "see citation form",
+      "feminine": "",
+      "neuter": "",
+      "citationForm": "μυρίος –α –ον"
+    }
   }
 ]

@@ -16,6 +16,19 @@ import (
 	v1 "github.com/odysseia-greek/makedonia/ptolemaios/gen/go/v1"
 )
 
+// DictionaryMeta is the resolver for the dictionaryMeta field.
+func (r *queryResolver) DictionaryMeta(ctx context.Context) (*model.DictionaryMeta, error) {
+	return r.Handler.DictionaryMeta(ctx)
+}
+
+// RandomExtendedWords is the resolver for the randomExtendedWords field.
+func (r *queryResolver) RandomExtendedWords(ctx context.Context, amount *int32) (*model.RandomExtendedWords, error) {
+	if amount == nil {
+		return r.Handler.RandomExtendedWords(ctx, 20)
+	}
+	return r.Handler.RandomExtendedWords(ctx, *amount)
+}
+
 // CounterTopFive is the resolver for the counterTopFive field.
 func (r *queryResolver) CounterTopFive(ctx context.Context) (*model.EukleidesTopFiveResponse, error) {
 	return r.Handler.TopFive(ctx)

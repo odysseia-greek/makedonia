@@ -62,5 +62,432 @@
       }
     ],
     "modernConnections": []
+  },
+  {
+    "greek": "ναί",
+    "english": "yes; indeed",
+    "dutch": "ja; inderdaad",
+    "linkedWord": "",
+    "partOfSpeech": "affirmative particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "yes; indeed"
+          },
+          {
+            "language": "nl",
+            "definition": "ja; inderdaad"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "used in answers, confirmations, and oaths; stronger contexts can mean certainly"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἦ",
+    "english": "surely; truly; really?",
+    "dutch": "zeker; werkelijk; echt?",
+    "linkedWord": "",
+    "partOfSpeech": "strengthening/interrogative particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "surely; truly; really?"
+          },
+          {
+            "language": "nl",
+            "definition": "zeker; werkelijk; echt?"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "strengthens an assertion or introduces a lively question"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "πέρ",
+    "english": "[emphasizes preceding word]",
+    "dutch": "[emphagroottes preceding word]",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "[emphasizes preceding word]"
+          },
+          {
+            "language": "nl",
+            "definition": "[emphagroottes preceding word]"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "οὐ",
+    "english": "not (with indicative verbs)",
+    "dutch": "not (with indicative verbs)",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "not (with indicative verbs)"
+          },
+          {
+            "language": "nl",
+            "definition": "not (with indicative verbs)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "οὐκ",
+      "οὐχ"
+    ]
+  },
+  {
+    "greek": "οὐδέ",
+    "english": "but not",
+    "dutch": "but not",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "but not"
+          },
+          {
+            "language": "nl",
+            "definition": "but not"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "οὔτε",
+    "english": "and not",
+    "dutch": "and not",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "and not"
+          },
+          {
+            "language": "nl",
+            "definition": "and not"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "οὐκοῦν",
+    "english": "therefore",
+    "dutch": "therefore",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "therefore"
+          },
+          {
+            "language": "nl",
+            "definition": "therefore"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "οὖν",
+    "english": "therefore, so",
+    "dutch": "therefore, so",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "therefore, so"
+          },
+          {
+            "language": "nl",
+            "definition": "therefore, so"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "δέ",
+    "english": "and, but",
+    "dutch": "and, but",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "and, but"
+          },
+          {
+            "language": "nl",
+            "definition": "and, but"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "δή",
+    "english": "now",
+    "dutch": "now",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "now"
+          },
+          {
+            "language": "nl",
+            "definition": "now"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἄν",
+    "english": "generalizes dependent clauses with the subjunctive; makes independent clauses less real (contrary to fact)",
+    "dutch": "generalizes dependent clauses met the subjunctive; makes independent clauses less real (contrary to fact)",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "generalizes dependent clauses with the subjunctive; makes independent clauses less real (contrary to fact)"
+          },
+          {
+            "language": "nl",
+            "definition": "generalizes dependent clauses met the subjunctive; makes independent clauses less real (contrary to fact)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἄρα",
+    "english": "so then",
+    "dutch": "so then",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "so then"
+          },
+          {
+            "language": "nl",
+            "definition": "so then"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "καίτοι",
+    "english": "and indeed, and yet",
+    "dutch": "and indeed, en yet",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "and indeed, and yet"
+          },
+          {
+            "language": "nl",
+            "definition": "and indeed, en yet"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μέν",
+    "english": "on the one hand",
+    "dutch": "enerzijds",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "on the one hand"
+          },
+          {
+            "language": "nl",
+            "definition": "enerzijds"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μέντοι",
+    "english": "however, of course",
+    "dutch": "hverschuldigd zijnver, of course",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "however, of course"
+          },
+          {
+            "language": "nl",
+            "definition": "hverschuldigd zijnver, of course"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μή",
+    "english": "not",
+    "dutch": "not",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "not"
+          },
+          {
+            "language": "nl",
+            "definition": "not"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μήν",
+    "english": "indeed, surely",
+    "dutch": "indeed, surely",
+    "linkedWord": "",
+    "partOfSpeech": "particle",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "indeed, surely"
+          },
+          {
+            "language": "nl",
+            "definition": "indeed, surely"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
   }
 ]

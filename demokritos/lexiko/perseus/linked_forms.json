@@ -1,0 +1,488 @@
+[
+  {
+    "greek": "προεῖπον",
+    "english": "proclaim",
+    "dutch": "verkondigen",
+    "linkedWord": "προερέω",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "proclaim"
+          },
+          {
+            "language": "nl",
+            "definition": "verkondigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "προερέω",
+      "analysis": "linked citation form from προερέω, προεῖπον"
+    }
+  },
+  {
+    "greek": "οἴομαι",
+    "english": "think",
+    "dutch": "denken",
+    "linkedWord": "οἶμαι",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "think"
+          },
+          {
+            "language": "nl",
+            "definition": "denken"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "οἶμαι",
+      "analysis": "linked citation form from οἶμαι, οἴομαι"
+    }
+  },
+  {
+    "greek": "ὄρου",
+    "english": "mountain, hill",
+    "dutch": "mountain, hill",
+    "linkedWord": "ὄρος",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "mountain, hill"
+          },
+          {
+            "language": "nl",
+            "definition": "mountain, hill"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ὄρος",
+      "analysis": "linked citation form from ὄρος, ὄρου, ὁ"
+    }
+  },
+  {
+    "greek": "ὅρου",
+    "english": "boundary",
+    "dutch": "boundary",
+    "linkedWord": "ὅρος",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "boundary"
+          },
+          {
+            "language": "nl",
+            "definition": "boundary"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ὅρος",
+      "analysis": "linked citation form from ὅρος, ὅρου, ὁ"
+    }
+  },
+  {
+    "greek": "ἥπερ",
+    "english": "the very one who, the very thing which",
+    "dutch": "the zeer one who, the zeer thing which",
+    "linkedWord": "ὅσπερ",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the very one who, the very thing which"
+          },
+          {
+            "language": "nl",
+            "definition": "the zeer one who, the zeer thing which"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ὅσπερ",
+      "analysis": "linked citation form from ὅσπερ, ἥπερ, ὅπερ"
+    }
+  },
+  {
+    "greek": "ὅπερ",
+    "english": "the very one who, the very thing which",
+    "dutch": "the zeer one who, the zeer thing which",
+    "linkedWord": "ὅσπερ",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the very one who, the very thing which"
+          },
+          {
+            "language": "nl",
+            "definition": "the zeer one who, the zeer thing which"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ὅσπερ",
+      "analysis": "linked citation form from ὅσπερ, ἥπερ, ὅπερ"
+    }
+  },
+  {
+    "greek": "οὐκ",
+    "english": "not (with indicative verbs)",
+    "dutch": "not (with indicative verbs)",
+    "linkedWord": "οὐ",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "not (with indicative verbs)"
+          },
+          {
+            "language": "nl",
+            "definition": "not (with indicative verbs)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "οὐ",
+      "analysis": "linked citation form from οὐ, οὐκ, οὐχ"
+    }
+  },
+  {
+    "greek": "οὐχ",
+    "english": "not (with indicative verbs)",
+    "dutch": "not (with indicative verbs)",
+    "linkedWord": "οὐ",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "not (with indicative verbs)"
+          },
+          {
+            "language": "nl",
+            "definition": "not (with indicative verbs)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "οὐ",
+      "analysis": "linked citation form from οὐ, οὐκ, οὐχ"
+    }
+  },
+  {
+    "greek": "οὐδεμία",
+    "english": "no one, nothing",
+    "dutch": "no one, nothing",
+    "linkedWord": "οὐδείς",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "no one, nothing"
+          },
+          {
+            "language": "nl",
+            "definition": "no one, nothing"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "οὐδείς",
+      "analysis": "linked citation form from οὐδείς, οὐδεμία, οὐδέν"
+    }
+  },
+  {
+    "greek": "οὐδέν",
+    "english": "no one, nothing",
+    "dutch": "no one, nothing",
+    "linkedWord": "οὐδείς",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "no one, nothing"
+          },
+          {
+            "language": "nl",
+            "definition": "no one, nothing"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "οὐδείς",
+      "analysis": "linked citation form from οὐδείς, οὐδεμία, οὐδέν"
+    }
+  },
+  {
+    "greek": "αὕτη",
+    "english": "this",
+    "dutch": "this",
+    "linkedWord": "οὗτος",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "this"
+          },
+          {
+            "language": "nl",
+            "definition": "this"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "οὗτος",
+      "analysis": "linked citation form from οὗτος, αὕτη, τοῦτο"
+    }
+  },
+  {
+    "greek": "τοῦτο",
+    "english": "this",
+    "dutch": "this",
+    "linkedWord": "οὗτος",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "this"
+          },
+          {
+            "language": "nl",
+            "definition": "this"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "οὗτος",
+      "analysis": "linked citation form from οὗτος, αὕτη, τοῦτο"
+    }
+  },
+  {
+    "greek": "αἰδοῦς",
+    "english": "shame",
+    "dutch": "schaamte",
+    "linkedWord": "αἰδώς",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "shame"
+          },
+          {
+            "language": "nl",
+            "definition": "schaamte"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "αἰδώς",
+      "analysis": "linked citation form from αἰδώς, αἰδοῦς, ἡ"
+    }
+  },
+  {
+    "greek": "ἀμφοῖν",
+    "english": "both",
+    "dutch": "both",
+    "linkedWord": "ἄμφω",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "both"
+          },
+          {
+            "language": "nl",
+            "definition": "both"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ἄμφω",
+      "analysis": "linked citation form from ἄμφω, ἀμφοῖν"
+    }
+  },
+  {
+    "greek": "ἀνδρός",
+    "english": "man",
+    "dutch": "man",
+    "linkedWord": "ἀνήρ",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "man"
+          },
+          {
+            "language": "nl",
+            "definition": "man"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ἀνήρ",
+      "analysis": "linked citation form from ἀνήρ, ἀνδρός, ὁ"
+    }
+  },
+  {
+    "greek": "ἄστεως",
+    "english": "town",
+    "dutch": "stad",
+    "linkedWord": "ἄστυ",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "town"
+          },
+          {
+            "language": "nl",
+            "definition": "stad"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ἄστυ",
+      "analysis": "linked citation form from ἄστυ, ἄστεως, τό"
+    }
+  },
+  {
+    "greek": "αὖθις",
+    "english": "again",
+    "dutch": "again",
+    "linkedWord": "αὖ",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "again"
+          },
+          {
+            "language": "nl",
+            "definition": "again"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "αὖ",
+      "analysis": "linked citation form from αὖ, αὖθις"
+    }
+  },
+  {
+    "greek": "μνᾶς",
+    "english": "mina (100 drachmas; 1/60 talent)",
+    "dutch": "mina (100 drachmas; 1/60 talent)",
+    "linkedWord": "μνᾶ",
+    "partOfSpeech": "linked form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "mina (100 drachmas; 1/60 talent)"
+          },
+          {
+            "language": "nl",
+            "definition": "mina (100 drachmas; 1/60 talent)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "μνᾶ",
+      "analysis": "linked citation form from μνᾶ, μνᾶς, ἡ"
+    }
+  }
+]

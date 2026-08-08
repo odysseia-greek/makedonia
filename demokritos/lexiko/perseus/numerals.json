@@ -196,5 +196,447 @@
         "neuter": "τριακόσια"
       }
     }
+  },
+  {
+    "greek": "εἴκοσι",
+    "english": "twenty",
+    "dutch": "twintig",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "twenty"
+          },
+          {
+            "language": "nl",
+            "definition": "twintig"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: εἴκοσι"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "εἷς",
+    "english": "one",
+    "dutch": "één",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "one"
+          },
+          {
+            "language": "nl",
+            "definition": "één"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: εἷς, μία, ἕν"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἑκατόν",
+    "english": "hundred",
+    "dutch": "honderd",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hundred"
+          },
+          {
+            "language": "nl",
+            "definition": "honderd"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἑκατόν"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἕξ",
+    "english": "six",
+    "dutch": "zes",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "six"
+          },
+          {
+            "language": "nl",
+            "definition": "zes"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἕξ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἑξήκοντα",
+    "english": "sixty",
+    "dutch": "zestig",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sixty"
+          },
+          {
+            "language": "nl",
+            "definition": "zestig"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἑξήκοντα"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "πεντακόσιοι",
+    "english": "five hundred",
+    "dutch": "vijfhonderd",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "five hundred"
+          },
+          {
+            "language": "nl",
+            "definition": "vijfhonderd"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "numeral": {
+      "kind": "cardinal/ordinal",
+      "citationForm": "πεντακόσιοι –αι –α"
+    }
+  },
+  {
+    "greek": "πέντε",
+    "english": "five",
+    "dutch": "vijf",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "five"
+          },
+          {
+            "language": "nl",
+            "definition": "vijf"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "numeral": {
+      "kind": "cardinal/ordinal",
+      "citationForm": "πέντε"
+    }
+  },
+  {
+    "greek": "πεντήκοντα",
+    "english": "fifty",
+    "dutch": "vijftig",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fifty"
+          },
+          {
+            "language": "nl",
+            "definition": "vijftig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "numeral": {
+      "kind": "cardinal/ordinal",
+      "citationForm": "πεντήκοντα"
+    }
+  },
+  {
+    "greek": "δέκα",
+    "english": "ten",
+    "dutch": "tien",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ten"
+          },
+          {
+            "language": "nl",
+            "definition": "tien"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "numeral": {
+      "kind": "cardinal/ordinal",
+      "citationForm": "δέκα,"
+    }
+  },
+  {
+    "greek": "διακόσιοι",
+    "english": "two hundred",
+    "dutch": "tweehonderd",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "two hundred"
+          },
+          {
+            "language": "nl",
+            "definition": "tweehonderd"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "numeral": {
+      "kind": "cardinal/ordinal",
+      "citationForm": "διακόσιοι –αι –α"
+    }
+  },
+  {
+    "greek": "δισχίλιοι",
+    "english": "two thousand",
+    "dutch": "tweeduizend",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "two thousand"
+          },
+          {
+            "language": "nl",
+            "definition": "tweeduizend"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "numeral": {
+      "kind": "cardinal/ordinal",
+      "citationForm": "δισχίλιοι –αι –α"
+    }
+  },
+  {
+    "greek": "δύο",
+    "english": "two",
+    "dutch": "twee",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "two"
+          },
+          {
+            "language": "nl",
+            "definition": "twee"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "numeral": {
+      "kind": "cardinal/ordinal",
+      "citationForm": "δύο,"
+    }
+  },
+  {
+    "greek": "δώδεκα",
+    "english": "twelve",
+    "dutch": "twaalf",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "twelve"
+          },
+          {
+            "language": "nl",
+            "definition": "twaalf"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "numeral": {
+      "kind": "cardinal/ordinal",
+      "citationForm": "δώδεκα"
+    }
+  },
+  {
+    "greek": "ἄμφω",
+    "english": "both",
+    "dutch": "both",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "both"
+          },
+          {
+            "language": "nl",
+            "definition": "both"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "ἀμφοῖν"
+    ],
+    "numeral": {
+      "kind": "cardinal/ordinal",
+      "citationForm": "ἄμφω, ἀμφοῖν"
+    }
+  },
+  {
+    "greek": "μυριάς",
+    "english": "ten thousand, countless amount",
+    "dutch": "ten thousand, ontelbaar amount",
+    "linkedWord": "",
+    "partOfSpeech": "numeral",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ten thousand, countless amount"
+          },
+          {
+            "language": "nl",
+            "definition": "ten thousand, ontelbaar amount"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "numeral": {
+      "kind": "cardinal/ordinal",
+      "citationForm": "μυριάς -άδος, ἡ"
+    }
   }
 ]

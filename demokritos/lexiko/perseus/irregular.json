@@ -1,0 +1,110 @@
+[
+  {
+    "greek": "ἦ",
+    "english": "I was",
+    "dutch": "ik was",
+    "linkedWord": "εἰμί",
+    "partOfSpeech": "verb form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "I was"
+          },
+          {
+            "language": "nl",
+            "definition": "ik was"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "εἰμί",
+      "analysis": "1st sing - impf - ind - act"
+    }
+  },
+  {
+    "greek": "ἦ",
+    "english": "he/she said",
+    "dutch": "hij/zij zei",
+    "linkedWord": "ἠμί",
+    "partOfSpeech": "verb form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "he/she said"
+          },
+          {
+            "language": "nl",
+            "definition": "hij/zij zei"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ἠμί",
+      "analysis": "3rd sing - impf - ind - act"
+    }
+  },
+  {
+    "greek": "ᾖ",
+    "english": "he/she/it may be",
+    "dutch": "hij/zij/het moge zijn",
+    "linkedWord": "εἰμί",
+    "partOfSpeech": "verb form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "he/she/it may be"
+          },
+          {
+            "language": "nl",
+            "definition": "hij/zij/het moge zijn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "εἰμί",
+      "analysis": "3rd sing - pres - subj - act"
+    }
+  },
+  {
+    "greek": "εἶδον",
+    "english": "I/he/she saw; they saw",
+    "dutch": "ik/hij/zij zag; zij zagen",
+    "linkedWord": "ὁράω",
+    "partOfSpeech": "verb form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "I/he/she saw; they saw"
+          },
+          {
+            "language": "nl",
+            "definition": "ik/hij/zij zag; zij zagen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ὁράω",
+      "analysis": "1st/3rd sing or 3rd plural - aor - ind - act"
+    }
+  }
+]

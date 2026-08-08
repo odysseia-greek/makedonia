@@ -47,6 +47,12 @@ type Definition struct {
 	Meanings []*Meaning `json:"meanings"`
 }
 
+type DictionaryMeta struct {
+	TotalRecords   int32 `json:"totalRecords"`
+	UpdatedRecords int32 `json:"updatedRecords"`
+	LegacyRecords  int32 `json:"legacyRecords"`
+}
+
 type EukleidesTopFive struct {
 	ServiceName string  `json:"serviceName"`
 	Word        string  `json:"word"`
@@ -131,6 +137,10 @@ type PageInfo struct {
 }
 
 type Query struct {
+}
+
+type RandomExtendedWords struct {
+	Greek []string `json:"greek"`
 }
 
 type Rhema struct {

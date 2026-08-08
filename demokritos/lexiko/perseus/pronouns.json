@@ -240,5 +240,620 @@
         "neuter": "τί"
       }
     }
+  },
+  {
+    "greek": "ἥ",
+    "english": "who; which",
+    "dutch": "die; welke",
+    "linkedWord": "ὅς",
+    "partOfSpeech": "relative pronoun form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "who; which"
+          },
+          {
+            "language": "nl",
+            "definition": "die; welke"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ὅς",
+      "analysis": "nom sing - relative pronoun - fem"
+    }
+  },
+  {
+    "greek": "ᾗ",
+    "english": "to/for whom; where",
+    "dutch": "aan wie; waar",
+    "linkedWord": "ὅς",
+    "partOfSpeech": "relative pronoun form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to/for whom; where"
+          },
+          {
+            "language": "nl",
+            "definition": "aan wie; waar"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "also used adverbially: “where, in which way”"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ὅς",
+      "analysis": "dat sing - relative pronoun - fem"
+    }
+  },
+  {
+    "greek": "ἑαυτοῦ",
+    "english": "him/her/itself",
+    "dutch": "zichzelf",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "him/her/itself"
+          },
+          {
+            "language": "nl",
+            "definition": "zichzelf"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἑαυτοῦ -ῆς –οῦ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐγώ",
+    "english": "I",
+    "dutch": "ik",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "I"
+          },
+          {
+            "language": "nl",
+            "definition": "ik"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐγώ, ἐμοῦ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐμαυτοῦ",
+    "english": "my own",
+    "dutch": "mijzelf",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "my own"
+          },
+          {
+            "language": "nl",
+            "definition": "mijzelf"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐμαυτοῦ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐμοῦ",
+    "english": "of me",
+    "dutch": "van mij",
+    "linkedWord": "ἐγώ",
+    "partOfSpeech": "pronoun form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "of me"
+          },
+          {
+            "language": "nl",
+            "definition": "van mij"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ἐγώ",
+      "analysis": "gen sing - personal pronoun - 1st person"
+    }
+  },
+  {
+    "greek": "ποῖος",
+    "english": "what sort of?",
+    "dutch": "what sort of?",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "what sort of?"
+          },
+          {
+            "language": "nl",
+            "definition": "what sort of?"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "ποῖος –α –ον"
+    }
+  },
+  {
+    "greek": "πότερος",
+    "english": "which of the two?",
+    "dutch": "which of the two?",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "which of the two?"
+          },
+          {
+            "language": "nl",
+            "definition": "which of the two?"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "πότερος –α –ον"
+    }
+  },
+  {
+    "greek": "ὅδε",
+    "english": "this",
+    "dutch": "this",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "this"
+          },
+          {
+            "language": "nl",
+            "definition": "this"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "ὅδε ἥδε τόδε"
+    }
+  },
+  {
+    "greek": "ὁποῖος",
+    "english": "of what sort",
+    "dutch": "of what sort",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "of what sort"
+          },
+          {
+            "language": "nl",
+            "definition": "of what sort"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "ὁποῖος –α –ον"
+    }
+  },
+  {
+    "greek": "ὁπόσος",
+    "english": "as many as",
+    "dutch": "as many as",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "as many as"
+          },
+          {
+            "language": "nl",
+            "definition": "as many as"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "ὁπόσος –η –ον"
+    }
+  },
+  {
+    "greek": "ὅς",
+    "english": "who, which, that",
+    "dutch": "who, which, that",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "who, which, that"
+          },
+          {
+            "language": "nl",
+            "definition": "who, which, that"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "ὅς ἥ ὄ"
+    }
+  },
+  {
+    "greek": "ὅσπερ",
+    "english": "the very one who, the very thing which",
+    "dutch": "the zeer one who, the zeer thing which",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the very one who, the very thing which"
+          },
+          {
+            "language": "nl",
+            "definition": "the zeer one who, the zeer thing which"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "ἥπερ",
+      "ὅπερ"
+    ],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "ὅσπερ, ἥπερ, ὅπερ"
+    }
+  },
+  {
+    "greek": "ὅστε",
+    "english": "who, which",
+    "dutch": "who, which",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "who, which"
+          },
+          {
+            "language": "nl",
+            "definition": "who, which"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "ὅστε ἥτε ὅτε"
+    }
+  },
+  {
+    "greek": "ὅστις",
+    "english": "any one who, anything which",
+    "dutch": "any one who, anything which",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "any one who, anything which"
+          },
+          {
+            "language": "nl",
+            "definition": "any one who, anything which"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "ὅστις ὅτι"
+    }
+  },
+  {
+    "greek": "οὐδείς",
+    "english": "no one, nothing",
+    "dutch": "no one, nothing",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "no one, nothing"
+          },
+          {
+            "language": "nl",
+            "definition": "no one, nothing"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "οὐδεμία",
+      "οὐδέν"
+    ],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "οὐδείς, οὐδεμία, οὐδέν"
+    }
+  },
+  {
+    "greek": "οὔτις",
+    "english": "no one, nobody",
+    "dutch": "no one, nobody",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "no one, nobody"
+          },
+          {
+            "language": "nl",
+            "definition": "no one, nobody"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "οὔτις"
+    }
+  },
+  {
+    "greek": "οὗτος",
+    "english": "this",
+    "dutch": "this",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "this"
+          },
+          {
+            "language": "nl",
+            "definition": "this"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "αὕτη",
+      "τοῦτο"
+    ],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "οὗτος, αὕτη, τοῦτο"
+    }
+  },
+  {
+    "greek": "ἀλλήλων",
+    "english": "(oblique cases only) one another",
+    "dutch": "(oblique cases only) one anander",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "(oblique cases only) one another"
+          },
+          {
+            "language": "nl",
+            "definition": "(oblique cases only) one anander"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "ἀλλήλων"
+    }
+  },
+  {
+    "greek": "αὐτός",
+    "english": "self , same, s/he/it",
+    "dutch": "self , same, s/he/it",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "self , same, s/he/it"
+          },
+          {
+            "language": "nl",
+            "definition": "self , same, s/he/it"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "αὐτός –ή --ό"
+    }
+  },
+  {
+    "greek": "μηδείς",
+    "english": "no one",
+    "dutch": "niemand",
+    "linkedWord": "",
+    "partOfSpeech": "pronoun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "no one"
+          },
+          {
+            "language": "nl",
+            "definition": "niemand"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "pronoun": {
+      "kind": "see definition",
+      "citationForm": "μηδείς"
+    }
   }
 ]
