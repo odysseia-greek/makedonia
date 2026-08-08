@@ -1,0 +1,53 @@
+[
+  {
+    "greek": "ἡ",
+    "english": "the",
+    "dutch": "de",
+    "linkedWord": "ὁ",
+    "partOfSpeech": "article form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the"
+          },
+          {
+            "language": "nl",
+            "definition": "de"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "ὁ",
+      "analysis": "nom sing - article - fem"
+    }
+  },
+  {
+    "greek": "ὁ",
+    "english": "the",
+    "dutch": "de",
+    "linkedWord": "",
+    "partOfSpeech": "article",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the"
+          },
+          {
+            "language": "nl",
+            "definition": "de"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  }
+]

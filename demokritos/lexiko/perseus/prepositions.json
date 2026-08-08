@@ -126,5 +126,541 @@
       }
     ],
     "modernConnections": []
+  },
+  {
+    "greek": "εἰς",
+    "english": "acc into",
+    "dutch": "naar binnen",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "acc into"
+          },
+          {
+            "language": "nl",
+            "definition": "naar binnen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "acc into"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐς",
+    "english": "acc into",
+    "dutch": "naar binnen",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "acc into"
+          },
+          {
+            "language": "nl",
+            "definition": "naar binnen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "acc into"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐκ",
+    "english": "gen from, out of",
+    "dutch": "uit; vanuit",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gen from, out of"
+          },
+          {
+            "language": "nl",
+            "definition": "uit; vanuit"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gen from, out of"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐν",
+    "english": "dat in",
+    "dutch": "in",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "dat in"
+          },
+          {
+            "language": "nl",
+            "definition": "in"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "dat in"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἕνεκα",
+    "english": "because of",
+    "dutch": "wegens; ter wille van",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "because of"
+          },
+          {
+            "language": "nl",
+            "definition": "wegens; ter wille van"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "because of"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐπί",
+    "english": "gen at; + dat on; + acc on to, against",
+    "dutch": "op; bij; tegen",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gen at; + dat on; + acc on to, against"
+          },
+          {
+            "language": "nl",
+            "definition": "op; bij; tegen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gen at; + dat on; + acc on to, against"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐξ",
+    "english": "from; out of",
+    "dutch": "uit; vanuit",
+    "linkedWord": "ἐκ",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "from; out of"
+          },
+          {
+            "language": "nl",
+            "definition": "uit; vanuit"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "form of ἐκ used before a vowel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "παρά",
+    "english": "from (+ gen .), beside (+ dat .), to (+acc .)",
+    "dutch": "from (+ gen .), beside (+ dat .), to (+acc .)",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "from (+ gen .), beside (+ dat .), to (+acc .)"
+          },
+          {
+            "language": "nl",
+            "definition": "from (+ gen .), beside (+ dat .), to (+acc .)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "περί",
+    "english": "around, about (+ gen ., dat ., acc .)",
+    "dutch": "around, about (+ gen ., dat ., acc .)",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "around, about (+ gen ., dat ., acc .)"
+          },
+          {
+            "language": "nl",
+            "definition": "around, about (+ gen ., dat ., acc .)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πρό",
+    "english": "gen . before",
+    "dutch": "gen . before",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gen . before"
+          },
+          {
+            "language": "nl",
+            "definition": "gen . before"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πρός",
+    "english": "dat . to, + acc . in addition to",
+    "dutch": "dat . to, + acc . in addition to",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "dat . to, + acc . in addition to"
+          },
+          {
+            "language": "nl",
+            "definition": "dat . to, + acc . in addition to"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "διά",
+    "english": "gen , acc through",
+    "dutch": "gen , acc through",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gen , acc through"
+          },
+          {
+            "language": "nl",
+            "definition": "gen , acc through"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἀμφί",
+    "english": "gen, dat, acc about, around",
+    "dutch": "gen, dat, acc about, around",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gen, dat, acc about, around"
+          },
+          {
+            "language": "nl",
+            "definition": "gen, dat, acc about, around"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἀνά",
+    "english": "gen, dat, acc up, on",
+    "dutch": "gen, dat, acc up, on",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gen, dat, acc up, on"
+          },
+          {
+            "language": "nl",
+            "definition": "gen, dat, acc up, on"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἄνευ",
+    "english": "gen without",
+    "dutch": "gen without",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gen without"
+          },
+          {
+            "language": "nl",
+            "definition": "gen without"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἀντί",
+    "english": "gen opposite",
+    "dutch": "gen tegengesteld",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gen opposite"
+          },
+          {
+            "language": "nl",
+            "definition": "gen tegengesteld"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἀπό",
+    "english": "gen from",
+    "dutch": "gen from",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gen from"
+          },
+          {
+            "language": "nl",
+            "definition": "gen from"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "κατά",
+    "english": "down (+ genitive or accusative)",
+    "dutch": "doenwn (+ genitive of accusative)",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "down (+ genitive or accusative)"
+          },
+          {
+            "language": "nl",
+            "definition": "doenwn (+ genitive of accusative)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μετά",
+    "english": "with (+ genitive), after (+ accusative)",
+    "dutch": "with (+ genitive), na (+ accusative)",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "with (+ genitive), after (+ accusative)"
+          },
+          {
+            "language": "nl",
+            "definition": "with (+ genitive), na (+ accusative)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μέχρι",
+    "english": "until",
+    "dutch": "until",
+    "linkedWord": "",
+    "partOfSpeech": "preposition",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "until"
+          },
+          {
+            "language": "nl",
+            "definition": "until"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
   }
 ]

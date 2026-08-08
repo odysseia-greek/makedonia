@@ -12,6 +12,22 @@ import "koinos/v1/search.proto";
 service HefastionService {
   rpc Health(google.protobuf.Empty) returns (koinos.v1.HealthResponse);
   rpc Search(koinos.v1.SearchQuery) returns (SearchResponse);
+  rpc DictionaryMeta(google.protobuf.Empty) returns (DictionaryMetaResponse);
+  rpc RandomExtendedWords(RandomExtendedWordsRequest) returns (RandomExtendedWordsResponse);
+}
+
+message DictionaryMetaResponse {
+  int32 total_records = 1;
+  int32 updated_records = 2;
+  int32 legacy_records = 3;
+}
+
+message RandomExtendedWordsRequest {
+  int32 amount = 1;
+}
+
+message RandomExtendedWordsResponse {
+  repeated string greek = 1;
 }
 
 message SearchResponse {

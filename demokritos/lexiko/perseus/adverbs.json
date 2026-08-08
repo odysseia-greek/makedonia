@@ -222,5 +222,1862 @@
       }
     ],
     "modernConnections": []
+  },
+  {
+    "greek": "νῦν",
+    "english": "now; at present",
+    "dutch": "nu; momenteel",
+    "linkedWord": "νυνί",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "now; at present"
+          },
+          {
+            "language": "nl",
+            "definition": "nu; momenteel"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "at the present time or at this point in an argument"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "νυνί",
+    "english": "right now; just now",
+    "dutch": "juist nu; nu meteen",
+    "linkedWord": "νῦν",
+    "partOfSpeech": "emphatic adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "right now; just now"
+          },
+          {
+            "language": "nl",
+            "definition": "juist nu; nu meteen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "emphatic form of νῦν with deictic -ί"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἥδη",
+    "english": "already; by now",
+    "dutch": "al; inmiddels",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "already; by now"
+          },
+          {
+            "language": "nl",
+            "definition": "al; inmiddels"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "marks that something has happened by the present or relevant time"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐγγύς",
+    "english": "near",
+    "dutch": "dichtbij",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "near"
+          },
+          {
+            "language": "nl",
+            "definition": "dichtbij"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "εἶτα",
+    "english": "then, next",
+    "dutch": "dan; vervolgens",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "then, next"
+          },
+          {
+            "language": "nl",
+            "definition": "dan; vervolgens"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐκεῖ",
+    "english": "there",
+    "dutch": "daar",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "there"
+          },
+          {
+            "language": "nl",
+            "definition": "daar"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐκεῖθεν",
+    "english": "from there",
+    "dutch": "vandaar",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "from there"
+          },
+          {
+            "language": "nl",
+            "definition": "vandaar"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐκτός",
+    "english": "outside",
+    "dutch": "buiten",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "outside"
+          },
+          {
+            "language": "nl",
+            "definition": "buiten"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἔμπροσθεν",
+    "english": "in front",
+    "dutch": "ervoor; vroeger",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "in front"
+          },
+          {
+            "language": "nl",
+            "definition": "ervoor; vroeger"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἔνθα",
+    "english": "there",
+    "dutch": "daar; waar",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "there"
+          },
+          {
+            "language": "nl",
+            "definition": "daar; waar"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐνθάδε",
+    "english": "from there",
+    "dutch": "hierheen; hier",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "from there"
+          },
+          {
+            "language": "nl",
+            "definition": "hierheen; hier"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐνίοτε",
+    "english": "sometimes",
+    "dutch": "soms",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sometimes"
+          },
+          {
+            "language": "nl",
+            "definition": "soms"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐνταῦθα",
+    "english": "here, there",
+    "dutch": "hier; daar",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "here, there"
+          },
+          {
+            "language": "nl",
+            "definition": "hier; daar"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐντεῦθεν",
+    "english": "from here, from there",
+    "dutch": "van hier; vandaar",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "from here, from there"
+          },
+          {
+            "language": "nl",
+            "definition": "van hier; vandaar"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐντός",
+    "english": "inside",
+    "dutch": "binnen",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "inside"
+          },
+          {
+            "language": "nl",
+            "definition": "binnen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἐξαίφνης",
+    "english": "suddenly",
+    "dutch": "plotseling",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "suddenly"
+          },
+          {
+            "language": "nl",
+            "definition": "plotseling"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἔξω",
+    "english": "outside",
+    "dutch": "buiten",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "outside"
+          },
+          {
+            "language": "nl",
+            "definition": "buiten"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἔπειτα",
+    "english": "then, next",
+    "dutch": "vervolgens; daarna",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "then, next"
+          },
+          {
+            "language": "nl",
+            "definition": "vervolgens; daarna"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "ἔτι",
+    "english": "still",
+    "dutch": "nog; bovendien",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "still"
+          },
+          {
+            "language": "nl",
+            "definition": "nog; bovendien"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "εὖ",
+    "english": "well",
+    "dutch": "goed; wel",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "well"
+          },
+          {
+            "language": "nl",
+            "definition": "goed; wel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
+  },
+  {
+    "greek": "πάλιν",
+    "english": "back",
+    "dutch": "back",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "back"
+          },
+          {
+            "language": "nl",
+            "definition": "back"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "παντάπασι",
+    "english": "altogether",
+    "dutch": "altogether",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "altogether"
+          },
+          {
+            "language": "nl",
+            "definition": "altogether"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πάντῃ",
+    "english": "entirely",
+    "dutch": "entirely",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "entirely"
+          },
+          {
+            "language": "nl",
+            "definition": "entirely"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πάνυ",
+    "english": "altogether",
+    "dutch": "altogether",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "altogether"
+          },
+          {
+            "language": "nl",
+            "definition": "altogether"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πάρεστι",
+    "english": "it is possible (+ dat .)",
+    "dutch": "it is possible (+ dat .)",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "it is possible (+ dat .)"
+          },
+          {
+            "language": "nl",
+            "definition": "it is possible (+ dat .)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "παραχρῆμα",
+    "english": "immediately",
+    "dutch": "immediately",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "immediately"
+          },
+          {
+            "language": "nl",
+            "definition": "immediately"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πέλας",
+    "english": "near",
+    "dutch": "dichtbij",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "near"
+          },
+          {
+            "language": "nl",
+            "definition": "dichtbij"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πλέως",
+    "english": "full of",
+    "dutch": "full of",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "full of"
+          },
+          {
+            "language": "nl",
+            "definition": "full of"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πλήν",
+    "english": "except (+ gen .)",
+    "dutch": "except (+ gen .)",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "except (+ gen .)"
+          },
+          {
+            "language": "nl",
+            "definition": "except (+ gen .)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πολλάκις",
+    "english": "often",
+    "dutch": "often",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "often"
+          },
+          {
+            "language": "nl",
+            "definition": "often"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πόρρω",
+    "english": "far",
+    "dutch": "far",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "far"
+          },
+          {
+            "language": "nl",
+            "definition": "far"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ποτέ",
+    "english": "ever",
+    "dutch": "ever",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ever"
+          },
+          {
+            "language": "nl",
+            "definition": "ever"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πού",
+    "english": "somewhere",
+    "dutch": "somewhere",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "somewhere"
+          },
+          {
+            "language": "nl",
+            "definition": "somewhere"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πρόσθεν",
+    "english": "before",
+    "dutch": "before",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "before"
+          },
+          {
+            "language": "nl",
+            "definition": "before"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πώποτε",
+    "english": "ever yet",
+    "dutch": "ever yet",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ever yet"
+          },
+          {
+            "language": "nl",
+            "definition": "ever yet"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πως",
+    "english": "in any way",
+    "dutch": "in any way",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "in any way"
+          },
+          {
+            "language": "nl",
+            "definition": "in any way"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πῶς",
+    "english": "how?",
+    "dutch": "how?",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "how?"
+          },
+          {
+            "language": "nl",
+            "definition": "how?"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "πάντα",
+    "english": "always",
+    "dutch": "always",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "always"
+          },
+          {
+            "language": "nl",
+            "definition": "always"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ὅθεν",
+    "english": "from where",
+    "dutch": "from where",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "from where"
+          },
+          {
+            "language": "nl",
+            "definition": "from where"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "οἶδα",
+    "english": "know",
+    "dutch": "weten",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "know"
+          },
+          {
+            "language": "nl",
+            "definition": "weten"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ὀκτώ",
+    "english": "eight",
+    "dutch": "acht",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "eight"
+          },
+          {
+            "language": "nl",
+            "definition": "acht"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ὅμως",
+    "english": "nevertheless",
+    "dutch": "nevertheless",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "nevertheless"
+          },
+          {
+            "language": "nl",
+            "definition": "nevertheless"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ὁπότε",
+    "english": "when",
+    "dutch": "when",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "when"
+          },
+          {
+            "language": "nl",
+            "definition": "when"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ὅπου",
+    "english": "wherever",
+    "dutch": "wherever",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wherever"
+          },
+          {
+            "language": "nl",
+            "definition": "wherever"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ὅπως",
+    "english": "how, as, so that",
+    "dutch": "how, as, so that",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "how, as, so that"
+          },
+          {
+            "language": "nl",
+            "definition": "how, as, so that"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "οὐκέτι",
+    "english": "no longer",
+    "dutch": "niet langer",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "no longer"
+          },
+          {
+            "language": "nl",
+            "definition": "niet langer"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "οὔπω",
+    "english": "not yet",
+    "dutch": "nog niet",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "not yet"
+          },
+          {
+            "language": "nl",
+            "definition": "nog niet"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "οὗ",
+    "english": "where",
+    "dutch": "where",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "where"
+          },
+          {
+            "language": "nl",
+            "definition": "where"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "οὕτως",
+    "english": "in this way",
+    "dutch": "op deze manier",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "in this way"
+          },
+          {
+            "language": "nl",
+            "definition": "op deze manier"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "δεῦρο",
+    "english": "(to) here",
+    "dutch": "(to) here",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "(to) here"
+          },
+          {
+            "language": "nl",
+            "definition": "(to) here"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "δήπου",
+    "english": "perhaps, maybe",
+    "dutch": "perhaps, maybe",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "perhaps, maybe"
+          },
+          {
+            "language": "nl",
+            "definition": "perhaps, maybe"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "διό",
+    "english": "because of this",
+    "dutch": "beoorzaak of this",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "because of this"
+          },
+          {
+            "language": "nl",
+            "definition": "beoorzaak of this"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "διπλοῦς",
+    "english": "double",
+    "dutch": "dubbel",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "double"
+          },
+          {
+            "language": "nl",
+            "definition": "dubbel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "δίχα",
+    "english": "apart",
+    "dutch": "apart",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "apart"
+          },
+          {
+            "language": "nl",
+            "definition": "apart"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "δοκεῖ",
+    "english": "it seems",
+    "dutch": "it schijnens",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "it seems"
+          },
+          {
+            "language": "nl",
+            "definition": "it schijnens"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἄγαν",
+    "english": "too much",
+    "dutch": "too much",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "too much"
+          },
+          {
+            "language": "nl",
+            "definition": "too much"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἀεί",
+    "english": "always",
+    "dutch": "always",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "always"
+          },
+          {
+            "language": "nl",
+            "definition": "always"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἀκριβής",
+    "english": "exact",
+    "dutch": "nauwkeurig",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "exact"
+          },
+          {
+            "language": "nl",
+            "definition": "nauwkeurig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἀληθής",
+    "english": "true",
+    "dutch": "waar",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "true"
+          },
+          {
+            "language": "nl",
+            "definition": "waar"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἄλλως",
+    "english": "otherwise",
+    "dutch": "anderwise",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "otherwise"
+          },
+          {
+            "language": "nl",
+            "definition": "anderwise"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἀλώπηξ",
+    "english": "fox",
+    "dutch": "fox",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fox"
+          },
+          {
+            "language": "nl",
+            "definition": "fox"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἅμα",
+    "english": "at the same time",
+    "dutch": "tegelijkertijd",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "at the same time"
+          },
+          {
+            "language": "nl",
+            "definition": "tegelijkertijd"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἄνω",
+    "english": "up",
+    "dutch": "up",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "up"
+          },
+          {
+            "language": "nl",
+            "definition": "up"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἅπαξ",
+    "english": "once",
+    "dutch": "once",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "once"
+          },
+          {
+            "language": "nl",
+            "definition": "once"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἄρτι",
+    "english": "just now",
+    "dutch": "rechtvaardig now",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "just now"
+          },
+          {
+            "language": "nl",
+            "definition": "rechtvaardig now"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἀσφαλής",
+    "english": "safe",
+    "dutch": "veilig",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "safe"
+          },
+          {
+            "language": "nl",
+            "definition": "veilig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "αὖ",
+    "english": "again",
+    "dutch": "again",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "again"
+          },
+          {
+            "language": "nl",
+            "definition": "again"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "αὖθις"
+    ]
+  },
+  {
+    "greek": "αὖτε",
+    "english": "again",
+    "dutch": "again",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "again"
+          },
+          {
+            "language": "nl",
+            "definition": "again"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "αὐτίκα",
+    "english": "immediately",
+    "dutch": "immediately",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "immediately"
+          },
+          {
+            "language": "nl",
+            "definition": "immediately"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "αὐτόθι",
+    "english": "on the spot",
+    "dutch": "on the spot",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "on the spot"
+          },
+          {
+            "language": "nl",
+            "definition": "on the spot"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "ἄφνω",
+    "english": "suddenly",
+    "dutch": "suddenly",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "suddenly"
+          },
+          {
+            "language": "nl",
+            "definition": "suddenly"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μάλα",
+    "english": "very, very much",
+    "dutch": "very, zeer much",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "very, very much"
+          },
+          {
+            "language": "nl",
+            "definition": "very, zeer much"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μάλιστα",
+    "english": "most, especially",
+    "dutch": "most, especially",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "most, especially"
+          },
+          {
+            "language": "nl",
+            "definition": "most, especially"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μᾶλλον",
+    "english": "more, rather",
+    "dutch": "more, rather",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "more, rather"
+          },
+          {
+            "language": "nl",
+            "definition": "more, rather"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μέγας",
+    "english": "big, great",
+    "dutch": "groot",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "big, great"
+          },
+          {
+            "language": "nl",
+            "definition": "groot"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μέλας",
+    "english": "black",
+    "dutch": "zwart",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "black"
+          },
+          {
+            "language": "nl",
+            "definition": "zwart"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
+  },
+  {
+    "greek": "μεταξύ",
+    "english": "between",
+    "dutch": "between",
+    "linkedWord": "",
+    "partOfSpeech": "adverb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "between"
+          },
+          {
+            "language": "nl",
+            "definition": "between"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": []
   }
 ]

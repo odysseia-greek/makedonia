@@ -22,6 +22,8 @@ import (
 type ExactService interface {
 	WaitForHealthyState() bool
 	Search(ctx context.Context, request *koinos.SearchQuery) (*v1.SearchResponse, error)
+	DictionaryMeta(ctx context.Context, request *emptypb.Empty) (*v1.DictionaryMetaResponse, error)
+	RandomExtendedWords(ctx context.Context, request *v1.RandomExtendedWordsRequest) (*v1.RandomExtendedWordsResponse, error)
 }
 
 const (
@@ -84,4 +86,12 @@ func (e *ExactClient) Health(ctx context.Context, request *emptypb.Empty) (*koin
 
 func (e *ExactClient) Search(ctx context.Context, request *koinos.SearchQuery) (*v1.SearchResponse, error) {
 	return e.exact.Search(ctx, request)
+}
+
+func (e *ExactClient) DictionaryMeta(ctx context.Context, request *emptypb.Empty) (*v1.DictionaryMetaResponse, error) {
+	return e.exact.DictionaryMeta(ctx, request)
+}
+
+func (e *ExactClient) RandomExtendedWords(ctx context.Context, request *v1.RandomExtendedWordsRequest) (*v1.RandomExtendedWordsResponse, error) {
+	return e.exact.RandomExtendedWords(ctx, request)
 }

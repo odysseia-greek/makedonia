@@ -30,5 +30,37 @@
       }
     ],
     "modernConnections": []
+  },
+  {
+    "greek": "ἰδού",
+    "english": "look!; behold!",
+    "dutch": "kijk!; zie!",
+    "linkedWord": "ὁράω",
+    "partOfSpeech": "interjection",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "look!; behold!"
+          },
+          {
+            "language": "nl",
+            "definition": "kijk!; zie!"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "attention-directing form historically connected with the aorist imperative of ὁράω"
+          }
+        ]
+      }
+    ],
+    "modernConnections": []
   }
 ]

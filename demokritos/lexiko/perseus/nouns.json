@@ -5293,5 +5293,7226 @@
       "declension": "second",
       "genitive": "-οῦ"
     }
+  },
+  {
+    "greek": "ξένος",
+    "english": "foreigner; stranger; guest-friend",
+    "dutch": "vreemdeling; buitenlander; gastvriend",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "foreigner; stranger; guest-friend"
+          },
+          {
+            "language": "nl",
+            "definition": "vreemdeling; buitenlander; gastvriend"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a foreigner or stranger, but also a guest or host joined by reciprocal hospitality"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "xenophobia",
+        "note": "from ξένος “foreigner” + φόβος “fear”"
+      },
+      {
+        "term": "xenon",
+        "note": "the element was named from ξένος because it was a “stranger” in the gas mixture"
+      }
+    ],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "second",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "ξύλον",
+    "english": "wood; timber",
+    "dutch": "hout; timmerhout",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wood; timber"
+          },
+          {
+            "language": "nl",
+            "definition": "hout; timmerhout"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wood, a piece of timber, club, wooden object, or instrument of punishment"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "xylophone",
+        "note": "from ξύλον “wood” + φωνή “sound”"
+      }
+    ],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "second",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "ναυμαχία",
+    "english": "sea battle; naval battle",
+    "dutch": "zeeslag",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sea battle; naval battle"
+          },
+          {
+            "language": "nl",
+            "definition": "zeeslag"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a battle fought by ships at sea"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "naumachia",
+        "note": "a naval spectacle or representation of a sea battle"
+      }
+    ],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ας"
+    }
+  },
+  {
+    "greek": "ναῦς",
+    "english": "ship",
+    "dutch": "schip",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ship"
+          },
+          {
+            "language": "nl",
+            "definition": "schip"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a ship or vessel, especially a warship"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "nautical",
+        "note": "from the Greek word-family ναυ-/ναῦς through Latin"
+      }
+    ],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "third irregular",
+      "genitive": "νεώς"
+    }
+  },
+  {
+    "greek": "νεανίας",
+    "english": "young man; youth",
+    "dutch": "jonge man; jongeling",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "young man; youth"
+          },
+          {
+            "language": "nl",
+            "definition": "jonge man; jongeling"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a young man, usually one in the prime of youth"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "first masculine",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "νεκρός",
+    "english": "corpse; dead person",
+    "dutch": "lijk; dode",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "corpse; dead person"
+          },
+          {
+            "language": "nl",
+            "definition": "lijk; dode"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a dead body or dead person; also used adjectivally for “dead”"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "necropolis",
+        "note": "from νεκρός “dead” + πόλις “city”"
+      }
+    ],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "second",
+      "genitive": "-οῦ"
+    }
+  },
+  {
+    "greek": "νεώς",
+    "english": "temple",
+    "dutch": "tempel",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "temple"
+          },
+          {
+            "language": "nl",
+            "definition": "tempel"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "an Attic contracted form of ναός, a temple or shrine"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "Attic second",
+      "genitive": "νεώ"
+    }
+  },
+  {
+    "greek": "νῆσος",
+    "english": "island",
+    "dutch": "eiland",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "island"
+          },
+          {
+            "language": "nl",
+            "definition": "eiland"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "an island; occasionally a peninsula or isolated district"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "Polynesia",
+        "note": "from πολύς “many” + νῆσος “island”"
+      }
+    ],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "second",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "νίκη",
+    "english": "victory",
+    "dutch": "overwinning",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "victory"
+          },
+          {
+            "language": "nl",
+            "definition": "overwinning"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "victory in battle, competition, or legal dispute; also the goddess Nike"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "Nike",
+        "note": "the name comes directly from νίκη “victory”"
+      }
+    ],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ης"
+    }
+  },
+  {
+    "greek": "νόμος",
+    "english": "custom; law",
+    "dutch": "gewoonte; wet",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "custom; law"
+          },
+          {
+            "language": "nl",
+            "definition": "gewoonte; wet"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "custom, convention, law, ordinance, or established practice"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "economy",
+        "note": "from οἰκονομία, household management, ultimately using νόμος/νέμω word-family"
+      },
+      {
+        "term": "astronomy",
+        "note": "uses -νομία in the sense of ordering or law"
+      }
+    ],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "second",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "νοῦς",
+    "english": "mind; understanding",
+    "dutch": "geest; verstand",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "mind; understanding"
+          },
+          {
+            "language": "nl",
+            "definition": "geest; verstand"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "contracted from νόος: mind, perception, intelligence, intention, or thought"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "noetic",
+        "note": "relating to intellect or thought, from νοῦς"
+      }
+    ],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "contracted second",
+      "genitive": "νοῦ"
+    }
+  },
+  {
+    "greek": "νόσος",
+    "english": "disease; sickness",
+    "dutch": "ziekte; kwaal",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "disease; sickness"
+          },
+          {
+            "language": "nl",
+            "definition": "ziekte; kwaal"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "illness, plague, distress, or a destructive condition"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "second",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "νύμφη",
+    "english": "bride; young woman; nymph",
+    "dutch": "bruid; jonge vrouw; nimf",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "bride; young woman; nymph"
+          },
+          {
+            "language": "nl",
+            "definition": "bruid; jonge vrouw; nimf"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a bride or marriageable young woman; also a minor female nature divinity"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "nymph",
+        "note": "direct borrowing from νύμφη"
+      }
+    ],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ης"
+    }
+  },
+  {
+    "greek": "νύξ",
+    "english": "night",
+    "dutch": "nacht",
+    "linkedWord": "νυκτός",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "night"
+          },
+          {
+            "language": "nl",
+            "definition": "nacht"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "night, night-time, or darkness"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "equinox",
+        "note": "Latin formation using nox, a cognate of Greek νύξ"
+      },
+      {
+        "term": "nyctophobia",
+        "note": "scientific formation using the stem νυκτ- “night”"
+      }
+    ],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "third",
+      "genitive": "νυκτός"
+    }
+  },
+  {
+    "greek": "νυκτός",
+    "english": "of night",
+    "dutch": "van de nacht",
+    "linkedWord": "νύξ",
+    "partOfSpeech": "noun form",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "of night"
+          },
+          {
+            "language": "nl",
+            "definition": "van de nacht"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "inflected form of νύξ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "form": {
+      "lemma": "νύξ",
+      "analysis": "gen sing - noun - fem"
+    }
+  },
+  {
+    "greek": "ἰατρός",
+    "english": "doctor; physician",
+    "dutch": "arts; geneesheer",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "doctor; physician"
+          },
+          {
+            "language": "nl",
+            "definition": "arts; geneesheer"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a healer or physician"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "iatrogenic",
+        "note": "caused by medical treatment, from ἰατρός"
+      }
+    ],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "second",
+      "genitive": "-οῦ"
+    }
+  },
+  {
+    "greek": "ἰδιώτης",
+    "english": "private citizen; individual",
+    "dutch": "particulier; privépersoon",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "private citizen; individual"
+          },
+          {
+            "language": "nl",
+            "definition": "particulier; privépersoon"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a person acting privately rather than in public office; later an unskilled layperson"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "idiot",
+        "note": "the later negative meaning developed from ἰδιώτης “private person, layman”"
+      }
+    ],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "first masculine",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "ἱερεύς",
+    "english": "priest",
+    "dutch": "priester",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "priest"
+          },
+          {
+            "language": "nl",
+            "definition": "priester"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a priest or sacrificer responsible for sacred rites"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "hierarchy",
+        "note": "from ἱερός “sacred” + ἀρχή “rule”"
+      }
+    ],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "third",
+      "genitive": "ἱερέως"
+    }
+  },
+  {
+    "greek": "ἱερόν",
+    "english": "sanctuary; temple",
+    "dutch": "heiligdom; tempel",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sanctuary; temple"
+          },
+          {
+            "language": "nl",
+            "definition": "heiligdom; tempel"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a sacred place, sanctuary, temple, or sacred object"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "second",
+      "genitive": "-οῦ"
+    }
+  },
+  {
+    "greek": "ἱππεύς",
+    "english": "horseman; cavalryman",
+    "dutch": "ruiter; cavalerist",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "horseman; cavalryman"
+          },
+          {
+            "language": "nl",
+            "definition": "ruiter; cavalerist"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a rider, horseman, or member of the cavalry"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "third",
+      "genitive": "ἱππέως"
+    }
+  },
+  {
+    "greek": "ἵππος",
+    "english": "horse",
+    "dutch": "paard",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "horse"
+          },
+          {
+            "language": "nl",
+            "definition": "paard"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a horse; sometimes cavalry collectively"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "hippopotamus",
+        "note": "from ἵππος “horse” + ποταμός “river”"
+      },
+      {
+        "term": "hippodrome",
+        "note": "a course for horse racing"
+      }
+    ],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "second",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "ἰσονομία",
+    "english": "equality before the law",
+    "dutch": "gelijkheid voor de wet",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "equality before the law"
+          },
+          {
+            "language": "nl",
+            "definition": "gelijkheid voor de wet"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "equal distribution or equal political and legal rights"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "isonomy",
+        "note": "equal application of law, directly from ἰσονομία"
+      }
+    ],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ας"
+    }
+  },
+  {
+    "greek": "ἱστορία",
+    "english": "inquiry; investigation; account",
+    "dutch": "onderzoek; navraag; verslag",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "inquiry; investigation; account"
+          },
+          {
+            "language": "nl",
+            "definition": "onderzoek; navraag; verslag"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "learning acquired by inquiry; an investigation, account, or narrative"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "history",
+        "note": "ultimately from ἱστορία through Latin"
+      }
+    ],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ας"
+    }
+  },
+  {
+    "greek": "ἰσχύς",
+    "english": "strength; power",
+    "dutch": "kracht; macht",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "strength; power"
+          },
+          {
+            "language": "nl",
+            "definition": "kracht; macht"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "physical strength, force, military power, or validity"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "third",
+      "genitive": "ἰσχύος"
+    }
+  },
+  {
+    "greek": "θάλασσα",
+    "english": "sea",
+    "dutch": "zee",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sea"
+          },
+          {
+            "language": "nl",
+            "definition": "zee"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the sea or a large body of salt water"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ης"
+    }
+  },
+  {
+    "greek": "θάνατος",
+    "english": "death",
+    "dutch": "dood",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "death"
+          },
+          {
+            "language": "nl",
+            "definition": "dood"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "death, a manner of death, or a death sentence"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "second",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "θεά",
+    "english": "goddess",
+    "dutch": "godin",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "goddess"
+          },
+          {
+            "language": "nl",
+            "definition": "godin"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a female deity"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ᾶς"
+    }
+  },
+  {
+    "greek": "θέρμος",
+    "english": "lupin (plant)",
+    "dutch": "lupine (plant)",
+    "linkedWord": "θέρμη",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "lupin (plant)"
+          },
+          {
+            "language": "nl",
+            "definition": "lupine (plant)"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the source gloss “heat” appears to confuse θέρμος with θέρμη “heat” or θερμός “hot”"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "second",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "θέρμη",
+    "english": "heat; warmth",
+    "dutch": "warmte; hitte",
+    "linkedWord": "θέρμος",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "heat; warmth"
+          },
+          {
+            "language": "nl",
+            "definition": "warmte; hitte"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the ordinary noun for heat or warmth"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ης"
+    }
+  },
+  {
+    "greek": "θρόνος",
+    "english": "seat; throne",
+    "dutch": "zetel; troon",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "seat; throne"
+          },
+          {
+            "language": "nl",
+            "definition": "zetel; troon"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a raised seat, chair of state, or throne"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "second",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "θυγάτηρ",
+    "english": "daughter",
+    "dutch": "dochter",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "daughter"
+          },
+          {
+            "language": "nl",
+            "definition": "dochter"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a female child or descendant"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "third",
+      "genitive": "θυγατρός"
+    }
+  },
+  {
+    "greek": "θυμός",
+    "english": "spirit; heart; courage",
+    "dutch": "geest; gemoed; moed",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "spirit; heart; courage"
+          },
+          {
+            "language": "nl",
+            "definition": "geest; gemoed; moed"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "life-spirit, emotion, desire, anger, courage, or the heart as seat of feeling"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "second",
+      "genitive": "-οῦ"
+    }
+  },
+  {
+    "greek": "θύρα",
+    "english": "door; gate",
+    "dutch": "deur; poort",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "door; gate"
+          },
+          {
+            "language": "nl",
+            "definition": "deur; poort"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a door, gate, entrance, or doorway"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ας"
+    }
+  },
+  {
+    "greek": "θυσία",
+    "english": "sacrifice; offering",
+    "dutch": "offer; offerande",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sacrifice; offering"
+          },
+          {
+            "language": "nl",
+            "definition": "offer; offerande"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the act or victim of sacrifice"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ας"
+    }
+  },
+  {
+    "greek": "θώραξ",
+    "english": "breastplate; chest",
+    "dutch": "borstharnas; borstkas",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "breastplate; chest"
+          },
+          {
+            "language": "nl",
+            "definition": "borstharnas; borstkas"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the chest or a protective breastplate"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "third",
+      "genitive": "θώρακος"
+    }
+  },
+  {
+    "greek": "ἡγεμών",
+    "english": "leader; guide",
+    "dutch": "leider; gids",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "leader; guide"
+          },
+          {
+            "language": "nl",
+            "definition": "leider; gids"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a guide, commander, ruler, or provincial governor"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "third",
+      "genitive": "ἡγεμόνος"
+    }
+  },
+  {
+    "greek": "ἡδονή",
+    "english": "pleasure; enjoyment",
+    "dutch": "plezier; genot",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "pleasure; enjoyment"
+          },
+          {
+            "language": "nl",
+            "definition": "plezier; genot"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sensory or mental pleasure, delight, or enjoyment"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ῆς"
+    }
+  },
+  {
+    "greek": "ἡλικία",
+    "english": "age; stage of life",
+    "dutch": "leeftijd; levensfase",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "age; stage of life"
+          },
+          {
+            "language": "nl",
+            "definition": "leeftijd; levensfase"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "age, time of life, maturity, or a group of the same age"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ας"
+    }
+  },
+  {
+    "greek": "ἥλιος",
+    "english": "sun",
+    "dutch": "zon",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sun"
+          },
+          {
+            "language": "nl",
+            "definition": "zon"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the sun or the sun-god Helios"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "second",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "ἡμέρα",
+    "english": "day",
+    "dutch": "dag",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "day"
+          },
+          {
+            "language": "nl",
+            "definition": "dag"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "daytime or a period of twenty-four hours"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ας"
+    }
+  },
+  {
+    "greek": "ἤπειρος",
+    "english": "mainland; land",
+    "dutch": "vasteland; land",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "mainland; land"
+          },
+          {
+            "language": "nl",
+            "definition": "vasteland; land"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "dry land or mainland as opposed to sea or islands"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "second",
+      "genitive": "-ου"
+    }
+  },
+  {
+    "greek": "ἥρως",
+    "english": "hero",
+    "dutch": "held",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hero"
+          },
+          {
+            "language": "nl",
+            "definition": "held"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a hero, warrior, or divinized ancestral figure"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "third",
+      "genitive": "ἥρωος"
+    }
+  },
+  {
+    "greek": "ἡσυχία",
+    "english": "quiet; rest",
+    "dutch": "rust; stilte",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "quiet; rest"
+          },
+          {
+            "language": "nl",
+            "definition": "rust; stilte"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "stillness, peace, inactivity, or freedom from disturbance"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "first",
+      "genitive": "-ας"
+    }
+  },
+  {
+    "greek": "ἔαρ",
+    "english": "spring",
+    "dutch": "lente",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "spring"
+          },
+          {
+            "language": "nl",
+            "definition": "lente"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἔαρ, ἔαρος, τό"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἔθνος",
+    "english": "nation",
+    "dutch": "volk; natie",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "nation"
+          },
+          {
+            "language": "nl",
+            "definition": "volk; natie"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἔθνος –ους, τό"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἔθος",
+    "english": "custom, character",
+    "dutch": "gewoonte; karakter",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "custom, character"
+          },
+          {
+            "language": "nl",
+            "definition": "gewoonte; karakter"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἔθος, -ους, τό"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "εἶδος",
+    "english": "form",
+    "dutch": "vorm; gestalte",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "form"
+          },
+          {
+            "language": "nl",
+            "definition": "vorm; gestalte"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: εἶδος -ους, τό"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "εἰκών",
+    "english": "image",
+    "dutch": "beeld; afbeelding",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "image"
+          },
+          {
+            "language": "nl",
+            "definition": "beeld; afbeelding"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: εἰκών -όνος, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "εἰρήνη",
+    "english": "peace",
+    "dutch": "vrede",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "peace"
+          },
+          {
+            "language": "nl",
+            "definition": "vrede"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: εἰρήνη -ης, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἐκκλησία",
+    "english": "assembly",
+    "dutch": "volksvergadering",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "assembly"
+          },
+          {
+            "language": "nl",
+            "definition": "volksvergadering"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐκκλησία –ας, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἔλεγος",
+    "english": "a lament",
+    "dutch": "klaagzang",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a lament"
+          },
+          {
+            "language": "nl",
+            "definition": "klaagzang"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἔλεγος –ου, ὁ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἐλευθερία",
+    "english": "freedom",
+    "dutch": "vrijheid",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "freedom"
+          },
+          {
+            "language": "nl",
+            "definition": "vrijheid"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐλευθερία –ας, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἐλπίς",
+    "english": "hope",
+    "dutch": "hoop",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hope"
+          },
+          {
+            "language": "nl",
+            "definition": "hoop"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐλπίς -ίδος, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἐνιαυτός",
+    "english": "year",
+    "dutch": "jaar",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "year"
+          },
+          {
+            "language": "nl",
+            "definition": "jaar"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐνιαυτός –οῦ, ὁ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἐξουσία",
+    "english": "authority",
+    "dutch": "macht; bevoegdheid",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "authority"
+          },
+          {
+            "language": "nl",
+            "definition": "macht; bevoegdheid"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐξουσία –ας, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἐπιμέλεια",
+    "english": "care, attention",
+    "dutch": "zorg; aandacht",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "care, attention"
+          },
+          {
+            "language": "nl",
+            "definition": "zorg; aandacht"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐπιμέλεια –ας, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἐπιστήμη",
+    "english": "knowledge",
+    "dutch": "kennis; wetenschap",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "knowledge"
+          },
+          {
+            "language": "nl",
+            "definition": "kennis; wetenschap"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐπιστήμη -ης, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἐπιστολή",
+    "english": "message, letter",
+    "dutch": "brief; boodschap",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "message, letter"
+          },
+          {
+            "language": "nl",
+            "definition": "brief; boodschap"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐπιστολή -ῆς, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἔπος",
+    "english": "word",
+    "dutch": "woord; versregel",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "word"
+          },
+          {
+            "language": "nl",
+            "definition": "woord; versregel"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἔπος –ους, τό"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἔργον",
+    "english": "work",
+    "dutch": "werk; daad",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "work"
+          },
+          {
+            "language": "nl",
+            "definition": "werk; daad"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἔργον –ου, τό"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἔρις",
+    "english": "strife",
+    "dutch": "strijd; twist",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "strife"
+          },
+          {
+            "language": "nl",
+            "definition": "strijd; twist"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἔρις, -ιδος, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἔρως",
+    "english": "love",
+    "dutch": "liefde; verlangen",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "love"
+          },
+          {
+            "language": "nl",
+            "definition": "liefde; verlangen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἔρως -ωτος, ὁ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἐσθής",
+    "english": "clothing",
+    "dutch": "kleding",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "clothing"
+          },
+          {
+            "language": "nl",
+            "definition": "kleding"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἐσθής -ῆτος, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἑσπέρα",
+    "english": "evening",
+    "dutch": "avond",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "evening"
+          },
+          {
+            "language": "nl",
+            "definition": "avond"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἑσπέρα –ας, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἑταῖρος",
+    "english": "companion",
+    "dutch": "metgezel",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "companion"
+          },
+          {
+            "language": "nl",
+            "definition": "metgezel"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἑταῖρος -ου, ὁ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἔτης",
+    "english": "kin, cousin",
+    "dutch": "verwant; stamgenoot",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "kin, cousin"
+          },
+          {
+            "language": "nl",
+            "definition": "verwant; stamgenoot"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἔτης -ου, ὁ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "ἔτος",
+    "english": "year",
+    "dutch": "jaar",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "year"
+          },
+          {
+            "language": "nl",
+            "definition": "jaar"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: ἔτος -ους, τό"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "εὔνοια",
+    "english": "good-will",
+    "dutch": "welwillendheid",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "good-will"
+          },
+          {
+            "language": "nl",
+            "definition": "welwillendheid"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citation form: εὔνοια –ας, ἡ"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": ""
+    }
+  },
+  {
+    "greek": "πάθος",
+    "english": "suffering",
+    "dutch": "lijden",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "suffering"
+          },
+          {
+            "language": "nl",
+            "definition": "lijden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πάθος –ους, τό"
+    }
+  },
+  {
+    "greek": "παῖς",
+    "english": "child",
+    "dutch": "kind",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "child"
+          },
+          {
+            "language": "nl",
+            "definition": "kind"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "παῖς, παιδός, ὁ, ἡ"
+    }
+  },
+  {
+    "greek": "παρασκευή",
+    "english": "preparation",
+    "dutch": "preparation",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "preparation"
+          },
+          {
+            "language": "nl",
+            "definition": "preparation"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "παρασκευή -ῆς, ἡ"
+    }
+  },
+  {
+    "greek": "παρθένος",
+    "english": "girl",
+    "dutch": "meisje",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "girl"
+          },
+          {
+            "language": "nl",
+            "definition": "meisje"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "παρθένος –ου, ἡ"
+    }
+  },
+  {
+    "greek": "πατήρ",
+    "english": "father",
+    "dutch": "vader",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "father"
+          },
+          {
+            "language": "nl",
+            "definition": "vader"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πατήρ, πατρός, ὁ"
+    }
+  },
+  {
+    "greek": "πατρίς",
+    "english": "fatherland",
+    "dutch": "fatherland",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fatherland"
+          },
+          {
+            "language": "nl",
+            "definition": "fatherland"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πατρίς, -ίδος, ἡ"
+    }
+  },
+  {
+    "greek": "πεδίον",
+    "english": "plain",
+    "dutch": "vlakte",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "plain"
+          },
+          {
+            "language": "nl",
+            "definition": "vlakte"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πεδίον –ου, τό"
+    }
+  },
+  {
+    "greek": "πέτρα",
+    "english": "rock",
+    "dutch": "rots",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "rock"
+          },
+          {
+            "language": "nl",
+            "definition": "rots"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πέτρα –ας, ἡ"
+    }
+  },
+  {
+    "greek": "πίστις",
+    "english": "trust",
+    "dutch": "vertrouwen",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "trust"
+          },
+          {
+            "language": "nl",
+            "definition": "vertrouwen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πίστις, -εως, ἡ"
+    }
+  },
+  {
+    "greek": "πλῆθος",
+    "english": "crowd",
+    "dutch": "menigte",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "crowd"
+          },
+          {
+            "language": "nl",
+            "definition": "menigte"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πλῆθος –ους, τό"
+    }
+  },
+  {
+    "greek": "πλοῖον",
+    "english": "ship",
+    "dutch": "schip",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ship"
+          },
+          {
+            "language": "nl",
+            "definition": "schip"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πλοῖον –ου, τό"
+    }
+  },
+  {
+    "greek": "πλοῦτος",
+    "english": "wealth",
+    "dutch": "rijkdom",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wealth"
+          },
+          {
+            "language": "nl",
+            "definition": "rijkdom"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πλοῦτος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "πνεῦμα",
+    "english": "wind, breath",
+    "dutch": "wind, breath",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wind, breath"
+          },
+          {
+            "language": "nl",
+            "definition": "wind, breath"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πνεῦμα -ατος, τό"
+    }
+  },
+  {
+    "greek": "ποιητής",
+    "english": "creator, poet",
+    "dutch": "schepper, dichter",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "creator, poet"
+          },
+          {
+            "language": "nl",
+            "definition": "schepper, dichter"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ποιητής –οῦ, ὁ"
+    }
+  },
+  {
+    "greek": "πολιορκία",
+    "english": "siege",
+    "dutch": "siege",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "siege"
+          },
+          {
+            "language": "nl",
+            "definition": "siege"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πολιορκία –ας, ἡ"
+    }
+  },
+  {
+    "greek": "πόλις",
+    "english": "a city",
+    "dutch": "a city",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a city"
+          },
+          {
+            "language": "nl",
+            "definition": "a city"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πόλις, -εως, ἡ"
+    }
+  },
+  {
+    "greek": "πολιτεία",
+    "english": "constitution, citizenship, republic",
+    "dutch": "constitution, burgership, republic",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "constitution, citizenship, republic"
+          },
+          {
+            "language": "nl",
+            "definition": "constitution, burgership, republic"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πολιτεία –ας, ἡ"
+    }
+  },
+  {
+    "greek": "πολίτης",
+    "english": "citizen",
+    "dutch": "burger",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "citizen"
+          },
+          {
+            "language": "nl",
+            "definition": "burger"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πολίτης –ου, ὁ"
+    }
+  },
+  {
+    "greek": "πόνος",
+    "english": "work",
+    "dutch": "werk",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "work"
+          },
+          {
+            "language": "nl",
+            "definition": "werk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πόνος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "πορεία",
+    "english": "journey",
+    "dutch": "journey",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "journey"
+          },
+          {
+            "language": "nl",
+            "definition": "journey"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πορεία –ας, ἡ"
+    }
+  },
+  {
+    "greek": "πούς",
+    "english": "foot",
+    "dutch": "voet",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "foot"
+          },
+          {
+            "language": "nl",
+            "definition": "voet"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πούς ποδός, ὁ"
+    }
+  },
+  {
+    "greek": "πρᾶγμα",
+    "english": "thing",
+    "dutch": "ding",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "thing"
+          },
+          {
+            "language": "nl",
+            "definition": "ding"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πρᾶγμα –ατος, τό"
+    }
+  },
+  {
+    "greek": "πρᾶξις",
+    "english": "action",
+    "dutch": "handeling",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "action"
+          },
+          {
+            "language": "nl",
+            "definition": "handeling"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πρᾶξις, -εως, ἡ"
+    }
+  },
+  {
+    "greek": "πρεσβευτής",
+    "english": "old man, ambassador (rare inpl.)",
+    "dutch": "oud man, ambassadoenr (rare inpl.)",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "old man, ambassador (rare inpl.)"
+          },
+          {
+            "language": "nl",
+            "definition": "oud man, ambassadoenr (rare inpl.)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πρεσβευτής –οῦ, ὁ"
+    }
+  },
+  {
+    "greek": "πρέσβυς",
+    "english": "ambassador (esp. in pl.), oldman",
+    "dutch": "ambassadoenr (esp. in pl.), oudman",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ambassador (esp. in pl.), oldman"
+          },
+          {
+            "language": "nl",
+            "definition": "ambassadoenr (esp. in pl.), oudman"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πρέσβυς, πρέσβεως, ὁ"
+    }
+  },
+  {
+    "greek": "προαίρεσις",
+    "english": "choice, purpose",
+    "dutch": "keuze; doel",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "choice, purpose"
+          },
+          {
+            "language": "nl",
+            "definition": "keuze; doel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "προαίρεσις, -εως, ἡ"
+    }
+  },
+  {
+    "greek": "πρόγονος",
+    "english": "ancestor",
+    "dutch": "voorouder",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ancestor"
+          },
+          {
+            "language": "nl",
+            "definition": "voorouder"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πρόγονος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "προθυμία",
+    "english": "eagerness",
+    "dutch": "gretigness",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "eagerness"
+          },
+          {
+            "language": "nl",
+            "definition": "gretigness"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "προθυμία –ας, ἡ"
+    }
+  },
+  {
+    "greek": "πρόνοια",
+    "english": "foresight",
+    "dutch": "vooruitziendheid",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "foresight"
+          },
+          {
+            "language": "nl",
+            "definition": "vooruitziendheid"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πρόνοια –ας, ἡ"
+    }
+  },
+  {
+    "greek": "πρόσωπον",
+    "english": "face",
+    "dutch": "gezicht",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "face"
+          },
+          {
+            "language": "nl",
+            "definition": "gezicht"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πρόσωπον –ου, τό"
+    }
+  },
+  {
+    "greek": "πρόφασις",
+    "english": "excuse",
+    "dutch": "excuus",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "excuse"
+          },
+          {
+            "language": "nl",
+            "definition": "excuus"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πρόφασις –εως, ἡ"
+    }
+  },
+  {
+    "greek": "προφήτης",
+    "english": "prophet",
+    "dutch": "profeet",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "prophet"
+          },
+          {
+            "language": "nl",
+            "definition": "profeet"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "προφήτης –ου, ὁ"
+    }
+  },
+  {
+    "greek": "πτερόν",
+    "english": "wing",
+    "dutch": "vleugel",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wing"
+          },
+          {
+            "language": "nl",
+            "definition": "vleugel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πτερόν –οῦ, τό"
+    }
+  },
+  {
+    "greek": "πύλη",
+    "english": "gate",
+    "dutch": "poort",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gate"
+          },
+          {
+            "language": "nl",
+            "definition": "poort"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πύλη –ης, ἡ"
+    }
+  },
+  {
+    "greek": "πῦρ",
+    "english": "fire",
+    "dutch": "vuur",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fire"
+          },
+          {
+            "language": "nl",
+            "definition": "vuur"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "πῦρ, πυρός, τό"
+    }
+  },
+  {
+    "greek": "ὁδός",
+    "english": "road",
+    "dutch": "weg",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "road"
+          },
+          {
+            "language": "nl",
+            "definition": "weg"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὁδός –οῦ, ἡ"
+    }
+  },
+  {
+    "greek": "οἰκέτης",
+    "english": "servant",
+    "dutch": "stervennaar",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "servant"
+          },
+          {
+            "language": "nl",
+            "definition": "stervennaar"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "οἰκέτης –ου, ὁ"
+    }
+  },
+  {
+    "greek": "οἰκία",
+    "english": "house, household",
+    "dutch": "house, househoud",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "house, household"
+          },
+          {
+            "language": "nl",
+            "definition": "house, househoud"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "οἰκία –ας, ἡ"
+    }
+  },
+  {
+    "greek": "οἶκος",
+    "english": "house",
+    "dutch": "huis",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "house"
+          },
+          {
+            "language": "nl",
+            "definition": "huis"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "οἶκος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "ὄνομα",
+    "english": "name",
+    "dutch": "naam",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "name"
+          },
+          {
+            "language": "nl",
+            "definition": "naam"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὄνομα –ατος, τό"
+    }
+  },
+  {
+    "greek": "ὅνος",
+    "english": "donkey, ass",
+    "dutch": "doennkey, ass",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "donkey, ass"
+          },
+          {
+            "language": "nl",
+            "definition": "doennkey, ass"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὅνος"
+    }
+  },
+  {
+    "greek": "ὁπλίτης",
+    "english": "heavily-armed soldier, hoplite",
+    "dutch": "heavily-armed soudaat, hoplite",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "heavily-armed soldier, hoplite"
+          },
+          {
+            "language": "nl",
+            "definition": "heavily-armed soudaat, hoplite"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὁπλίτης –ου, ὁ"
+    }
+  },
+  {
+    "greek": "ὅπλον",
+    "english": "weapon, tool",
+    "dutch": "weapon, tool",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "weapon, tool"
+          },
+          {
+            "language": "nl",
+            "definition": "weapon, tool"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὅπλον –ου, τό"
+    }
+  },
+  {
+    "greek": "ὀργή",
+    "english": "anger",
+    "dutch": "anger",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "anger"
+          },
+          {
+            "language": "nl",
+            "definition": "anger"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὀργή -ῆς, ἡ"
+    }
+  },
+  {
+    "greek": "ὅρκος",
+    "english": "oath",
+    "dutch": "oath",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "oath"
+          },
+          {
+            "language": "nl",
+            "definition": "oath"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὅρκος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "ὁρμή",
+    "english": "attack",
+    "dutch": "attack",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "attack"
+          },
+          {
+            "language": "nl",
+            "definition": "attack"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὁρμή -ῆς, ἡ"
+    }
+  },
+  {
+    "greek": "ὄρος",
+    "english": "mountain, hill",
+    "dutch": "mountain, hill",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "mountain, hill"
+          },
+          {
+            "language": "nl",
+            "definition": "mountain, hill"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "ὄρου"
+    ],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὄρος, ὄρου, ὁ"
+    }
+  },
+  {
+    "greek": "ὅρος",
+    "english": "boundary",
+    "dutch": "boundary",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "boundary"
+          },
+          {
+            "language": "nl",
+            "definition": "boundary"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "ὅρου"
+    ],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὅρος, ὅρου, ὁ"
+    }
+  },
+  {
+    "greek": "ὀστρακισμός",
+    "english": "ostracism",
+    "dutch": "ostracism",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ostracism"
+          },
+          {
+            "language": "nl",
+            "definition": "ostracism"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὀστρακισμός"
+    }
+  },
+  {
+    "greek": "οὐρανός",
+    "english": "sky, heaven",
+    "dutch": "hemel",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sky, heaven"
+          },
+          {
+            "language": "nl",
+            "definition": "hemel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "οὐρανός –οῦ, ὁ"
+    }
+  },
+  {
+    "greek": "οὐσία",
+    "english": "substance, property",
+    "dutch": "substance, property",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "substance, property"
+          },
+          {
+            "language": "nl",
+            "definition": "substance, property"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "οὐσία –ας, ἡ"
+    }
+  },
+  {
+    "greek": "ὀφθαλμός",
+    "english": "eye",
+    "dutch": "oog",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "eye"
+          },
+          {
+            "language": "nl",
+            "definition": "oog"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὀφθαλμός –οῦ, ὁ"
+    }
+  },
+  {
+    "greek": "ὄχλος",
+    "english": "crowd, mob",
+    "dutch": "kraaid, mob",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "crowd, mob"
+          },
+          {
+            "language": "nl",
+            "definition": "kraaid, mob"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὄχλος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "ὄψις",
+    "english": "sight, appearance",
+    "dutch": "sight, appearance",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sight, appearance"
+          },
+          {
+            "language": "nl",
+            "definition": "sight, appearance"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὄψις, -εως, ἡ"
+    }
+  },
+  {
+    "greek": "δαίμων",
+    "english": "spirit, god, demon",
+    "dutch": "spirit, god, demon",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "spirit, god, demon"
+          },
+          {
+            "language": "nl",
+            "definition": "spirit, god, demon"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δαίμων –ονος, ὁ"
+    }
+  },
+  {
+    "greek": "δεῖπνον",
+    "english": "feast",
+    "dutch": "feast",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "feast"
+          },
+          {
+            "language": "nl",
+            "definition": "feast"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δεῖπνον –ου, τό"
+    }
+  },
+  {
+    "greek": "δένδρον",
+    "english": "tree",
+    "dutch": "boom",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "tree"
+          },
+          {
+            "language": "nl",
+            "definition": "boom"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δένδρον –ου, τό"
+    }
+  },
+  {
+    "greek": "δέος",
+    "english": "fear",
+    "dutch": "angst",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fear"
+          },
+          {
+            "language": "nl",
+            "definition": "angst"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δέος –ους, τό"
+    }
+  },
+  {
+    "greek": "δεσπότης",
+    "english": "master",
+    "dutch": "meester",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "master"
+          },
+          {
+            "language": "nl",
+            "definition": "meester"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δεσπότης -ου, ὁ"
+    }
+  },
+  {
+    "greek": "δῆμος",
+    "english": "people",
+    "dutch": "people",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "people"
+          },
+          {
+            "language": "nl",
+            "definition": "people"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δῆμος -ου, ὁ"
+    }
+  },
+  {
+    "greek": "δημαγωγός",
+    "english": "a popular leader",
+    "dutch": "a popular leider",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a popular leader"
+          },
+          {
+            "language": "nl",
+            "definition": "a popular leider"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δημαγωγός"
+    }
+  },
+  {
+    "greek": "διάνοια",
+    "english": "thought, intention",
+    "dutch": "thought, intention",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "thought, intention"
+          },
+          {
+            "language": "nl",
+            "definition": "thought, intention"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "διάνοια –ας, ἡ"
+    }
+  },
+  {
+    "greek": "διαθήκη",
+    "english": "arrangement, last will and testament",
+    "dutch": "ordenenment, laatste will en testenament",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "arrangement, last will and testament"
+          },
+          {
+            "language": "nl",
+            "definition": "ordenenment, laatste will en testenament"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "διαθήκη –ης, ἡ"
+    }
+  },
+  {
+    "greek": "δίαιτα",
+    "english": "lifestyle",
+    "dutch": "lifestyle",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "lifestyle"
+          },
+          {
+            "language": "nl",
+            "definition": "lifestyle"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δίαιτα –ης, ἡ"
+    }
+  },
+  {
+    "greek": "δικαιοσύνη",
+    "english": "justice",
+    "dutch": "gerechtigheid",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "justice"
+          },
+          {
+            "language": "nl",
+            "definition": "gerechtigheid"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δικαιοσύνη –ης, ἡ"
+    }
+  },
+  {
+    "greek": "δικαστήριον",
+    "english": "court",
+    "dutch": "rechtbank",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "court"
+          },
+          {
+            "language": "nl",
+            "definition": "rechtbank"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δικαστήριον –ου, τό"
+    }
+  },
+  {
+    "greek": "δικαστής",
+    "english": "judge, juror",
+    "dutch": "oordelen, juror",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "judge, juror"
+          },
+          {
+            "language": "nl",
+            "definition": "oordelen, juror"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δικαστής –οῦ, ὁ"
+    }
+  },
+  {
+    "greek": "δίκη",
+    "english": "justice, lawsuit",
+    "dutch": "gerechtigheid, wetsuit",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "justice, lawsuit"
+          },
+          {
+            "language": "nl",
+            "definition": "gerechtigheid, wetsuit"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δίκη –ης, ἡ"
+    }
+  },
+  {
+    "greek": "δόγμα",
+    "english": "opinion, dogma",
+    "dutch": "mening, hondma",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "opinion, dogma"
+          },
+          {
+            "language": "nl",
+            "definition": "mening, hondma"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δόγμα -ατος, τό"
+    }
+  },
+  {
+    "greek": "δόλος",
+    "english": "trick",
+    "dutch": "list",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "trick"
+          },
+          {
+            "language": "nl",
+            "definition": "list"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δόλος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "δόξα",
+    "english": "glory, opinion",
+    "dutch": "glory, mening",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "glory, opinion"
+          },
+          {
+            "language": "nl",
+            "definition": "glory, mening"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δόξα –ης, ἡ"
+    }
+  },
+  {
+    "greek": "δόρυ",
+    "english": "spear",
+    "dutch": "speer",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "spear"
+          },
+          {
+            "language": "nl",
+            "definition": "speer"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δόρυ, δόρατος, τό"
+    }
+  },
+  {
+    "greek": "δοῦλος",
+    "english": "slave",
+    "dutch": "slaaf",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "slave"
+          },
+          {
+            "language": "nl",
+            "definition": "slaaf"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δοῦλος -ου, ὁ"
+    }
+  },
+  {
+    "greek": "δύναμις",
+    "english": "power",
+    "dutch": "macht",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "power"
+          },
+          {
+            "language": "nl",
+            "definition": "macht"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δύναμις -εως, ἡ"
+    }
+  },
+  {
+    "greek": "δῶμα",
+    "english": "house",
+    "dutch": "huis",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "house"
+          },
+          {
+            "language": "nl",
+            "definition": "huis"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δῶμα –ατος, τό"
+    }
+  },
+  {
+    "greek": "δῶρον",
+    "english": "gift",
+    "dutch": "geschenk",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "gift"
+          },
+          {
+            "language": "nl",
+            "definition": "geschenk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "δῶρον –ου, τό"
+    }
+  },
+  {
+    "greek": "ἄγαλμα",
+    "english": "glory, statue",
+    "dutch": "glory, statue",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "glory, statue"
+          },
+          {
+            "language": "nl",
+            "definition": "glory, statue"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἄγαλμα –ατος, τό"
+    }
+  },
+  {
+    "greek": "ἀγάπη",
+    "english": "love, charity",
+    "dutch": "love, charity",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "love, charity"
+          },
+          {
+            "language": "nl",
+            "definition": "love, charity"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀγάπη –ης, ἡ"
+    }
+  },
+  {
+    "greek": "ἄγγελος",
+    "english": "messenger, angel",
+    "dutch": "boodschapper, angel",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "messenger, angel"
+          },
+          {
+            "language": "nl",
+            "definition": "boodschapper, angel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἄγγελος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "ἀγορά",
+    "english": "market place",
+    "dutch": "marktplein",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "market place"
+          },
+          {
+            "language": "nl",
+            "definition": "marktplein"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀγορά, -ᾶς, ἡ"
+    }
+  },
+  {
+    "greek": "ἀγών",
+    "english": "contest",
+    "dutch": "wedstrijd",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "contest"
+          },
+          {
+            "language": "nl",
+            "definition": "wedstrijd"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀγών, -ῶνος, ὁ"
+    }
+  },
+  {
+    "greek": "ἀδελφή",
+    "english": "sister",
+    "dutch": "zuster",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sister"
+          },
+          {
+            "language": "nl",
+            "definition": "zuster"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀδελφή -ῆς, ἡ"
+    }
+  },
+  {
+    "greek": "ἀδελφός",
+    "english": "brother",
+    "dutch": "broer",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "brother"
+          },
+          {
+            "language": "nl",
+            "definition": "broer"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀδελφός –οῦ, ὁ"
+    }
+  },
+  {
+    "greek": "ἀδίκημα",
+    "english": "a wrong, an injustice",
+    "dutch": "a wrong, an ingerechtigheid",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a wrong, an injustice"
+          },
+          {
+            "language": "nl",
+            "definition": "a wrong, an ingerechtigheid"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀδίκημα, –ατος, τό"
+    }
+  },
+  {
+    "greek": "ἆθλον",
+    "english": "prize",
+    "dutch": "prijs",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "prize"
+          },
+          {
+            "language": "nl",
+            "definition": "prijs"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἆθλον –ου, τό"
+    }
+  },
+  {
+    "greek": "αἰδώς",
+    "english": "shame",
+    "dutch": "schaamte",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "shame"
+          },
+          {
+            "language": "nl",
+            "definition": "schaamte"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "αἰδοῦς"
+    ],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "αἰδώς, αἰδοῦς, ἡ"
+    }
+  },
+  {
+    "greek": "αἷμα",
+    "english": "blood",
+    "dutch": "bloed",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "blood"
+          },
+          {
+            "language": "nl",
+            "definition": "bloed"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "αἷμα –ατος, τό"
+    }
+  },
+  {
+    "greek": "αἰτία",
+    "english": "cause",
+    "dutch": "oorzaak",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "cause"
+          },
+          {
+            "language": "nl",
+            "definition": "oorzaak"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "αἰτία -ας, ἡ"
+    }
+  },
+  {
+    "greek": "αἴχμάλωτος",
+    "english": "prisoner of war",
+    "dutch": "prisoner of war",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "prisoner of war"
+          },
+          {
+            "language": "nl",
+            "definition": "prisoner of war"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "αἴχμάλωτος -ου, ὁ"
+    }
+  },
+  {
+    "greek": "ἄλγος",
+    "english": "pain",
+    "dutch": "pijn",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "pain"
+          },
+          {
+            "language": "nl",
+            "definition": "pijn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἄλγος –ους, τό"
+    }
+  },
+  {
+    "greek": "ἀλήθεια",
+    "english": "truth",
+    "dutch": "waarheid",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "truth"
+          },
+          {
+            "language": "nl",
+            "definition": "waarheid"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀλήθεια -ας, ἡ"
+    }
+  },
+  {
+    "greek": "ἀνάγκη",
+    "english": "necessity",
+    "dutch": "noodzaak",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "necessity"
+          },
+          {
+            "language": "nl",
+            "definition": "noodzaak"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀνάγκη –ης, ἡ"
+    }
+  },
+  {
+    "greek": "ἀνάθημα",
+    "english": "a curse",
+    "dutch": "a curse",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a curse"
+          },
+          {
+            "language": "nl",
+            "definition": "a curse"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀνάθημα -ατος, τό"
+    }
+  },
+  {
+    "greek": "ἄναξ",
+    "english": "ruler, lord",
+    "dutch": "heerser, heer",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ruler, lord"
+          },
+          {
+            "language": "nl",
+            "definition": "heerser, heer"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἄναξ, -ακτος, ὁ"
+    }
+  },
+  {
+    "greek": "ἄνεμος",
+    "english": "wind",
+    "dutch": "wind",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wind"
+          },
+          {
+            "language": "nl",
+            "definition": "wind"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἄνεμος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "ἀνήρ",
+    "english": "man",
+    "dutch": "man",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "man"
+          },
+          {
+            "language": "nl",
+            "definition": "man"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "ἀνδρός"
+    ],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀνήρ, ἀνδρός, ὁ"
+    }
+  },
+  {
+    "greek": "ἄνθος",
+    "english": "flower",
+    "dutch": "bloem",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "flower"
+          },
+          {
+            "language": "nl",
+            "definition": "bloem"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἄνθος –ους, τό"
+    }
+  },
+  {
+    "greek": "ἄνθρωπος",
+    "english": "human being",
+    "dutch": "mens",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "human being"
+          },
+          {
+            "language": "nl",
+            "definition": "mens"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἄνθρωπος -ου, ὁ/ἡ"
+    }
+  },
+  {
+    "greek": "ἀπορία",
+    "english": "helplessness",
+    "dutch": "helplessness",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "helplessness"
+          },
+          {
+            "language": "nl",
+            "definition": "helplessness"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀπορία -ας, ἡ"
+    }
+  },
+  {
+    "greek": "ἀργύριον",
+    "english": "silver, a silver coin",
+    "dutch": "zilver, a zilver coin",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "silver, a silver coin"
+          },
+          {
+            "language": "nl",
+            "definition": "zilver, a zilver coin"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀργύριον -ου, τό"
+    }
+  },
+  {
+    "greek": "ἀρετή",
+    "english": "excellence",
+    "dutch": "voortreffelijkheid",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "excellence"
+          },
+          {
+            "language": "nl",
+            "definition": "voortreffelijkheid"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀρετή -ῆς, ἡ"
+    }
+  },
+  {
+    "greek": "ἀριθμός",
+    "english": "number",
+    "dutch": "getal",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "number"
+          },
+          {
+            "language": "nl",
+            "definition": "getal"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀριθμός –οῦ, ὁ"
+    }
+  },
+  {
+    "greek": "ἅρμα",
+    "english": "chariot",
+    "dutch": "strijdloonn",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "chariot"
+          },
+          {
+            "language": "nl",
+            "definition": "strijdloonn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἅρμα -ατος, τό"
+    }
+  },
+  {
+    "greek": "ἀρχή",
+    "english": "beginning, rule",
+    "dutch": "begin, heersen",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "beginning, rule"
+          },
+          {
+            "language": "nl",
+            "definition": "begin, heersen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀρχή -ῆς, ἡ"
+    }
+  },
+  {
+    "greek": "ἄρχων",
+    "english": "ruler, archon",
+    "dutch": "heerser, archon",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ruler, archon"
+          },
+          {
+            "language": "nl",
+            "definition": "heerser, archon"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἄρχων –οντος, ὁ"
+    }
+  },
+  {
+    "greek": "ἀσπίς",
+    "english": "a round shield",
+    "dutch": "a round schild",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a round shield"
+          },
+          {
+            "language": "nl",
+            "definition": "a round schild"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀσπίς, -ίδος, ἡ"
+    }
+  },
+  {
+    "greek": "ἄστυ",
+    "english": "town",
+    "dutch": "stad",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "town"
+          },
+          {
+            "language": "nl",
+            "definition": "stad"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "ἄστεως"
+    ],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἄστυ, ἄστεως, τό"
+    }
+  },
+  {
+    "greek": "ἀσφάλεια",
+    "english": "security",
+    "dutch": "veiligheid",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "security"
+          },
+          {
+            "language": "nl",
+            "definition": "veiligheid"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἀσφάλεια –ας, ἡ"
+    }
+  },
+  {
+    "greek": "ἄτη",
+    "english": "blindness, destruction",
+    "dutch": "verblinding, vernietiging",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "blindness, destruction"
+          },
+          {
+            "language": "nl",
+            "definition": "verblinding, vernietiging"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ἄτη –ης, ἡ"
+    }
+  },
+  {
+    "greek": "καιρός",
+    "english": "the right time",
+    "dutch": "the juiste tijd",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "the right time"
+          },
+          {
+            "language": "nl",
+            "definition": "the juiste tijd"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "καιρός –οῦ, ὁ"
+    }
+  },
+  {
+    "greek": "κάλλος",
+    "english": "beauty",
+    "dutch": "schoonheid",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "beauty"
+          },
+          {
+            "language": "nl",
+            "definition": "schoonheid"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κάλλος –ους, τό"
+    }
+  },
+  {
+    "greek": "καρδία",
+    "english": "heart",
+    "dutch": "hart",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "heart"
+          },
+          {
+            "language": "nl",
+            "definition": "hart"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "καρδία –ας, ἡ"
+    }
+  },
+  {
+    "greek": "καρπός",
+    "english": "fruit",
+    "dutch": "vrucht",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fruit"
+          },
+          {
+            "language": "nl",
+            "definition": "vrucht"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "καρπός –οῦ, ὁ"
+    }
+  },
+  {
+    "greek": "κέρας",
+    "english": "horn",
+    "dutch": "horn",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "horn"
+          },
+          {
+            "language": "nl",
+            "definition": "horn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κέρας -ατος, τό"
+    }
+  },
+  {
+    "greek": "κεφαλή",
+    "english": "head",
+    "dutch": "head",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "head"
+          },
+          {
+            "language": "nl",
+            "definition": "head"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κεφαλή -ῆς, ἡ"
+    }
+  },
+  {
+    "greek": "κῆρυξ",
+    "english": "herald, messenger",
+    "dutch": "herald, boodschapper",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "herald, messenger"
+          },
+          {
+            "language": "nl",
+            "definition": "herald, boodschapper"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κῆρυξ –υκος, ὁ"
+    }
+  },
+  {
+    "greek": "κίνδυνος",
+    "english": "danger",
+    "dutch": "gevaar",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "danger"
+          },
+          {
+            "language": "nl",
+            "definition": "gevaar"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κίνδυνος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "κλέος",
+    "english": "glory",
+    "dutch": "roem",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "glory"
+          },
+          {
+            "language": "nl",
+            "definition": "roem"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κλέος –ους, τό"
+    }
+  },
+  {
+    "greek": "κόλπος",
+    "english": "bosom, bay",
+    "dutch": "bosom, bay",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "bosom, bay"
+          },
+          {
+            "language": "nl",
+            "definition": "bosom, bay"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κόλπος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "κόρη",
+    "english": "girl",
+    "dutch": "meisje",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "girl"
+          },
+          {
+            "language": "nl",
+            "definition": "meisje"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κόρη –ης, ἡ"
+    }
+  },
+  {
+    "greek": "κόσμος",
+    "english": "order",
+    "dutch": "orde",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "order"
+          },
+          {
+            "language": "nl",
+            "definition": "orde"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κόσμος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "κόραξ",
+    "english": "raven, crow",
+    "dutch": "raaf, kraai",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "raven, crow"
+          },
+          {
+            "language": "nl",
+            "definition": "raaf, kraai"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "ὁ κόραξ"
+    }
+  },
+  {
+    "greek": "κράτος",
+    "english": "strength",
+    "dutch": "kracht",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "strength"
+          },
+          {
+            "language": "nl",
+            "definition": "kracht"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κράτος –ους, τό"
+    }
+  },
+  {
+    "greek": "κρίσις",
+    "english": "judgment, decision",
+    "dutch": "judgment, decision",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "judgment, decision"
+          },
+          {
+            "language": "nl",
+            "definition": "judgment, decision"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κρίσις –εως, ἡ"
+    }
+  },
+  {
+    "greek": "κριτής",
+    "english": "judge",
+    "dutch": "oordelen",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "judge"
+          },
+          {
+            "language": "nl",
+            "definition": "oordelen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κριτής –ου, ὁ"
+    }
+  },
+  {
+    "greek": "κύκλος",
+    "english": "circle",
+    "dutch": "cirkel",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "circle"
+          },
+          {
+            "language": "nl",
+            "definition": "cirkel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κύκλος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "κύριος",
+    "english": "lord, master",
+    "dutch": "heer, meester",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "lord, master"
+          },
+          {
+            "language": "nl",
+            "definition": "heer, meester"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κύριος –ου, ὁ"
+    }
+  },
+  {
+    "greek": "κύων",
+    "english": "dog",
+    "dutch": "hond",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "dog"
+          },
+          {
+            "language": "nl",
+            "definition": "hond"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κύων, κυνός, ὁ/ἡ"
+    }
+  },
+  {
+    "greek": "κώμη",
+    "english": "village",
+    "dutch": "dorp",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "village"
+          },
+          {
+            "language": "nl",
+            "definition": "dorp"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "κώμη –ης, ἡ"
+    }
+  },
+  {
+    "greek": "μανία",
+    "english": "madness",
+    "dutch": "waanzin",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "madness"
+          },
+          {
+            "language": "nl",
+            "definition": "waanzin"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μανία –ας, ἡ"
+    }
+  },
+  {
+    "greek": "μάντις",
+    "english": "prophet, seer",
+    "dutch": "profeet, zienr",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "prophet, seer"
+          },
+          {
+            "language": "nl",
+            "definition": "profeet, zienr"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μάντις –εως, ὁ"
+    }
+  },
+  {
+    "greek": "μαρτυρία",
+    "english": "testimony, evidence",
+    "dutch": "getuigenis, bewijs",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "testimony, evidence"
+          },
+          {
+            "language": "nl",
+            "definition": "getuigenis, bewijs"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μαρτυρία –ας, ἡ"
+    }
+  },
+  {
+    "greek": "μάρτυς",
+    "english": "witness",
+    "dutch": "getuige",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "witness"
+          },
+          {
+            "language": "nl",
+            "definition": "getuige"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μάρτυς, μάρτυρος, ὁ/ἡ"
+    }
+  },
+  {
+    "greek": "μάχη",
+    "english": "battle",
+    "dutch": "strijd",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "battle"
+          },
+          {
+            "language": "nl",
+            "definition": "strijd"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μάχη –ης, ἡ"
+    }
+  },
+  {
+    "greek": "μέγαρον",
+    "english": "large hall",
+    "dutch": "large zaal",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "large hall"
+          },
+          {
+            "language": "nl",
+            "definition": "large zaal"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μέγαρον –ου, τό"
+    }
+  },
+  {
+    "greek": "μέγεθος",
+    "english": "size, magnitude",
+    "dutch": "grootte, magnitude",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "size, magnitude"
+          },
+          {
+            "language": "nl",
+            "definition": "grootte, magnitude"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μέγεθος –ους, τό"
+    }
+  },
+  {
+    "greek": "μέρος",
+    "english": "part",
+    "dutch": "deel",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "part"
+          },
+          {
+            "language": "nl",
+            "definition": "deel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μέρος –ους, τό"
+    }
+  },
+  {
+    "greek": "μῆκος",
+    "english": "length",
+    "dutch": "lengte",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "length"
+          },
+          {
+            "language": "nl",
+            "definition": "lengte"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μῆκος –ους, τό"
+    }
+  },
+  {
+    "greek": "μῆλον",
+    "english": "apple",
+    "dutch": "appel",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "apple"
+          },
+          {
+            "language": "nl",
+            "definition": "appel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "τό",
+    "gender": "neut",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μῆλον –ου, τό"
+    }
+  },
+  {
+    "greek": "μήτηρ",
+    "english": "mother",
+    "dutch": "moeder",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "mother"
+          },
+          {
+            "language": "nl",
+            "definition": "moeder"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μήτηρ, μητρός, ἡ"
+    }
+  },
+  {
+    "greek": "μηχανή",
+    "english": "device, contrivance",
+    "dutch": "werktuig, contrivance",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "device, contrivance"
+          },
+          {
+            "language": "nl",
+            "definition": "werktuig, contrivance"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μηχανή -ῆς, ἡ"
+    }
+  },
+  {
+    "greek": "μισθός",
+    "english": "pay, wage",
+    "dutch": "pay, loon",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "pay, wage"
+          },
+          {
+            "language": "nl",
+            "definition": "pay, loon"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μισθός –οῦ, ὁ"
+    }
+  },
+  {
+    "greek": "μνᾶ",
+    "english": "mina (100 drachmas; 1/60 talent)",
+    "dutch": "mina (100 drachmas; 1/60 talent)",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "mina (100 drachmas; 1/60 talent)"
+          },
+          {
+            "language": "nl",
+            "definition": "mina (100 drachmas; 1/60 talent)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "μνᾶς"
+    ],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μνᾶ, μνᾶς, ἡ"
+    }
+  },
+  {
+    "greek": "μνήμη",
+    "english": "memory",
+    "dutch": "geheugen",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "memory"
+          },
+          {
+            "language": "nl",
+            "definition": "geheugen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μνήμη –ης, ἡ"
+    }
+  },
+  {
+    "greek": "μοῖρα",
+    "english": "fate, portion",
+    "dutch": "lot; aandeel",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fate, portion"
+          },
+          {
+            "language": "nl",
+            "definition": "lot; aandeel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ἡ",
+    "gender": "fem",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μοῖρα -ας, ἡ"
+    }
+  },
+  {
+    "greek": "μῦθος",
+    "english": "story, speech",
+    "dutch": "verhaal; rede",
+    "linkedWord": "",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "story, speech"
+          },
+          {
+            "language": "nl",
+            "definition": "verhaal; rede"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "article": "ὁ",
+    "gender": "masc",
+    "noun": {
+      "declension": "see citation form",
+      "genitive": "",
+      "citationForm": "μῦθος –ου, ὁ"
+    }
   }
 ]

@@ -4898,5 +4898,9707 @@
         "βεβούλημαι"
       ]
     }
+  },
+  {
+    "greek": "νέμω",
+    "english": "to distribute; allot",
+    "dutch": "verdelen; toewijzen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to distribute; allot"
+          },
+          {
+            "language": "nl",
+            "definition": "verdelen; toewijzen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to distribute, assign, possess, manage, or pasture animals"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [
+      {
+        "term": "nemesis",
+        "note": "from νέμεσις, originally a distribution of what is due, related to νέμω"
+      }
+    ],
+    "verb": {
+      "principalParts": [
+        "νέμω",
+        "νεμῶ",
+        "ἔνειμα",
+        "νενέμηκα",
+        "νενέμημαι",
+        "ἐνεμήθην"
+      ]
+    }
+  },
+  {
+    "greek": "νικάω",
+    "english": "to conquer; win",
+    "dutch": "overwinnen; winnen",
+    "linkedWord": "νίκη",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to conquer; win"
+          },
+          {
+            "language": "nl",
+            "definition": "overwinnen; winnen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to defeat an opponent, prevail, or win a contest"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "νικάω",
+        "νικήσω",
+        "ἐνίκησα",
+        "νενίκηκα",
+        "νενίκημαι",
+        "ἐνικήθην"
+      ]
+    }
+  },
+  {
+    "greek": "νοέω",
+    "english": "to perceive; have in mind",
+    "dutch": "begrijpen; in gedachten hebben",
+    "linkedWord": "νοῦς",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to perceive; have in mind"
+          },
+          {
+            "language": "nl",
+            "definition": "begrijpen; in gedachten hebben"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to perceive mentally, understand, think, intend, or notice"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "νοέω",
+        "νοήσω",
+        "ἐνόησα",
+        "νενόηκα",
+        "νενόημαι",
+        "ἐνοήθην"
+      ]
+    }
+  },
+  {
+    "greek": "νομίζω",
+    "english": "to consider; believe; recognize as customary",
+    "dutch": "beschouwen; geloven; als gebruikelijk erkennen",
+    "linkedWord": "νόμος",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to consider; believe; recognize as customary"
+          },
+          {
+            "language": "nl",
+            "definition": "beschouwen; geloven; als gebruikelijk erkennen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to hold as a custom, acknowledge, believe, suppose, or use as coin"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "νομίζω",
+        "νομιῶ",
+        "ἐνόμισα",
+        "νενόμικα",
+        "νενόμισμαι",
+        "ἐνομίσθην"
+      ]
+    }
+  },
+  {
+    "greek": "ἱδρύω",
+    "english": "to seat; establish",
+    "dutch": "doen zitten; vestigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to seat; establish"
+          },
+          {
+            "language": "nl",
+            "definition": "doen zitten; vestigen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to make someone sit, set up, establish, found, or dedicate"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἱδρύω",
+        "ἱδρύσω",
+        "ἵδρυσα",
+        "ἵδρυκα",
+        "ἵδρυμαι",
+        "ἱδρύθην"
+      ]
+    }
+  },
+  {
+    "greek": "ἵημι",
+    "english": "to send; throw; let go",
+    "dutch": "zenden; werpen; loslaten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to send; throw; let go"
+          },
+          {
+            "language": "nl",
+            "definition": "zenden; werpen; loslaten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "an athematic verb meaning send, discharge, throw, release, or allow"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἵημι",
+        "ἥσω",
+        "ἧκα",
+        "εἷκα",
+        "εἷμαι",
+        "εἵθην"
+      ]
+    }
+  },
+  {
+    "greek": "ἱκνέομαι",
+    "english": "to come; arrive; reach",
+    "dutch": "komen; aankomen; bereiken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to come; arrive; reach"
+          },
+          {
+            "language": "nl",
+            "definition": "komen; aankomen; bereiken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to come to, reach, approach as a suppliant, or attain"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἱκνέομαι",
+        "ἵξομαι",
+        "ἱκόμην",
+        "ἷγμαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἵστημι",
+    "english": "to set; stand",
+    "dutch": "plaatsen; staan",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to set; stand"
+          },
+          {
+            "language": "nl",
+            "definition": "plaatsen; staan"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "transitive forms set or cause to stand; intransitive second-aorist and perfect forms mean stand"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἵστημι",
+        "στήσω",
+        "ἔστησα/ἔστην",
+        "ἕστηκα",
+        "ἕσταμαι",
+        "ἐστάθην"
+      ]
+    }
+  },
+  {
+    "greek": "θάπτω",
+    "english": "to bury",
+    "dutch": "begraven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to bury"
+          },
+          {
+            "language": "nl",
+            "definition": "begraven"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to perform burial rites or inter a body"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "θάπτω",
+        "θάψω",
+        "ἔθαψα",
+        "τέθαφα",
+        "τέθαμμαι",
+        "ἐτάφην"
+      ]
+    }
+  },
+  {
+    "greek": "θαρσέω",
+    "english": "to be bold; take courage",
+    "dutch": "moedig zijn; moed vatten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to be bold; take courage"
+          },
+          {
+            "language": "nl",
+            "definition": "moedig zijn; moed vatten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to feel confidence or show courage"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "θαρσέω",
+        "θαρσήσω",
+        "ἐθάρσησα",
+        "τεθάρσηκα"
+      ]
+    }
+  },
+  {
+    "greek": "θαυμάζω",
+    "english": "to wonder; admire",
+    "dutch": "zich verwonderen; bewonderen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to wonder; admire"
+          },
+          {
+            "language": "nl",
+            "definition": "zich verwonderen; bewonderen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to marvel at, admire, or be amazed"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "θαυμάζω",
+        "θαυμάσομαι",
+        "ἐθαύμασα",
+        "τεθαύμακα",
+        "τεθαύμασμαι",
+        "ἐθαυμάσθην"
+      ]
+    }
+  },
+  {
+    "greek": "θεάομαι",
+    "english": "to watch; behold",
+    "dutch": "bekijken; aanschouwen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to watch; behold"
+          },
+          {
+            "language": "nl",
+            "definition": "bekijken; aanschouwen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to look at attentively, view a spectacle, or contemplate"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "θεάομαι",
+        "θεάσομαι",
+        "ἐθεασάμην",
+        "τεθέαμαι",
+        "ἐθεάθην"
+      ]
+    }
+  },
+  {
+    "greek": "θεραπεύω",
+    "english": "to serve; attend; heal",
+    "dutch": "dienen; verzorgen; genezen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to serve; attend; heal"
+          },
+          {
+            "language": "nl",
+            "definition": "dienen; verzorgen; genezen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to serve, wait upon, care for, or medically treat"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "θεραπεύω",
+        "θεραπεύσω",
+        "ἐθεράπευσα",
+        "τεθεράπευκα",
+        "τεθεράπευμαι",
+        "ἐθεραπεύθην"
+      ]
+    }
+  },
+  {
+    "greek": "θέω",
+    "english": "to run",
+    "dutch": "rennen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to run"
+          },
+          {
+            "language": "nl",
+            "definition": "rennen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "poetic and classical verb for running or rushing"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "θέω",
+        "θεύσομαι",
+        "ἔθευσα"
+      ]
+    }
+  },
+  {
+    "greek": "θεωρέω",
+    "english": "to observe; contemplate",
+    "dutch": "bekijken; beschouwen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to observe; contemplate"
+          },
+          {
+            "language": "nl",
+            "definition": "bekijken; beschouwen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to watch, inspect, attend as a spectator, or contemplate"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "θεωρέω",
+        "θεωρήσω",
+        "ἐθεώρησα",
+        "τεθεώρηκα",
+        "τεθεώρημαι",
+        "ἐθεωρήθην"
+      ]
+    }
+  },
+  {
+    "greek": "θνήσκω",
+    "english": "to die",
+    "dutch": "sterven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to die"
+          },
+          {
+            "language": "nl",
+            "definition": "sterven"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to die; the perfect τέθνηκα commonly has present force “be dead”"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "θνήσκω",
+        "θανοῦμαι",
+        "ἔθανον",
+        "τέθνηκα"
+      ]
+    }
+  },
+  {
+    "greek": "θύω",
+    "english": "to sacrifice",
+    "dutch": "offeren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to sacrifice"
+          },
+          {
+            "language": "nl",
+            "definition": "offeren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to sacrifice, slaughter ritually, or burn an offering"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "θύω",
+        "θύσω",
+        "ἔθυσα",
+        "τέθυκα",
+        "τέθυμαι",
+        "ἐτύθην"
+      ]
+    }
+  },
+  {
+    "greek": "ἡγέομαι",
+    "english": "to lead; consider",
+    "dutch": "leiden; beschouwen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to lead; consider"
+          },
+          {
+            "language": "nl",
+            "definition": "leiden; beschouwen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to go before, lead, rule, or regard something as being the case"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἡγέομαι",
+        "ἡγήσομαι",
+        "ἡγησάμην",
+        "ἥγημαι",
+        "ἡγήθην"
+      ]
+    }
+  },
+  {
+    "greek": "ἥδομαι",
+    "english": "to rejoice; take pleasure",
+    "dutch": "zich verheugen; genieten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to rejoice; take pleasure"
+          },
+          {
+            "language": "nl",
+            "definition": "zich verheugen; genieten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to be pleased or take delight, often with the dative"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἥδομαι",
+        "ἡσθήσομαι",
+        "ἥσθην"
+      ]
+    }
+  },
+  {
+    "greek": "ἥκω",
+    "english": "to have arrived; be present",
+    "dutch": "aangekomen zijn; aanwezig zijn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to have arrived; be present"
+          },
+          {
+            "language": "nl",
+            "definition": "aangekomen zijn; aanwezig zijn"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "a present-form verb with perfect-like meaning: have come and now be present"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἥκω",
+        "ἥξω",
+        "ἧξα"
+      ]
+    }
+  },
+  {
+    "greek": "ἧμαι",
+    "english": "to sit",
+    "dutch": "zitten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to sit"
+          },
+          {
+            "language": "nl",
+            "definition": "zitten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "defective athematic verb meaning be seated"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἧμαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἠμί",
+    "english": "to say",
+    "dutch": "zeggen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to say"
+          },
+          {
+            "language": "nl",
+            "definition": "zeggen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "rare or dialectal defective verb; source of forms such as ἦ “he/she said”"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἠμί"
+      ]
+    }
+  },
+  {
+    "greek": "ἡσσάομαι",
+    "english": "to be inferior; be defeated",
+    "dutch": "inferieur zijn; verslagen worden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to be inferior; be defeated"
+          },
+          {
+            "language": "nl",
+            "definition": "inferieur zijn; verslagen worden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to be weaker, lose, or be overcome"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἡσσάομαι",
+        "ἡττήσομαι",
+        "ἡττήθην",
+        "ἥττημαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐάω",
+    "english": "allow, to cede, to grant",
+    "dutch": "toestaan; toelaten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "allow, to cede, to grant"
+          },
+          {
+            "language": "nl",
+            "definition": "toestaan; toelaten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to allow, to cede, to grant"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐάω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐγείρω",
+    "english": "wake up",
+    "dutch": "wekken; opstaan",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wake up"
+          },
+          {
+            "language": "nl",
+            "definition": "wekken; opstaan"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wake up"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐγείρω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐθέλω",
+    "english": "wish",
+    "dutch": "willen; wensen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wish"
+          },
+          {
+            "language": "nl",
+            "definition": "willen; wensen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "wish"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐθέλω"
+      ]
+    }
+  },
+  {
+    "greek": "ἔθω",
+    "english": "be accustomed",
+    "dutch": "gewend zijn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be accustomed"
+          },
+          {
+            "language": "nl",
+            "definition": "gewend zijn"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be accustomed"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἔθω"
+      ]
+    }
+  },
+  {
+    "greek": "εἴδομαι",
+    "english": "see (cf. ὁράω)",
+    "dutch": "zien",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "see (cf. ὁράω)"
+          },
+          {
+            "language": "nl",
+            "definition": "zien"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "see (cf. ὁράω)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "εἴδομαι"
+      ]
+    }
+  },
+  {
+    "greek": "εἶμι",
+    "english": "go (cf. ἔρχομαι)",
+    "dutch": "gaan",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "go (cf. ἔρχομαι)"
+          },
+          {
+            "language": "nl",
+            "definition": "gaan"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "go (cf. ἔρχομαι)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "εἶμι"
+      ]
+    }
+  },
+  {
+    "greek": "εἶπον",
+    "english": "say (cf. λέγω, φημί)",
+    "dutch": "zeggen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "say (cf. λέγω, φημί)"
+          },
+          {
+            "language": "nl",
+            "definition": "zeggen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "say (cf. λέγω, φημί)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "εἶπον"
+      ]
+    }
+  },
+  {
+    "greek": "εἴργω",
+    "english": "confine",
+    "dutch": "opsluiten; afsluiten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "confine"
+          },
+          {
+            "language": "nl",
+            "definition": "opsluiten; afsluiten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "confine"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "εἴργω"
+      ]
+    }
+  },
+  {
+    "greek": "εἰσάγω",
+    "english": "lead",
+    "dutch": "binnenleiden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "lead"
+          },
+          {
+            "language": "nl",
+            "definition": "binnenleiden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "lead"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "εἰσάγω"
+      ]
+    }
+  },
+  {
+    "greek": "εἰσέρχομαι",
+    "english": "go into, enter",
+    "dutch": "binnengaan",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "go into, enter"
+          },
+          {
+            "language": "nl",
+            "definition": "binnengaan"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "go into, enter"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "εἰσέρχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "εἰσφέρω",
+    "english": "carry into, pay taxes",
+    "dutch": "naar binnen dragen; belasting betalen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "carry into, pay taxes"
+          },
+          {
+            "language": "nl",
+            "definition": "naar binnen dragen; belasting betalen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "carry into, pay taxes"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "εἰσφέρω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐξάγω",
+    "english": "lead out",
+    "dutch": "uitleiden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "lead out"
+          },
+          {
+            "language": "nl",
+            "definition": "uitleiden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "lead out"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐξάγω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐξαιρέω",
+    "english": "take out",
+    "dutch": "uitnemen; uitzonderen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "take out"
+          },
+          {
+            "language": "nl",
+            "definition": "uitnemen; uitzonderen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "take out"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐξαιρέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐξαπατάω",
+    "english": "deceive",
+    "dutch": "bedriegen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "deceive"
+          },
+          {
+            "language": "nl",
+            "definition": "bedriegen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "deceive"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐξαπατάω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐκβάλλω",
+    "english": "throw out",
+    "dutch": "uitwerpen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "throw out"
+          },
+          {
+            "language": "nl",
+            "definition": "uitwerpen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "throw out"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐκβάλλω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐκδίδωμι",
+    "english": "surrender",
+    "dutch": "uitleveren; overgeven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "surrender"
+          },
+          {
+            "language": "nl",
+            "definition": "uitleveren; overgeven"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "surrender"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐκδίδωμι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐξελέγχω",
+    "english": "refute",
+    "dutch": "weerleggen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "refute"
+          },
+          {
+            "language": "nl",
+            "definition": "weerleggen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "refute"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐξελέγχω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐξέρχομαι",
+    "english": "go or come out",
+    "dutch": "uitgaan; naar buiten komen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "go or come out"
+          },
+          {
+            "language": "nl",
+            "definition": "uitgaan; naar buiten komen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "go or come out"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐξέρχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἔξεστι",
+    "english": "it is allowed, it is possible",
+    "dutch": "het is toegestaan; het is mogelijk",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "it is allowed, it is possible"
+          },
+          {
+            "language": "nl",
+            "definition": "het is toegestaan; het is mogelijk"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "it is allowed, it is possible"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἔξεστι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐκλείπω",
+    "english": "leave out",
+    "dutch": "weglaten; ophouden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "leave out"
+          },
+          {
+            "language": "nl",
+            "definition": "weglaten; ophouden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "leave out"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐκλείπω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐκπέμπω",
+    "english": "send out",
+    "dutch": "uitzenden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "send out"
+          },
+          {
+            "language": "nl",
+            "definition": "uitzenden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "send out"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐκπέμπω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐκπίπτω",
+    "english": "fall out",
+    "dutch": "uitvallen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fall out"
+          },
+          {
+            "language": "nl",
+            "definition": "uitvallen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fall out"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐκπίπτω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐκτείνω",
+    "english": "stretch out",
+    "dutch": "uitstrekken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "stretch out"
+          },
+          {
+            "language": "nl",
+            "definition": "uitstrekken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "stretch out"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐκτείνω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐκφέρω",
+    "english": "carry out",
+    "dutch": "uitdragen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "carry out"
+          },
+          {
+            "language": "nl",
+            "definition": "uitdragen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "carry out"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐκφέρω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐλαύνω",
+    "english": "drive",
+    "dutch": "drijven; marcheren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "drive"
+          },
+          {
+            "language": "nl",
+            "definition": "drijven; marcheren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "drive"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐλαύνω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐλέγχω",
+    "english": "refute",
+    "dutch": "weerleggen; toetsen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "refute"
+          },
+          {
+            "language": "nl",
+            "definition": "weerleggen; toetsen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "refute"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐλέγχω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐλευθερόω",
+    "english": "set free",
+    "dutch": "bevrijden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "set free"
+          },
+          {
+            "language": "nl",
+            "definition": "bevrijden"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "set free"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐλευθερόω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐλπίζω",
+    "english": "hope for",
+    "dutch": "hopen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hope for"
+          },
+          {
+            "language": "nl",
+            "definition": "hopen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hope for"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐλπίζω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐμβάλλω",
+    "english": "throw in",
+    "dutch": "inwerpen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "throw in"
+          },
+          {
+            "language": "nl",
+            "definition": "inwerpen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "throw in"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐμβάλλω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐνδίδωμι",
+    "english": "give in",
+    "dutch": "toegeven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "give in"
+          },
+          {
+            "language": "nl",
+            "definition": "toegeven"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "give in"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐνδίδωμι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐνθυμέομαι",
+    "english": "ponder",
+    "dutch": "overwegen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ponder"
+          },
+          {
+            "language": "nl",
+            "definition": "overwegen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ponder"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐνθυμέομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐγκαλέω",
+    "english": "accuse",
+    "dutch": "beschuldigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "accuse"
+          },
+          {
+            "language": "nl",
+            "definition": "beschuldigen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "accuse"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐγκαλέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐμπίπτω",
+    "english": "fall on",
+    "dutch": "erin vallen; aanvallen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fall on"
+          },
+          {
+            "language": "nl",
+            "definition": "erin vallen; aanvallen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fall on"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐμπίπτω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐντυγχάνω",
+    "english": "meet with",
+    "dutch": "ontmoeten; een verzoek doen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "meet with"
+          },
+          {
+            "language": "nl",
+            "definition": "ontmoeten; een verzoek doen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "meet with"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐντυγχάνω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐξετάζω",
+    "english": "examine",
+    "dutch": "onderzoeken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "examine"
+          },
+          {
+            "language": "nl",
+            "definition": "onderzoeken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "examine"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐξετάζω"
+      ]
+    }
+  },
+  {
+    "greek": "ἕοικα",
+    "english": "be like",
+    "dutch": "lijken op",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be like"
+          },
+          {
+            "language": "nl",
+            "definition": "lijken op"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be like"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἕοικα"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπείγω",
+    "english": "press hard (mid: hurry)",
+    "dutch": "aandringen; zich haasten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "press hard (mid: hurry)"
+          },
+          {
+            "language": "nl",
+            "definition": "aandringen; zich haasten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "press hard (mid: hurry)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπείγω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπαγγέλλω",
+    "english": "announce",
+    "dutch": "aankondigen; beloven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "announce"
+          },
+          {
+            "language": "nl",
+            "definition": "aankondigen; beloven"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "announce"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπαγγέλλω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπάγω",
+    "english": "bring on",
+    "dutch": "aanvoeren; teweegbrengen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "bring on"
+          },
+          {
+            "language": "nl",
+            "definition": "aanvoeren; teweegbrengen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "bring on"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπάγω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπαινέω",
+    "english": "praise",
+    "dutch": "prijzen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "praise"
+          },
+          {
+            "language": "nl",
+            "definition": "prijzen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "praise"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπαινέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπανέρχομαι",
+    "english": "go back, return",
+    "dutch": "terugkeren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "go back, return"
+          },
+          {
+            "language": "nl",
+            "definition": "terugkeren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "go back, return"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπανέρχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπιβάλλω",
+    "english": "throw on",
+    "dutch": "erop werpen; opleggen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "throw on"
+          },
+          {
+            "language": "nl",
+            "definition": "erop werpen; opleggen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "throw on"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπιβάλλω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπιβουλεύω",
+    "english": "plan against",
+    "dutch": "samenzweren tegen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "plan against"
+          },
+          {
+            "language": "nl",
+            "definition": "samenzweren tegen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "plan against"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπιβουλεύω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπιγίγνομαι",
+    "english": "be born after, come after",
+    "dutch": "later ontstaan; volgen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be born after, come after"
+          },
+          {
+            "language": "nl",
+            "definition": "later ontstaan; volgen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be born after, come after"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπιγίγνομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπιδείκνυμι",
+    "english": "exhibit",
+    "dutch": "tonen; demonstreren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "exhibit"
+          },
+          {
+            "language": "nl",
+            "definition": "tonen; demonstreren"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "exhibit"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπιδείκνυμι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπέρχομαι",
+    "english": "come to",
+    "dutch": "naderen; aanvallen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "come to"
+          },
+          {
+            "language": "nl",
+            "definition": "naderen; aanvallen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "come to"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπέρχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπέχω",
+    "english": "hold on to",
+    "dutch": "tegenhouden; richten op",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hold on to"
+          },
+          {
+            "language": "nl",
+            "definition": "tegenhouden; richten op"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hold on to"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπέχω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπιθυμέω",
+    "english": "desire",
+    "dutch": "verlangen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "desire"
+          },
+          {
+            "language": "nl",
+            "definition": "verlangen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "desire"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπιθυμέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐφίστημι",
+    "english": "set upon",
+    "dutch": "erbij plaatsen; overvallen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "set upon"
+          },
+          {
+            "language": "nl",
+            "definition": "erbij plaatsen; overvallen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "set upon"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐφίστημι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπιμελέομαι",
+    "english": "take care of",
+    "dutch": "zorgen voor",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "take care of"
+          },
+          {
+            "language": "nl",
+            "definition": "zorgen voor"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "take care of"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπιμελέομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπιτίθημι",
+    "english": "put on",
+    "dutch": "opleggen; aanvallen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "put on"
+          },
+          {
+            "language": "nl",
+            "definition": "opleggen; aanvallen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "put on"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπιτίθημι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπιτρέπω",
+    "english": "entrust",
+    "dutch": "toevertrouwen; toestaan",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "entrust"
+          },
+          {
+            "language": "nl",
+            "definition": "toevertrouwen; toestaan"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "entrust"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπιτρέπω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπιφέρω",
+    "english": "put upon",
+    "dutch": "aanbrengen; toevoegen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "put upon"
+          },
+          {
+            "language": "nl",
+            "definition": "aanbrengen; toevoegen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "put upon"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπιφέρω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπιχειρέω",
+    "english": "attempt",
+    "dutch": "proberen; aanvallen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "attempt"
+          },
+          {
+            "language": "nl",
+            "definition": "proberen; aanvallen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "attempt"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπιχειρέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπίσταμαι",
+    "english": "know",
+    "dutch": "weten; begrijpen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "know"
+          },
+          {
+            "language": "nl",
+            "definition": "weten; begrijpen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "know"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπίσταμαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐπισπέρχω",
+    "english": "urge on",
+    "dutch": "aansporen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "urge on"
+          },
+          {
+            "language": "nl",
+            "definition": "aansporen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to urge on"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐπισπέρχω"
+      ]
+    }
+  },
+  {
+    "greek": "ἕπομαι",
+    "english": "follow",
+    "dutch": "volgen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "follow"
+          },
+          {
+            "language": "nl",
+            "definition": "volgen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "follow"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἕπομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐργάζομαι",
+    "english": "work",
+    "dutch": "werken; verrichten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "work"
+          },
+          {
+            "language": "nl",
+            "definition": "werken; verrichten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "work"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐργάζομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἔρομαι",
+    "english": "ask",
+    "dutch": "vragen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ask"
+          },
+          {
+            "language": "nl",
+            "definition": "vragen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ask"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἔρομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἔρχομαι",
+    "english": "come, go",
+    "dutch": "komen; gaan",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "come, go"
+          },
+          {
+            "language": "nl",
+            "definition": "komen; gaan"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "come, go"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἔρχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἐρῶ",
+    "english": "will say",
+    "dutch": "zullen zeggen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "will say"
+          },
+          {
+            "language": "nl",
+            "definition": "zullen zeggen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "will say"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐρῶ"
+      ]
+    }
+  },
+  {
+    "greek": "ἐρωτάω",
+    "english": "ask",
+    "dutch": "vragen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ask"
+          },
+          {
+            "language": "nl",
+            "definition": "vragen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ask"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐρωτάω"
+      ]
+    }
+  },
+  {
+    "greek": "ἐσθίω",
+    "english": "eat",
+    "dutch": "eten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "eat"
+          },
+          {
+            "language": "nl",
+            "definition": "eten"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "eat"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "ἐσθίω"
+      ]
+    }
+  },
+  {
+    "greek": "εὑρίσκω",
+    "english": "find",
+    "dutch": "vinden; ontdekken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "find"
+          },
+          {
+            "language": "nl",
+            "definition": "vinden; ontdekken"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "find"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "εὑρίσκω"
+      ]
+    }
+  },
+  {
+    "greek": "εὔχομαι",
+    "english": "pray",
+    "dutch": "bidden; wensen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "pray"
+          },
+          {
+            "language": "nl",
+            "definition": "bidden; wensen"
+          }
+        ]
+      },
+      {
+        "grade": 2,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "pray"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "verb": {
+      "principalParts": [
+        "εὔχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "παιδεύω",
+    "english": "educate",
+    "dutch": "opvoeden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "educate"
+          },
+          {
+            "language": "nl",
+            "definition": "opvoeden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "παιδεύω"
+      ]
+    }
+  },
+  {
+    "greek": "παραγγέλλω",
+    "english": "transmit",
+    "dutch": "doenorgeven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "transmit"
+          },
+          {
+            "language": "nl",
+            "definition": "doenorgeven"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "παραγγέλλω"
+      ]
+    }
+  },
+  {
+    "greek": "παραγίγνομαι",
+    "english": "be present",
+    "dutch": "aanwezig zijn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be present"
+          },
+          {
+            "language": "nl",
+            "definition": "aanwezig zijn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "παραγίγνομαι"
+      ]
+    }
+  },
+  {
+    "greek": "παραδίδωμι",
+    "english": "hand over",
+    "dutch": "overhandigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hand over"
+          },
+          {
+            "language": "nl",
+            "definition": "overhandigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "παραδίδωμι"
+      ]
+    }
+  },
+  {
+    "greek": "πάρειμι",
+    "english": "be present",
+    "dutch": "aanwezig zijn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be present"
+          },
+          {
+            "language": "nl",
+            "definition": "aanwezig zijn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πάρειμι"
+      ]
+    }
+  },
+  {
+    "greek": "παρέρχομαι",
+    "english": "pass by",
+    "dutch": "pass by",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "pass by"
+          },
+          {
+            "language": "nl",
+            "definition": "pass by"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "παρέρχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "παρέχω",
+    "english": "provide",
+    "dutch": "provide",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "provide"
+          },
+          {
+            "language": "nl",
+            "definition": "provide"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "παρέχω"
+      ]
+    }
+  },
+  {
+    "greek": "παρίστημι",
+    "english": "set or stand beside",
+    "dutch": "set of stand beside",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "set or stand beside"
+          },
+          {
+            "language": "nl",
+            "definition": "set of stand beside"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "παρίστημι"
+      ]
+    }
+  },
+  {
+    "greek": "παρακαλέω",
+    "english": "call for",
+    "dutch": "roepen for",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "call for"
+          },
+          {
+            "language": "nl",
+            "definition": "roepen for"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "παρακαλέω"
+      ]
+    }
+  },
+  {
+    "greek": "παραλαμβάνω",
+    "english": "receive",
+    "dutch": "receive",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "receive"
+          },
+          {
+            "language": "nl",
+            "definition": "receive"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "παραλαμβάνω"
+      ]
+    }
+  },
+  {
+    "greek": "παρασκευάζω",
+    "english": "prepare",
+    "dutch": "voorbereiden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "prepare"
+          },
+          {
+            "language": "nl",
+            "definition": "voorbereiden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "παρασκευάζω"
+      ]
+    }
+  },
+  {
+    "greek": "πάσσω",
+    "english": "sprinkle",
+    "dutch": "besprenkelen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sprinkle"
+          },
+          {
+            "language": "nl",
+            "definition": "besprenkelen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πάσσω"
+      ]
+    }
+  },
+  {
+    "greek": "πάσχω",
+    "english": "suffer, experience",
+    "dutch": "lijden, experience",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "suffer, experience"
+          },
+          {
+            "language": "nl",
+            "definition": "lijden, experience"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πάσχω"
+      ]
+    }
+  },
+  {
+    "greek": "παύω",
+    "english": "stop",
+    "dutch": "stoppen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "stop"
+          },
+          {
+            "language": "nl",
+            "definition": "stoppen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "παύω"
+      ]
+    }
+  },
+  {
+    "greek": "πείθω",
+    "english": "persuade",
+    "dutch": "overtuigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "persuade"
+          },
+          {
+            "language": "nl",
+            "definition": "overtuigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πείθω"
+      ]
+    }
+  },
+  {
+    "greek": "πειράζω",
+    "english": "test",
+    "dutch": "testen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "test"
+          },
+          {
+            "language": "nl",
+            "definition": "testen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πειράζω"
+      ]
+    }
+  },
+  {
+    "greek": "πειράω",
+    "english": "try",
+    "dutch": "proberen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "try"
+          },
+          {
+            "language": "nl",
+            "definition": "proberen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πειράω"
+      ]
+    }
+  },
+  {
+    "greek": "πέμπω",
+    "english": "send",
+    "dutch": "zenden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "send"
+          },
+          {
+            "language": "nl",
+            "definition": "zenden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πέμπω"
+      ]
+    }
+  },
+  {
+    "greek": "περάω",
+    "english": "pass through",
+    "dutch": "pass through",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "pass through"
+          },
+          {
+            "language": "nl",
+            "definition": "pass through"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "περάω"
+      ]
+    }
+  },
+  {
+    "greek": "πέρθω",
+    "english": "destroy",
+    "dutch": "vernietigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "destroy"
+          },
+          {
+            "language": "nl",
+            "definition": "vernietigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πέρθω"
+      ]
+    }
+  },
+  {
+    "greek": "περίειμι",
+    "english": "be around",
+    "dutch": "be around",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be around"
+          },
+          {
+            "language": "nl",
+            "definition": "be around"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "περίειμι"
+      ]
+    }
+  },
+  {
+    "greek": "περιίστημι",
+    "english": "place round",
+    "dutch": "place round",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "place round"
+          },
+          {
+            "language": "nl",
+            "definition": "place round"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "περιίστημι"
+      ]
+    }
+  },
+  {
+    "greek": "πίμπλημι",
+    "english": "fill",
+    "dutch": "vullen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fill"
+          },
+          {
+            "language": "nl",
+            "definition": "vullen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πίμπλημι"
+      ]
+    }
+  },
+  {
+    "greek": "πίνω",
+    "english": "drink",
+    "dutch": "drinken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "drink"
+          },
+          {
+            "language": "nl",
+            "definition": "drinken"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πίνω"
+      ]
+    }
+  },
+  {
+    "greek": "πίπτω",
+    "english": "fall",
+    "dutch": "vallen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fall"
+          },
+          {
+            "language": "nl",
+            "definition": "vallen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πίπτω"
+      ]
+    }
+  },
+  {
+    "greek": "πιστεύω",
+    "english": "trust",
+    "dutch": "vertrouwen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "trust"
+          },
+          {
+            "language": "nl",
+            "definition": "vertrouwen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πιστεύω"
+      ]
+    }
+  },
+  {
+    "greek": "πλέκω",
+    "english": "to plait, twine, twist, weave, braid",
+    "dutch": "to plait, twine, twist, weave, braid",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "to plait, twine, twist, weave, braid"
+          },
+          {
+            "language": "nl",
+            "definition": "to plait, twine, twist, weave, braid"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πλέκω"
+      ]
+    }
+  },
+  {
+    "greek": "πλέω",
+    "english": "sail",
+    "dutch": "varen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sail"
+          },
+          {
+            "language": "nl",
+            "definition": "varen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πλέω"
+      ]
+    }
+  },
+  {
+    "greek": "πληρόω",
+    "english": "fill",
+    "dutch": "vullen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fill"
+          },
+          {
+            "language": "nl",
+            "definition": "vullen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πληρόω"
+      ]
+    }
+  },
+  {
+    "greek": "πλήσσω",
+    "english": "strike",
+    "dutch": "slaan",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "strike"
+          },
+          {
+            "language": "nl",
+            "definition": "slaan"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πλήσσω"
+      ]
+    }
+  },
+  {
+    "greek": "πολεμέω",
+    "english": "make war",
+    "dutch": "oorlog voeren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "make war"
+          },
+          {
+            "language": "nl",
+            "definition": "oorlog voeren"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πολεμέω"
+      ]
+    }
+  },
+  {
+    "greek": "πολιορκέω",
+    "english": "besiege",
+    "dutch": "belegeren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "besiege"
+          },
+          {
+            "language": "nl",
+            "definition": "belegeren"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πολιορκέω"
+      ]
+    }
+  },
+  {
+    "greek": "πολιτεύω",
+    "english": "participate in government or politics",
+    "dutch": "deelnemen in government of politics",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "participate in government or politics"
+          },
+          {
+            "language": "nl",
+            "definition": "deelnemen in government of politics"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πολιτεύω"
+      ]
+    }
+  },
+  {
+    "greek": "πορεύω",
+    "english": "carry, march",
+    "dutch": "dragen, marcheren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "carry, march"
+          },
+          {
+            "language": "nl",
+            "definition": "dragen, marcheren"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πορεύω"
+      ]
+    }
+  },
+  {
+    "greek": "πορθέω",
+    "english": "destroy",
+    "dutch": "vernietigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "destroy"
+          },
+          {
+            "language": "nl",
+            "definition": "vernietigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πορθέω"
+      ]
+    }
+  },
+  {
+    "greek": "πράσσω",
+    "english": "do",
+    "dutch": "doen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "do"
+          },
+          {
+            "language": "nl",
+            "definition": "doen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πράσσω"
+      ]
+    }
+  },
+  {
+    "greek": "πρεσβεύω",
+    "english": "be the elder or ambassador",
+    "dutch": "be the elder of ambassadoenr",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be the elder or ambassador"
+          },
+          {
+            "language": "nl",
+            "definition": "be the elder of ambassadoenr"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πρεσβεύω"
+      ]
+    }
+  },
+  {
+    "greek": "προάγω",
+    "english": "lead on",
+    "dutch": "lead on",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "lead on"
+          },
+          {
+            "language": "nl",
+            "definition": "lead on"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προάγω"
+      ]
+    }
+  },
+  {
+    "greek": "προαιρέω",
+    "english": "prefer, choose",
+    "dutch": "verkiezen, kiezen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "prefer, choose"
+          },
+          {
+            "language": "nl",
+            "definition": "verkiezen, kiezen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προαιρέω"
+      ]
+    }
+  },
+  {
+    "greek": "προδίδωμι",
+    "english": "betray",
+    "dutch": "verraden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "betray"
+          },
+          {
+            "language": "nl",
+            "definition": "verraden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προδίδωμι"
+      ]
+    }
+  },
+  {
+    "greek": "προερέω",
+    "english": "proclaim",
+    "dutch": "verkondigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "proclaim"
+          },
+          {
+            "language": "nl",
+            "definition": "verkondigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "προεῖπον"
+    ],
+    "verb": {
+      "principalParts": [
+        "προερέω"
+      ]
+    }
+  },
+  {
+    "greek": "προέρχομαι",
+    "english": "advance",
+    "dutch": "oprukken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "advance"
+          },
+          {
+            "language": "nl",
+            "definition": "oprukken"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προέρχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "προθέω",
+    "english": "run forward",
+    "dutch": "vooruit rennen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "run forward"
+          },
+          {
+            "language": "nl",
+            "definition": "vooruit rennen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προθέω"
+      ]
+    }
+  },
+  {
+    "greek": "προίημι",
+    "english": "send ahead, shoot",
+    "dutch": "zenden ahead, shoot",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "send ahead, shoot"
+          },
+          {
+            "language": "nl",
+            "definition": "zenden ahead, shoot"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προίημι"
+      ]
+    }
+  },
+  {
+    "greek": "προίστημι",
+    "english": "set in front",
+    "dutch": "set in front",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "set in front"
+          },
+          {
+            "language": "nl",
+            "definition": "set in front"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προίστημι"
+      ]
+    }
+  },
+  {
+    "greek": "προσαγορεύω",
+    "english": "greet",
+    "dutch": "begroeten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "greet"
+          },
+          {
+            "language": "nl",
+            "definition": "begroeten"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προσαγορεύω"
+      ]
+    }
+  },
+  {
+    "greek": "προσάγω",
+    "english": "put before",
+    "dutch": "put before",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "put before"
+          },
+          {
+            "language": "nl",
+            "definition": "put before"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προσάγω"
+      ]
+    }
+  },
+  {
+    "greek": "προσδέχομαι",
+    "english": "accept",
+    "dutch": "aanvaarden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "accept"
+          },
+          {
+            "language": "nl",
+            "definition": "aanvaarden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προσδέχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "πρόσειμι",
+    "english": "belong to, be present",
+    "dutch": "belong to, aanwezig zijn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "belong to, be present"
+          },
+          {
+            "language": "nl",
+            "definition": "belong to, aanwezig zijn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πρόσειμι"
+      ]
+    }
+  },
+  {
+    "greek": "προσέρχομαι",
+    "english": "come or go tο",
+    "dutch": "komen of gaan tο",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "come or go tο"
+          },
+          {
+            "language": "nl",
+            "definition": "komen of gaan tο"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προσέρχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "προσέχω",
+    "english": "hold to, offer",
+    "dutch": "houd to, offer",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hold to, offer"
+          },
+          {
+            "language": "nl",
+            "definition": "houd to, offer"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προσέχω"
+      ]
+    }
+  },
+  {
+    "greek": "προσήκω",
+    "english": "have arrived",
+    "dutch": "have arrived",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "have arrived"
+          },
+          {
+            "language": "nl",
+            "definition": "have arrived"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προσήκω"
+      ]
+    }
+  },
+  {
+    "greek": "προσλαμβάνω",
+    "english": "take or receive besides",
+    "dutch": "nemen of receive besides",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "take or receive besides"
+          },
+          {
+            "language": "nl",
+            "definition": "nemen of receive besides"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προσλαμβάνω"
+      ]
+    }
+  },
+  {
+    "greek": "προσπίπτω",
+    "english": "fall upon, strike against",
+    "dutch": "aanvallen, slaan against",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fall upon, strike against"
+          },
+          {
+            "language": "nl",
+            "definition": "aanvallen, slaan against"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προσπίπτω"
+      ]
+    }
+  },
+  {
+    "greek": "προστάσσω",
+    "english": "place at",
+    "dutch": "place at",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "place at"
+          },
+          {
+            "language": "nl",
+            "definition": "place at"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προστάσσω"
+      ]
+    }
+  },
+  {
+    "greek": "προστίθημι",
+    "english": "put to",
+    "dutch": "put to",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "put to"
+          },
+          {
+            "language": "nl",
+            "definition": "put to"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προστίθημι"
+      ]
+    }
+  },
+  {
+    "greek": "προσφέρω",
+    "english": "bring to",
+    "dutch": "bring to",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "bring to"
+          },
+          {
+            "language": "nl",
+            "definition": "bring to"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "προσφέρω"
+      ]
+    }
+  },
+  {
+    "greek": "πυνθάνομαι",
+    "english": "ascertain",
+    "dutch": "vernemen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ascertain"
+          },
+          {
+            "language": "nl",
+            "definition": "vernemen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πυνθάνομαι"
+      ]
+    }
+  },
+  {
+    "greek": "πωλέω",
+    "english": "sell",
+    "dutch": "verkopenen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sell"
+          },
+          {
+            "language": "nl",
+            "definition": "verkopenen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "πωλέω"
+      ]
+    }
+  },
+  {
+    "greek": "οἰκέω",
+    "english": "inhabit, occupy",
+    "dutch": "bewonen, occupy",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "inhabit, occupy"
+          },
+          {
+            "language": "nl",
+            "definition": "bewonen, occupy"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "οἰκέω"
+      ]
+    }
+  },
+  {
+    "greek": "οἰκοδομέω",
+    "english": "build a house",
+    "dutch": "bouwen a house",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "build a house"
+          },
+          {
+            "language": "nl",
+            "definition": "bouwen a house"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "οἰκοδομέω"
+      ]
+    }
+  },
+  {
+    "greek": "οἶμαι",
+    "english": "think",
+    "dutch": "denken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "think"
+          },
+          {
+            "language": "nl",
+            "definition": "denken"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [
+      "οἴομαι"
+    ],
+    "verb": {
+      "principalParts": [
+        "οἶμαι"
+      ]
+    }
+  },
+  {
+    "greek": "οἴχομαι",
+    "english": "be gone",
+    "dutch": "weg zijn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be gone"
+          },
+          {
+            "language": "nl",
+            "definition": "weg zijn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "οἴχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ὄλλυμι",
+    "english": "destroy, lose",
+    "dutch": "vernietigen, verliezen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "destroy, lose"
+          },
+          {
+            "language": "nl",
+            "definition": "vernietigen, verliezen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ὄλλυμι"
+      ]
+    }
+  },
+  {
+    "greek": "ὄμνυμι",
+    "english": "swear",
+    "dutch": "zweren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "swear"
+          },
+          {
+            "language": "nl",
+            "definition": "zweren"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ὄμνυμι"
+      ]
+    }
+  },
+  {
+    "greek": "ὁμοιόω",
+    "english": "make like",
+    "dutch": "make like",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "make like"
+          },
+          {
+            "language": "nl",
+            "definition": "make like"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ὁμοιόω"
+      ]
+    }
+  },
+  {
+    "greek": "ὁμολογέω",
+    "english": "agree",
+    "dutch": "instemmen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "agree"
+          },
+          {
+            "language": "nl",
+            "definition": "instemmen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ὁμολογέω"
+      ]
+    }
+  },
+  {
+    "greek": "ὁμόω",
+    "english": "unite",
+    "dutch": "verenigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "unite"
+          },
+          {
+            "language": "nl",
+            "definition": "verenigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ὁμόω"
+      ]
+    }
+  },
+  {
+    "greek": "ὀνομάζω",
+    "english": "call by name",
+    "dutch": "bij naam noemen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "call by name"
+          },
+          {
+            "language": "nl",
+            "definition": "bij naam noemen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ὀνομάζω"
+      ]
+    }
+  },
+  {
+    "greek": "ὁράω",
+    "english": "see",
+    "dutch": "zien",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "see"
+          },
+          {
+            "language": "nl",
+            "definition": "zien"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ὁράω"
+      ]
+    }
+  },
+  {
+    "greek": "ὀργίζω",
+    "english": "make angry",
+    "dutch": "make angry",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "make angry"
+          },
+          {
+            "language": "nl",
+            "definition": "make angry"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ὀργίζω"
+      ]
+    }
+  },
+  {
+    "greek": "ὀρθόω",
+    "english": "set straight",
+    "dutch": "set recht",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "set straight"
+          },
+          {
+            "language": "nl",
+            "definition": "set recht"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ὀρθόω"
+      ]
+    }
+  },
+  {
+    "greek": "ὁρμάω",
+    "english": "rush",
+    "dutch": "rush",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "rush"
+          },
+          {
+            "language": "nl",
+            "definition": "rush"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ὁρμάω"
+      ]
+    }
+  },
+  {
+    "greek": "ὀφείλω",
+    "english": "owe",
+    "dutch": "verschuldigd zijn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "owe"
+          },
+          {
+            "language": "nl",
+            "definition": "verschuldigd zijn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ὀφείλω"
+      ]
+    }
+  },
+  {
+    "greek": "δακρύω",
+    "english": "cry",
+    "dutch": "huilen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "cry"
+          },
+          {
+            "language": "nl",
+            "definition": "huilen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "δακρύω"
+      ]
+    }
+  },
+  {
+    "greek": "δείδω",
+    "english": "fear",
+    "dutch": "angst",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fear"
+          },
+          {
+            "language": "nl",
+            "definition": "angst"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "δείδω"
+      ]
+    }
+  },
+  {
+    "greek": "δείκνυμι",
+    "english": "show",
+    "dutch": "tonen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "show"
+          },
+          {
+            "language": "nl",
+            "definition": "tonen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "δείκνυμι"
+      ]
+    }
+  },
+  {
+    "greek": "δέχομαι",
+    "english": "welcome",
+    "dutch": "verwelkomen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "welcome"
+          },
+          {
+            "language": "nl",
+            "definition": "verwelkomen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "δέχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "δέω",
+    "english": "bind (2) need",
+    "dutch": "binden (2) need",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "bind (2) need"
+          },
+          {
+            "language": "nl",
+            "definition": "binden (2) need"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "δέω"
+      ]
+    }
+  },
+  {
+    "greek": "δηλόω",
+    "english": "show",
+    "dutch": "tonen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "show"
+          },
+          {
+            "language": "nl",
+            "definition": "tonen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "δηλόω"
+      ]
+    }
+  },
+  {
+    "greek": "διαιρέω",
+    "english": "divide, cut apart",
+    "dutch": "verdelen, snijden apart",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "divide, cut apart"
+          },
+          {
+            "language": "nl",
+            "definition": "verdelen, snijden apart"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διαιρέω"
+      ]
+    }
+  },
+  {
+    "greek": "διαβαίνω",
+    "english": "step across",
+    "dutch": "oversteken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "step across"
+          },
+          {
+            "language": "nl",
+            "definition": "oversteken"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διαβαίνω"
+      ]
+    }
+  },
+  {
+    "greek": "διαβάλλω",
+    "english": "throw across",
+    "dutch": "throw across",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "throw across"
+          },
+          {
+            "language": "nl",
+            "definition": "throw across"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διαβάλλω"
+      ]
+    }
+  },
+  {
+    "greek": "διέρχομαι",
+    "english": "go through",
+    "dutch": "doenorgaan",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "go through"
+          },
+          {
+            "language": "nl",
+            "definition": "doenorgaan"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διέρχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "διάκειμαι",
+    "english": "be arranged (pass. of διατίθημι)",
+    "dutch": "be ordenend (pass. of διατίθημι)",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be arranged (pass. of διατίθημι)"
+          },
+          {
+            "language": "nl",
+            "definition": "be ordenend (pass. of διατίθημι)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διάκειμαι"
+      ]
+    }
+  },
+  {
+    "greek": "διαλέγω",
+    "english": "discuss",
+    "dutch": "discuss",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "discuss"
+          },
+          {
+            "language": "nl",
+            "definition": "discuss"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διαλέγω"
+      ]
+    }
+  },
+  {
+    "greek": "διαλύω",
+    "english": "dissolve",
+    "dutch": "dissolve",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "dissolve"
+          },
+          {
+            "language": "nl",
+            "definition": "dissolve"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διαλύω"
+      ]
+    }
+  },
+  {
+    "greek": "διοικέω",
+    "english": "manage a house",
+    "dutch": "beheren a house",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "manage a house"
+          },
+          {
+            "language": "nl",
+            "definition": "beheren a house"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διοικέω"
+      ]
+    }
+  },
+  {
+    "greek": "διαπράσσω",
+    "english": "pass over, accomplish",
+    "dutch": "pass over, accomplish",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "pass over, accomplish"
+          },
+          {
+            "language": "nl",
+            "definition": "pass over, accomplish"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διαπράσσω"
+      ]
+    }
+  },
+  {
+    "greek": "διατελέω",
+    "english": "finish",
+    "dutch": "finish",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "finish"
+          },
+          {
+            "language": "nl",
+            "definition": "finish"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διατελέω"
+      ]
+    }
+  },
+  {
+    "greek": "διατίθημι",
+    "english": "arrange",
+    "dutch": "ordenen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "arrange"
+          },
+          {
+            "language": "nl",
+            "definition": "ordenen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διατίθημι"
+      ]
+    }
+  },
+  {
+    "greek": "διατρίβω",
+    "english": "consume, spend time",
+    "dutch": "consume, spend time",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "consume, spend time"
+          },
+          {
+            "language": "nl",
+            "definition": "consume, spend time"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διατρίβω"
+      ]
+    }
+  },
+  {
+    "greek": "διαφέρω",
+    "english": "carry on, make a difference",
+    "dutch": "dragen on, make a difference",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "carry on, make a difference"
+          },
+          {
+            "language": "nl",
+            "definition": "dragen on, make a difference"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διαφέρω"
+      ]
+    }
+  },
+  {
+    "greek": "διαφεύγω",
+    "english": "escape",
+    "dutch": "ontsnappen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "escape"
+          },
+          {
+            "language": "nl",
+            "definition": "ontsnappen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διαφεύγω"
+      ]
+    }
+  },
+  {
+    "greek": "διαφθείρω",
+    "english": "destroy",
+    "dutch": "vernietigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "destroy"
+          },
+          {
+            "language": "nl",
+            "definition": "vernietigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διαφθείρω"
+      ]
+    }
+  },
+  {
+    "greek": "διδάσκω",
+    "english": "teach",
+    "dutch": "onderwijzen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "teach"
+          },
+          {
+            "language": "nl",
+            "definition": "onderwijzen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διδάσκω"
+      ]
+    }
+  },
+  {
+    "greek": "δίδωμι",
+    "english": "give",
+    "dutch": "geven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "give"
+          },
+          {
+            "language": "nl",
+            "definition": "geven"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "δίδωμι"
+      ]
+    }
+  },
+  {
+    "greek": "δικάζω",
+    "english": "judge",
+    "dutch": "oordelen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "judge"
+          },
+          {
+            "language": "nl",
+            "definition": "oordelen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "δικάζω"
+      ]
+    }
+  },
+  {
+    "greek": "διώκω",
+    "english": "pursue",
+    "dutch": "achtervolgen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "pursue"
+          },
+          {
+            "language": "nl",
+            "definition": "achtervolgen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "διώκω"
+      ]
+    }
+  },
+  {
+    "greek": "δοκέω",
+    "english": "think",
+    "dutch": "denken",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "think"
+          },
+          {
+            "language": "nl",
+            "definition": "denken"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "δοκέω"
+      ]
+    }
+  },
+  {
+    "greek": "δράω",
+    "english": "do",
+    "dutch": "doen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "do"
+          },
+          {
+            "language": "nl",
+            "definition": "doen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "δράω"
+      ]
+    }
+  },
+  {
+    "greek": "δύναμαι",
+    "english": "be able, can",
+    "dutch": "kunnen, can",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be able, can"
+          },
+          {
+            "language": "nl",
+            "definition": "kunnen, can"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "δύναμαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀγανακτέω",
+    "english": "be annoyed with",
+    "dutch": "boos zijn op",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be annoyed with"
+          },
+          {
+            "language": "nl",
+            "definition": "boos zijn op"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀγανακτέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀγγέλλω",
+    "english": "announce",
+    "dutch": "aankondigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "announce"
+          },
+          {
+            "language": "nl",
+            "definition": "aankondigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀγγέλλω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀγνοέω",
+    "english": "not know",
+    "dutch": "not weten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "not know"
+          },
+          {
+            "language": "nl",
+            "definition": "not weten"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀγνοέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀγορεύω",
+    "english": "say, proclaim",
+    "dutch": "say, verkondigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "say, proclaim"
+          },
+          {
+            "language": "nl",
+            "definition": "say, verkondigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀγορεύω"
+      ]
+    }
+  },
+  {
+    "greek": "ἄγω",
+    "english": "lead, bring",
+    "dutch": "lead, bring",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "lead, bring"
+          },
+          {
+            "language": "nl",
+            "definition": "lead, bring"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἄγω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀγωνίζομαι",
+    "english": "contend for a prize",
+    "dutch": "contend for a prijs",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "contend for a prize"
+          },
+          {
+            "language": "nl",
+            "definition": "contend for a prijs"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀγωνίζομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀδικέω",
+    "english": "do wrong",
+    "dutch": "doen wrong",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "do wrong"
+          },
+          {
+            "language": "nl",
+            "definition": "doen wrong"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀδικέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀείδω",
+    "english": "(Attic ᾄδω) sing",
+    "dutch": "(attic ᾄδω) sing",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "(Attic ᾄδω) sing"
+          },
+          {
+            "language": "nl",
+            "definition": "(attic ᾄδω) sing"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀείδω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀθροίζω",
+    "english": "muster",
+    "dutch": "muster",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "muster"
+          },
+          {
+            "language": "nl",
+            "definition": "muster"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀθροίζω"
+      ]
+    }
+  },
+  {
+    "greek": "αἰνέω",
+    "english": "praise",
+    "dutch": "prijzen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "praise"
+          },
+          {
+            "language": "nl",
+            "definition": "prijzen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "αἰνέω"
+      ]
+    }
+  },
+  {
+    "greek": "αἱρέω",
+    "english": "take (mid: choose)",
+    "dutch": "nemen (mid: kiezen)",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "take (mid: choose)"
+          },
+          {
+            "language": "nl",
+            "definition": "nemen (mid: kiezen)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "αἱρέω"
+      ]
+    }
+  },
+  {
+    "greek": "αἴρω",
+    "english": "raise",
+    "dutch": "opheffen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "raise"
+          },
+          {
+            "language": "nl",
+            "definition": "opheffen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "αἴρω"
+      ]
+    }
+  },
+  {
+    "greek": "αἰσθάνομαι",
+    "english": "perceive",
+    "dutch": "waarnemen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "perceive"
+          },
+          {
+            "language": "nl",
+            "definition": "waarnemen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "αἰσθάνομαι"
+      ]
+    }
+  },
+  {
+    "greek": "αἰσχύνω",
+    "english": "dishonor",
+    "dutch": "dishonor",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "dishonor"
+          },
+          {
+            "language": "nl",
+            "definition": "dishonor"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "αἰσχύνω"
+      ]
+    }
+  },
+  {
+    "greek": "αἰτέω",
+    "english": "ask",
+    "dutch": "vragen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ask"
+          },
+          {
+            "language": "nl",
+            "definition": "vragen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "αἰτέω"
+      ]
+    }
+  },
+  {
+    "greek": "αἰτιάομαι",
+    "english": "accuse, blame",
+    "dutch": "beschuldigen, blame",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "accuse, blame"
+          },
+          {
+            "language": "nl",
+            "definition": "beschuldigen, blame"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "αἰτιάομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀκολουθέω",
+    "english": "follow",
+    "dutch": "volgen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "follow"
+          },
+          {
+            "language": "nl",
+            "definition": "volgen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀκολουθέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀκούω",
+    "english": "hear",
+    "dutch": "horen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hear"
+          },
+          {
+            "language": "nl",
+            "definition": "horen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀκούω"
+      ]
+    }
+  },
+  {
+    "greek": "ἁλίσκομαι",
+    "english": "be taken",
+    "dutch": "be nemenn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be taken"
+          },
+          {
+            "language": "nl",
+            "definition": "be nemenn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἁλίσκομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἁμαρτάνω",
+    "english": "make a mistake, miss the target",
+    "dutch": "make a misnemen, miss the target",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "make a mistake, miss the target"
+          },
+          {
+            "language": "nl",
+            "definition": "make a misnemen, miss the target"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἁμαρτάνω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀμείβω",
+    "english": "change",
+    "dutch": "veranderen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "change"
+          },
+          {
+            "language": "nl",
+            "definition": "veranderen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀμείβω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀμελέω",
+    "english": "not worry",
+    "dutch": "not worry",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "not worry"
+          },
+          {
+            "language": "nl",
+            "definition": "not worry"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀμελέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀμύνω",
+    "english": "ward off",
+    "dutch": "ward off",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ward off"
+          },
+          {
+            "language": "nl",
+            "definition": "ward off"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀμύνω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀμφισβητέω",
+    "english": "argue",
+    "dutch": "argue",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "argue"
+          },
+          {
+            "language": "nl",
+            "definition": "argue"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀμφισβητέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀνάγω",
+    "english": "lead up",
+    "dutch": "omhoog leiden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "lead up"
+          },
+          {
+            "language": "nl",
+            "definition": "omhoog leiden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀνάγω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀναιρέω",
+    "english": "raise",
+    "dutch": "opheffen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "raise"
+          },
+          {
+            "language": "nl",
+            "definition": "opheffen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀναιρέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀναλαμβάνω",
+    "english": "pick up",
+    "dutch": "pick up",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "pick up"
+          },
+          {
+            "language": "nl",
+            "definition": "pick up"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀναλαμβάνω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀναβαίνω",
+    "english": "board, cross",
+    "dutch": "board, cross",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "board, cross"
+          },
+          {
+            "language": "nl",
+            "definition": "board, cross"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀναβαίνω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀναγιγνώσκω",
+    "english": "recognize",
+    "dutch": "recognize",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "recognize"
+          },
+          {
+            "language": "nl",
+            "definition": "recognize"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀναγιγνώσκω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀνέχω",
+    "english": "hold up",
+    "dutch": "houd up",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hold up"
+          },
+          {
+            "language": "nl",
+            "definition": "houd up"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀνέχω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀνίστημι",
+    "english": "stand up",
+    "dutch": "stand up",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "stand up"
+          },
+          {
+            "language": "nl",
+            "definition": "stand up"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀνίστημι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀνατίθημι",
+    "english": "put up, set on",
+    "dutch": "put up, set on",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "put up, set on"
+          },
+          {
+            "language": "nl",
+            "definition": "put up, set on"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀνατίθημι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀναχωρέω",
+    "english": "go back",
+    "dutch": "go back",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "go back"
+          },
+          {
+            "language": "nl",
+            "definition": "go back"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀναχωρέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀναγκάζω",
+    "english": "force, compel",
+    "dutch": "force, compel",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "force, compel"
+          },
+          {
+            "language": "nl",
+            "definition": "force, compel"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀναγκάζω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀνοίγνυμι",
+    "english": "open up",
+    "dutch": "openen up",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "open up"
+          },
+          {
+            "language": "nl",
+            "definition": "openen up"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀνοίγνυμι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀξιόω",
+    "english": "consider worthy",
+    "dutch": "consider waardig",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "consider worthy"
+          },
+          {
+            "language": "nl",
+            "definition": "consider waardig"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀξιόω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀπαλλάσσω",
+    "english": "release, escape",
+    "dutch": "vrijlaten, ontsnappen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "release, escape"
+          },
+          {
+            "language": "nl",
+            "definition": "vrijlaten, ontsnappen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀπαλλάσσω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀπαντάω",
+    "english": "dat meet",
+    "dutch": "dat meet",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "dat meet"
+          },
+          {
+            "language": "nl",
+            "definition": "dat meet"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀπαντάω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀπαγγέλλω",
+    "english": "announce",
+    "dutch": "aankondigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "announce"
+          },
+          {
+            "language": "nl",
+            "definition": "aankondigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀπαγγέλλω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀπάγω",
+    "english": "carry off",
+    "dutch": "wegvoeren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "carry off"
+          },
+          {
+            "language": "nl",
+            "definition": "wegvoeren"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀπάγω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀφαιρέω",
+    "english": "take from",
+    "dutch": "nemen from",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "take from"
+          },
+          {
+            "language": "nl",
+            "definition": "nemen from"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀφαιρέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀποβαίνω",
+    "english": "step from",
+    "dutch": "afstappen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "step from"
+          },
+          {
+            "language": "nl",
+            "definition": "afstappen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀποβαίνω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀποδείκνυμι",
+    "english": "point away",
+    "dutch": "point away",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "point away"
+          },
+          {
+            "language": "nl",
+            "definition": "point away"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀποδείκνυμι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀποδίδωμι",
+    "english": "give back",
+    "dutch": "teruggeven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "give back"
+          },
+          {
+            "language": "nl",
+            "definition": "teruggeven"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀποδίδωμι"
+      ]
+    }
+  },
+  {
+    "greek": "ἄπειμι",
+    "english": "be away",
+    "dutch": "afwezig zijn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "be away"
+          },
+          {
+            "language": "nl",
+            "definition": "afwezig zijn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἄπειμι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀπέρχομαι",
+    "english": "go away",
+    "dutch": "weggaan",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "go away"
+          },
+          {
+            "language": "nl",
+            "definition": "weggaan"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀπέρχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀπέχω",
+    "english": "keep away",
+    "dutch": "keep away",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "keep away"
+          },
+          {
+            "language": "nl",
+            "definition": "keep away"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀπέχω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀποθνῄσκω",
+    "english": "die",
+    "dutch": "sterven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "die"
+          },
+          {
+            "language": "nl",
+            "definition": "sterven"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀποθνῄσκω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀφίημι",
+    "english": "let go",
+    "dutch": "let go",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "let go"
+          },
+          {
+            "language": "nl",
+            "definition": "let go"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀφίημι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀφικνέομαι",
+    "english": "come to",
+    "dutch": "komen naar",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "come to"
+          },
+          {
+            "language": "nl",
+            "definition": "komen naar"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀφικνέομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀφίστημι",
+    "english": "remove, revolt",
+    "dutch": "rebewegen, revolt",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "remove, revolt"
+          },
+          {
+            "language": "nl",
+            "definition": "rebewegen, revolt"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀφίστημι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀποκρίνω",
+    "english": "separate (mid: answer)",
+    "dutch": "separate (mid: answer)",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "separate (mid: answer)"
+          },
+          {
+            "language": "nl",
+            "definition": "separate (mid: answer)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀποκρίνω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀποκτείνω",
+    "english": "kill",
+    "dutch": "doenden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "kill"
+          },
+          {
+            "language": "nl",
+            "definition": "doenden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀποκτείνω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀπολαμβάνω",
+    "english": "take from",
+    "dutch": "nemen from",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "take from"
+          },
+          {
+            "language": "nl",
+            "definition": "nemen from"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀπολαμβάνω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀπολείπω",
+    "english": "leave behind",
+    "dutch": "achterlaten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "leave behind"
+          },
+          {
+            "language": "nl",
+            "definition": "achterlaten"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀπολείπω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀπόλλυμι",
+    "english": "kill (mid: die)",
+    "dutch": "doenden (mid: sterven)",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "kill (mid: die)"
+          },
+          {
+            "language": "nl",
+            "definition": "doenden (mid: sterven)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀπόλλυμι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀπολογέομαι",
+    "english": "defend oneself",
+    "dutch": "defend oneself",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "defend oneself"
+          },
+          {
+            "language": "nl",
+            "definition": "defend oneself"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀπολογέομαι"
+      ]
+    }
+  },
+  {
+    "greek": "ἀπολύω",
+    "english": "set free from",
+    "dutch": "bevrijden from",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "set free from"
+          },
+          {
+            "language": "nl",
+            "definition": "bevrijden from"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀπολύω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀποπέμπω",
+    "english": "send away",
+    "dutch": "wegzenden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "send away"
+          },
+          {
+            "language": "nl",
+            "definition": "wegzenden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀποπέμπω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀποπλέω",
+    "english": "sail away",
+    "dutch": "wegvaren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sail away"
+          },
+          {
+            "language": "nl",
+            "definition": "wegvaren"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀποπλέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀποστέλλω",
+    "english": "send away",
+    "dutch": "wegzenden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "send away"
+          },
+          {
+            "language": "nl",
+            "definition": "wegzenden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀποστέλλω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀποστερέω",
+    "english": "deprive",
+    "dutch": "deprive",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "deprive"
+          },
+          {
+            "language": "nl",
+            "definition": "deprive"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀποστερέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀποφαίνω",
+    "english": "display",
+    "dutch": "display",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "display"
+          },
+          {
+            "language": "nl",
+            "definition": "display"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀποφαίνω"
+      ]
+    }
+  },
+  {
+    "greek": "ἅπτω",
+    "english": "join (mid: touch)",
+    "dutch": "join (mid: aanraken)",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "join (mid: touch)"
+          },
+          {
+            "language": "nl",
+            "definition": "join (mid: aanraken)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἅπτω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀρέσκω",
+    "english": "please",
+    "dutch": "behagen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "please"
+          },
+          {
+            "language": "nl",
+            "definition": "behagen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀρέσκω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀρκέω",
+    "english": "ward off",
+    "dutch": "ward off",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "ward off"
+          },
+          {
+            "language": "nl",
+            "definition": "ward off"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀρκέω"
+      ]
+    }
+  },
+  {
+    "greek": "ἁρμόζω",
+    "english": "(Attic ἁρμόττω) join",
+    "dutch": "(attic ἁρμόττω) join",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "(Attic ἁρμόττω) join"
+          },
+          {
+            "language": "nl",
+            "definition": "(attic ἁρμόττω) join"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἁρμόζω"
+      ]
+    }
+  },
+  {
+    "greek": "ἀρόω",
+    "english": "plow",
+    "dutch": "ploegen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "plow"
+          },
+          {
+            "language": "nl",
+            "definition": "ploegen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἀρόω"
+      ]
+    }
+  },
+  {
+    "greek": "ἁρπάζω",
+    "english": "snatch",
+    "dutch": "grijpen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "snatch"
+          },
+          {
+            "language": "nl",
+            "definition": "grijpen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἁρπάζω"
+      ]
+    }
+  },
+  {
+    "greek": "ἄρχω",
+    "english": "rule",
+    "dutch": "heersen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "rule"
+          },
+          {
+            "language": "nl",
+            "definition": "heersen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "ἄρχω"
+      ]
+    }
+  },
+  {
+    "greek": "αὐξάνω",
+    "english": "increase",
+    "dutch": "toenemen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "increase"
+          },
+          {
+            "language": "nl",
+            "definition": "toenemen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "αὐξάνω"
+      ]
+    }
+  },
+  {
+    "greek": "καλέω",
+    "english": "call",
+    "dutch": "roepen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "call"
+          },
+          {
+            "language": "nl",
+            "definition": "roepen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "καλέω"
+      ]
+    }
+  },
+  {
+    "greek": "κάμνω",
+    "english": "work",
+    "dutch": "werk",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "work"
+          },
+          {
+            "language": "nl",
+            "definition": "werk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κάμνω"
+      ]
+    }
+  },
+  {
+    "greek": "καταβαίνω",
+    "english": "step down",
+    "dutch": "afdalen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "step down"
+          },
+          {
+            "language": "nl",
+            "definition": "afdalen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "καταβαίνω"
+      ]
+    }
+  },
+  {
+    "greek": "καταγιγνώσκω",
+    "english": "condemn, charge",
+    "dutch": "condemn, charge",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "condemn, charge"
+          },
+          {
+            "language": "nl",
+            "definition": "condemn, charge"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "καταγιγνώσκω"
+      ]
+    }
+  },
+  {
+    "greek": "κατάγω",
+    "english": "lead down",
+    "dutch": "naar beneden leiden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "lead down"
+          },
+          {
+            "language": "nl",
+            "definition": "naar beneden leiden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κατάγω"
+      ]
+    }
+  },
+  {
+    "greek": "κάθημαι",
+    "english": "sit",
+    "dutch": "sit",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "sit"
+          },
+          {
+            "language": "nl",
+            "definition": "sit"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κάθημαι"
+      ]
+    }
+  },
+  {
+    "greek": "καθίστημι",
+    "english": "set down",
+    "dutch": "set doenwn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "set down"
+          },
+          {
+            "language": "nl",
+            "definition": "set doenwn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "καθίστημι"
+      ]
+    }
+  },
+  {
+    "greek": "καταλαμβάνω",
+    "english": "take hold of",
+    "dutch": "vastgrijpen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "take hold of"
+          },
+          {
+            "language": "nl",
+            "definition": "vastgrijpen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "καταλαμβάνω"
+      ]
+    }
+  },
+  {
+    "greek": "καταλείπω",
+    "english": "leave behind",
+    "dutch": "achterlaten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "leave behind"
+          },
+          {
+            "language": "nl",
+            "definition": "achterlaten"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "καταλείπω"
+      ]
+    }
+  },
+  {
+    "greek": "καταλύω",
+    "english": "put down, dissolve",
+    "dutch": "put doenwn, dissolve",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "put down, dissolve"
+          },
+          {
+            "language": "nl",
+            "definition": "put doenwn, dissolve"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "καταλύω"
+      ]
+    }
+  },
+  {
+    "greek": "καταπλήσσω",
+    "english": "strike down",
+    "dutch": "slaan doenwn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "strike down"
+          },
+          {
+            "language": "nl",
+            "definition": "slaan doenwn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "καταπλήσσω"
+      ]
+    }
+  },
+  {
+    "greek": "κατασκευάζω",
+    "english": "equip",
+    "dutch": "equip",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "equip"
+          },
+          {
+            "language": "nl",
+            "definition": "equip"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κατασκευάζω"
+      ]
+    }
+  },
+  {
+    "greek": "καταστρέφω",
+    "english": "subdue",
+    "dutch": "subdue",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "subdue"
+          },
+          {
+            "language": "nl",
+            "definition": "subdue"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "καταστρέφω"
+      ]
+    }
+  },
+  {
+    "greek": "καταφεύγω",
+    "english": "flee for refuge",
+    "dutch": "flee for refuge",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "flee for refuge"
+          },
+          {
+            "language": "nl",
+            "definition": "flee for refuge"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "καταφεύγω"
+      ]
+    }
+  },
+  {
+    "greek": "καταφρονέω",
+    "english": "despise (+ genitive)",
+    "dutch": "despise (+ genitive)",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "despise (+ genitive)"
+          },
+          {
+            "language": "nl",
+            "definition": "despise (+ genitive)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "καταφρονέω"
+      ]
+    }
+  },
+  {
+    "greek": "κατέχω",
+    "english": "restrain",
+    "dutch": "restrain",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "restrain"
+          },
+          {
+            "language": "nl",
+            "definition": "restrain"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κατέχω"
+      ]
+    }
+  },
+  {
+    "greek": "κατηγορέω",
+    "english": "accuse",
+    "dutch": "beschuldigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "accuse"
+          },
+          {
+            "language": "nl",
+            "definition": "beschuldigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κατηγορέω"
+      ]
+    }
+  },
+  {
+    "greek": "κατοικέω",
+    "english": "dwell, settle",
+    "dutch": "dwell, settle",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "dwell, settle"
+          },
+          {
+            "language": "nl",
+            "definition": "dwell, settle"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κατοικέω"
+      ]
+    }
+  },
+  {
+    "greek": "κεῖμαι",
+    "english": "lie down",
+    "dutch": "lie doenwn",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "lie down"
+          },
+          {
+            "language": "nl",
+            "definition": "lie doenwn"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κεῖμαι"
+      ]
+    }
+  },
+  {
+    "greek": "κελεύω",
+    "english": "order",
+    "dutch": "orde",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "order"
+          },
+          {
+            "language": "nl",
+            "definition": "orde"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κελεύω"
+      ]
+    }
+  },
+  {
+    "greek": "κινδυνεύω",
+    "english": "risk",
+    "dutch": "risk",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "risk"
+          },
+          {
+            "language": "nl",
+            "definition": "risk"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κινδυνεύω"
+      ]
+    }
+  },
+  {
+    "greek": "κινέω",
+    "english": "move",
+    "dutch": "bewegen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "move"
+          },
+          {
+            "language": "nl",
+            "definition": "bewegen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κινέω"
+      ]
+    }
+  },
+  {
+    "greek": "κλέπτω",
+    "english": "steal",
+    "dutch": "stelen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "steal"
+          },
+          {
+            "language": "nl",
+            "definition": "stelen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κλέπτω"
+      ]
+    }
+  },
+  {
+    "greek": "κλίνω",
+    "english": "bend",
+    "dutch": "buigen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "bend"
+          },
+          {
+            "language": "nl",
+            "definition": "buigen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κλίνω"
+      ]
+    }
+  },
+  {
+    "greek": "κολάζω",
+    "english": "punish",
+    "dutch": "straffen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "punish"
+          },
+          {
+            "language": "nl",
+            "definition": "straffen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κολάζω"
+      ]
+    }
+  },
+  {
+    "greek": "κομίζω",
+    "english": "bring",
+    "dutch": "bring",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "bring"
+          },
+          {
+            "language": "nl",
+            "definition": "bring"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κομίζω"
+      ]
+    }
+  },
+  {
+    "greek": "κόπτω",
+    "english": "cut",
+    "dutch": "snijden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "cut"
+          },
+          {
+            "language": "nl",
+            "definition": "snijden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κόπτω"
+      ]
+    }
+  },
+  {
+    "greek": "κοσμέω",
+    "english": "arrange",
+    "dutch": "ordenen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "arrange"
+          },
+          {
+            "language": "nl",
+            "definition": "ordenen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κοσμέω"
+      ]
+    }
+  },
+  {
+    "greek": "κρατέω",
+    "english": "rule (+ genitive)",
+    "dutch": "heersen (+ genitive)",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "rule (+ genitive)"
+          },
+          {
+            "language": "nl",
+            "definition": "heersen (+ genitive)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κρατέω"
+      ]
+    }
+  },
+  {
+    "greek": "κρίνω",
+    "english": "judge, decide",
+    "dutch": "oordelen, beslissen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "judge, decide"
+          },
+          {
+            "language": "nl",
+            "definition": "oordelen, beslissen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κρίνω"
+      ]
+    }
+  },
+  {
+    "greek": "κρύπτω",
+    "english": "hide",
+    "dutch": "verbergen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hide"
+          },
+          {
+            "language": "nl",
+            "definition": "verbergen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κρύπτω"
+      ]
+    }
+  },
+  {
+    "greek": "κτάομαι",
+    "english": "acquire",
+    "dutch": "verwerven",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "acquire"
+          },
+          {
+            "language": "nl",
+            "definition": "verwerven"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κτάομαι"
+      ]
+    }
+  },
+  {
+    "greek": "κτείνω",
+    "english": "kill",
+    "dutch": "doenden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "kill"
+          },
+          {
+            "language": "nl",
+            "definition": "doenden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κτείνω"
+      ]
+    }
+  },
+  {
+    "greek": "κυρέω",
+    "english": "meet (+ genitive), happen",
+    "dutch": "meet (+ genitive), happen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "meet (+ genitive), happen"
+          },
+          {
+            "language": "nl",
+            "definition": "meet (+ genitive), happen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κυρέω"
+      ]
+    }
+  },
+  {
+    "greek": "κωλύω",
+    "english": "prevent",
+    "dutch": "verhinderen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "prevent"
+          },
+          {
+            "language": "nl",
+            "definition": "verhinderen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "κωλύω"
+      ]
+    }
+  },
+  {
+    "greek": "μανθάνω",
+    "english": "learn",
+    "dutch": "leren",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "learn"
+          },
+          {
+            "language": "nl",
+            "definition": "leren"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "μανθάνω"
+      ]
+    }
+  },
+  {
+    "greek": "μαρτυρέω",
+    "english": "bear witness, testify",
+    "dutch": "getuigen, testenify",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "bear witness, testify"
+          },
+          {
+            "language": "nl",
+            "definition": "getuigen, testenify"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "μαρτυρέω"
+      ]
+    }
+  },
+  {
+    "greek": "μάχομαι",
+    "english": "fight",
+    "dutch": "vechten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "fight"
+          },
+          {
+            "language": "nl",
+            "definition": "vechten"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "μάχομαι"
+      ]
+    }
+  },
+  {
+    "greek": "μέλει",
+    "english": "it concerns, worries (+ dative)",
+    "dutch": "it concerns, worries (+ dative)",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "it concerns, worries (+ dative)"
+          },
+          {
+            "language": "nl",
+            "definition": "it concerns, worries (+ dative)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "μέλει"
+      ]
+    }
+  },
+  {
+    "greek": "μέλλω",
+    "english": "intend, be going to",
+    "dutch": "intend, be going to",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "intend, be going to"
+          },
+          {
+            "language": "nl",
+            "definition": "intend, be going to"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "μέλλω"
+      ]
+    }
+  },
+  {
+    "greek": "μένω",
+    "english": "stay, remain",
+    "dutch": "blijven, remain",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "stay, remain"
+          },
+          {
+            "language": "nl",
+            "definition": "blijven, remain"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "μένω"
+      ]
+    }
+  },
+  {
+    "greek": "μεταβάλλω",
+    "english": "change",
+    "dutch": "veranderen",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "change"
+          },
+          {
+            "language": "nl",
+            "definition": "veranderen"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "μεταβάλλω"
+      ]
+    }
+  },
+  {
+    "greek": "μεταπέμπω",
+    "english": "summon",
+    "dutch": "ontbieden",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "summon"
+          },
+          {
+            "language": "nl",
+            "definition": "ontbieden"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "μεταπέμπω"
+      ]
+    }
+  },
+  {
+    "greek": "μετέχω",
+    "english": "share in (+ genitive)",
+    "dutch": "share in (+ genitive)",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "share in (+ genitive)"
+          },
+          {
+            "language": "nl",
+            "definition": "share in (+ genitive)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "μετέχω"
+      ]
+    }
+  },
+  {
+    "greek": "μιμνήσκω",
+    "english": "remind; remember (perfect middle)",
+    "dutch": "remind; remember (perfect middelste)",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "remind; remember (perfect middle)"
+          },
+          {
+            "language": "nl",
+            "definition": "remind; remember (perfect middelste)"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "μιμνήσκω"
+      ]
+    }
+  },
+  {
+    "greek": "μισέω",
+    "english": "hate",
+    "dutch": "haten",
+    "linkedWord": "",
+    "partOfSpeech": "verb",
+    "definitions": [
+      {
+        "grade": 3,
+        "meanings": [
+          {
+            "language": "en",
+            "definition": "hate"
+          },
+          {
+            "language": "nl",
+            "definition": "haten"
+          }
+        ]
+      }
+    ],
+    "modernConnections": [],
+    "searchVariants": [],
+    "verb": {
+      "principalParts": [
+        "μισέω"
+      ]
+    }
   }
 ]
